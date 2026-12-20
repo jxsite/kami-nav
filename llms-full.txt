@@ -1,23 +1,25 @@
 # 卡密导航 · 完整收录数据
 
-> 更新于 2026-12-20，共 471 个站点。官网 https://jxsite.github.io/kami-nav/
+> 更新于 2026-12-21，共 482 个站点。官网 https://jxsite.github.io/kami-nav/
 > 评分 0-100：HTTPS、运营时长、ICP 备案、主流支付、客服、第三方口碑、退款售后；排序不构成购买推荐，交易风险自负。
 
 ## 🃏 发卡平台
 - **G2A**（可靠度 65分）https://www.g2a.com — 全球最大数字娱乐品市场之一，游戏激活码、软件、订阅由认证商家上架自动发卡。
-  - Steam 游戏 Key：USD 36.81（标准版/欧区） → https://www.g2a.com/elden-ring-pc-steam-key-europe-i10000273674006?adid=news_gaming.guides_119208_read.more.button&id=119
+  - Steam 游戏 Key：USD 36.74（标准版/欧区） → https://www.g2a.com/elden-ring-pc-steam-key-europe-i10000273674006?adid=news_gaming.guides_119208_read.more.button&id=119
   - Netflix 会员：USD 6.0（Basic 1个月/成品账号直登） → https://www.g2a.com/netflix-account-basic-1-month-netflix-account-global-i10000337248004
   - 风险：灰市属性：曾卷入盗刷key争议（如2016年tinyBuild事件），key来源依赖卖家，存在被撤销风险
 - **Kinguin**（可靠度 65分）https://www.kinguin.net — 总部香港的数字商品市场，游戏key、软件授权、订阅码由审核商家上架销售。
-  - Steam 游戏 Key：USD 33.79（标准版/欧区） → https://www.kinguin.net/category/111448/elden-ring-eu-steam-cd-key
+  - Steam 游戏 Key：USD 33.89（标准版/欧区） → https://www.kinguin.net/category/111448/elden-ring-eu-steam-cd-key
   - 风险：灰市属性：key多为区域低价转售，非发行商直接授权，偶有区域锁问题
 - **Eneba**（可靠度 65分）https://www.eneba.com — 立陶宛的高速增长型玩家市场，游戏key、礼品卡、点券即时交付，有官方App。
-  - Steam 游戏 Key：USD 37.34（标准版/北美区） → https://www.eneba.com/ms-my/steam-elden-ring-pc-steam-key-north-america
+  - Steam 游戏 Key：USD 37.33（标准版/北美区） → https://www.eneba.com/ms-my/steam-elden-ring-pc-steam-key-north-america
   - 风险：市场模式：体验取决于具体卖家，需留意商品区域锁说明
 - **Gamivo**（可靠度 65分）https://www.gamivo.com/ — 游戏CD Key第三方卖家集市，多卖家同品竞价，2017年成立，带返现计划。
   - 风险：第三方卖家模式，个别密钥可能被撤销; 结账页有附加保险/订阅勾选，需注意
 - **İtemSatış**（可靠度 60分）https://www.itemsatis.com/ — 土耳其大型数字商品集市：Steam/Xbox/EA CD Key、E-Pin 与游戏账号道具交易，付款走平台、交付有记录，纠纷可走客服申诉。
   - 风险：土耳其语为主，对中文用户不友好; 集市模式，卖家质量参差; 本次抓取的 CD Key 分类页未列出具体商品与价格
+- **igitems**（可靠度 50分）https://igitems.com/ — 玩家对玩家数字商品市场，礼品卡/游戏充值/账号由认证卖家供货，平台托管付款
+  - 风险：C2C市场，质量取决于单个卖家; 部分充值需卖家登录买家账号，有封号风险; 礼品卡地区锁定须核对
 - **Kamify**（可靠度 40分）https://www.kamify.store/ — 托管式卡密商城 SaaS，商户几分钟开店、Stripe 收款、付款即自动发码
   - 风险：面向卖家的开店工具，非直接售卡商城，无买家可购商品; 运营时长未公开，第三方口碑未核实
 - **ShopFast**（可靠度 40分）https://shopfa.st/ — 数字商品开店 SaaS：License key、游戏 key、礼品卡等即时发货，支持自有支付网关或 ShopFast Pay
@@ -26,6 +28,8 @@
   - 风险：面向商家、非直接零售; 首页无商品价格; 第三方口碑未独立核验
 - **趣卡铺**（可靠度 40分）https://www.qukapu.com/ — 中文企业级自动发卡平台，商户开店后自动交付卡密，支持资金直清与投诉中心
   - 风险：ICP/EDI 资质未见具体备案号佐证; 站内 SEO 文章较多，第三方口碑未核实; 商户资金与结算规则以平台条款为准
+- **Tocler**（可靠度 35分）https://www.tocler.com/ — 面向游戏密钥/礼品卡/数字码的自动发卡建站平台，加密库存、付款确认后即时交付
+  - 风险：新平台，运营年限与第三方口碑未核实; 卡类支付需自备支付通道; 退款以店铺余额等形式为主
 - **K4G.com**（可靠度 30分）https://k4g.com — 欧洲 key 市场平台，Steam/Origin/PSN/Xbox 激活码与礼品卡，主播大使计划与慈善捐赠（累计捐赠 15,712 欧元）。
   - 风险：灰市属性：第三方转售市场，key 来源依赖卖家; 第三方评测（YouTube 2026）指出部分用户遇到区域锁 key、退款慢、仅退钱包余额; 运营时长未独立核验；结算页支付方式未展示
 - **Sellup**（可靠度 30分）https://sellup.io/ — 数字商品自动发卡建站平台（Sellix 同类），卖家开店卖游戏激活码、账号与授权码，0% 平台抽成，支持卡/加密货币等 21 种付款方式。
@@ -45,9 +49,9 @@
 - **八马批发商铺**（可靠度 0分）https://tg999.top — 落地页式发卡批发商铺，24 小时自助服务通过 Telegram（@tg999topp）完成，宣称每 12 小时分配安全入口。
   - 风险：仅落地页，实际交易走 Telegram，透明度低; 运营时长/备案/支付方式未知; 频繁更换入口域名的模式需警惕; 首页内容已变为“异次元店铺”个人店铺系统（原八马批发商铺内容不再，2026-12-05 复核）; 源站超时（VPS 超时 + live browser 先拦截后 Cloudflare 522，2026-12-07；“异次元店铺”首页内容未再见到）; 请求被拦截（VPS 超时 + live browser 显示 Your request was blocked，2026-12-08）
 - **卡驿自动发卡**（可靠度 0分）https://www.kayifaka.com/ — 国内自动发卡 SaaS 平台，商户入驻卖虚拟商品（游戏点卡、软件授权、会员充值、卡密批发），支付回调秒级自动发货。
-  - 风险：面向商户的发卡系统而非零售商城，无直接可比价的热门商品; 运营时长与第三方口碑未在首页证实，未计加分; 连续27天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
+  - 风险：面向商户的发卡系统而非零售商城，无直接可比价的热门商品; 运营时长与第三方口碑未在首页证实，未计加分; 连续28天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
 - **真发卡**（可靠度 0分）https://www.zenfk.com/ — 数字商品自动发卡平台，卖家可开分站自定价、自动发货，买家付款后卡密即时到账，支持支付宝/微信官方直连。
-  - 风险：2026年上线的新站，运营不足1年; 面向卖家开店的平台，非买家直接购物的商城; 口碑证据仅为自站博客体验文，无独立第三方评价; 未见ICP备案信息; Cloudflare 522 源站超时（VPS 超时 + live browser 复核，2026-12-08）; 连续14天无法访问（HTTPError: HTTP Error 521: HTTP Error 521: <none>）
+  - 风险：2026年上线的新站，运营不足1年; 面向卖家开店的平台，非买家直接购物的商城; 口碑证据仅为自站博客体验文，无独立第三方评价; 未见ICP备案信息; Cloudflare 522 源站超时（VPS 超时 + live browser 复核，2026-12-08）; 连续15天无法访问（HTTPError: HTTP Error 521: HTTP Error 521: <none>）
 
 ## 🎫 卡密商城
 - **Green Man Gaming**（可靠度 75分）https://greenmangaming.com/ — 英国官方授权数字游戏零售商，直接从1500多家发行商拿货，游戏激活码即时交付。
@@ -76,6 +80,8 @@
   - 风险：第三方卖家市场，密钥来源依赖卖家
 - **DirectDeals**（可靠度 75分）https://directdeals.com/ — 美国软件授权零售商，Windows/Office/Server等许可证电子交付
   - 风险：偏企业/IT采购，个人零售价不占优势; OEM/零售/批量授权类型须下单前确认
+- **MyGiftCardSupply**（可靠度 75分）https://www.mygiftcardsupply.com/ — 2012年起售卖美区及国际礼品卡的老牌站，Apple/Google Play/PSN/Xbox/Steam卡邮件发码
+  - 风险：收服务费，实际到手价高于面值; 礼品卡地区锁定，须匹配账号地区; 首单可能需额外验证、发货稍慢
 - **CardCash**（可靠度 70分）https://www.cardcash.com — 2009年成立的美国二手礼品卡买卖市场，覆盖1100+品牌，45天余额保障，母公司纳斯达克上市。
   - 风险：仅限美国订单; BBB 提示有 45 天后余额消失相关投诉; 二手礼品卡转售
 - **SEAGM**（可靠度 65分）https://seagm.com/ — 马来西亚老牌数字商品商城，主营游戏点卡、礼品卡与手游直充，卡密秒发。
@@ -86,7 +92,7 @@
 - **DLGamer**（可靠度 65分）https://www.dlgamer.com/ — 法国官方授权数字游戏零售商，2004年成立，PC/主机游戏即时交付。
   - 风险：欧美站点，中文支持弱
 - **RoyalCDKeys**（可靠度 65分）https://royalcdkeys.com/ — 香港直营 key 店（Shopify 自营），主打 Windows/Office 激活码与游戏订阅，低加价模式，付款后自动邮件发货；TrustPilot 累计数千条评价。
-  - Windows 11 Pro Retail CD Key：USD 3.88（Retail 25位激活码/邮件即时发货） → https://royalcdkeys.com/products/windows-11-pro-retail-cd-key
+  - Windows 11 Pro Retail CD Key：USD 3.89（Retail 25位激活码/邮件即时发货） → https://royalcdkeys.com/products/windows-11-pro-retail-cd-key
   - 风险：灰市属性：key 为区域折扣转售，存在被撤销风险; 运营成立年份未独立核验
 - **Gamers Outlet**（可靠度 65分）https://www.gamers-outlet.net/ — 2013 年创立的美国游戏/软件密钥零售商，Steam/Xbox/微软软件密钥即时邮件交付，支持 PayPal 等多支付方式。
   - Windows 11 Pro 终身密钥（全球版）：USD 6.6（OEM, Global, 即时交付） → https://www.gamers-outlet.net/en/buy-windows-11-pro-cd-key-oem-microsoft-global-1
@@ -106,6 +112,8 @@
   - 风险：首页为国家选择页，需选国家后查看商品价格
 - **Play-Asia**（可靠度 65分）https://www.play-asia.com/zh/codes — 运营20年以上的数字礼品卡与游戏点卡老店，覆盖 PSN、Xbox、任天堂 eShop、iTunes、Steam 等多区兑换码。
   - 风险：日区等海外礼品卡需核对区服与适用账号; 本轮未采到单品价格（商品页无标价展示）
+- **Coinsbee**（可靠度 65分）https://www.coinsbee.com/en/ — 德国加密货币购礼品卡站，5000+品牌、195+国家，Steam/PSN/Xbox/Apple卡邮件即时发码
+  - 风险：礼品卡售出后一般不可退款/退换; 卡密多为地区锁定，须核对账号地区; 未验证订单有额度上限
 - **GamerAll**（可靠度 60分）https://gamerall.com — 自称2015年起运营的游戏 Key 与礼品卡商店，Steam/Xbox/PS 等平台数字码即时发货，塞浦路斯公司运营。
   - Steam 游戏 Key：EUR 9.54（Rockstar Launcher GLOBAL） → https://gamerall.com/
   - Steam 游戏 Key：EUR 31.13（GOG.com GLOBAL） → https://gamerall.com/
@@ -148,6 +156,12 @@
   - Windows 11 Pro 密钥：USD 17.94（1 PC） → https://www.keysoff.com/w-11-pro-cd-key-1pc.html
   - Windows 10 Home 密钥：USD 9.49（1 PC） → https://www.keysoff.com/w-10-h-cd-key-32-64-bit-1-pc.html
   - 风险：低价 OEM/零售密钥来源不透明，激活失效或需电话激活的可能存在; 公司信息与退款条款在公开页面不完整
+- **Turgame**（可靠度 55分）https://www.turgame.com/ — 土耳其礼品卡商城，主打土区Apple/Google Play/PSN/Xbox/Steam点卡，邮件即时发码
+  - Apple 礼品卡：TRY 100.11（100 TL / 土耳其区Apple账号） → https://www.turgame.com/apple-itunes-gift-card-100-tl-itunes-key-turkey/
+  - 风险：主打土区卡，仅限土耳其区账号兑换; 大额订单偶有人工审核; 卡密售出后不可退款
+- **Apartment 507**（可靠度 55分）https://www.apartment507.com/ — 2014年起专售日区礼品卡（iTunes/PSN/Google Play），邮件发码、PayPal付款
+  - Apple 礼品卡：USD 8.0（1000日元 / 日区Apple账号） → https://www.apartment507.com/products/japan-itunes-gift-card-1000-yen
+  - 风险：仅限日区账号兑换; 首单需账号验证后才发码; 订单发出后不退款
 - **BuySellVouchers**（可靠度 50分）https://buysellvouchers.com/ — 运营超10年的加密货币礼品卡 P2P 市场，支持70余种加密货币买卖 Apple/Steam/PSN 等礼品卡，资金托管+卖家评级。
   - 风险：第三方检测站点结论不一（ScamAdviser/scam-detector 算法标记可疑，另两家给高分）; P2P 市场，需选择高信誉卖家
 - **StackSocial**（可靠度 50分）https://stacksocial.com/ — 美国科技特价站（总部 Venice Beach，自2011年起），软件、课程、电子产品与礼品卡折扣，Windows 11 Pro 常年低价。
@@ -248,17 +262,17 @@
 - **KeysKraft**（可靠度 10分）https://www.keyskraft.com/ — 折扣游戏 key 集市，主营 Steam/Xbox/PlayStation key 与礼品卡，自称认证卖家、即时发货。
   - 风险：新站，运营时长不明; 第三方口碑未独立核验; 灰市属性：key 来源为第三方卖家; 商品详情页实测加载不稳定（首页标价与详情页不一致）
 - **dma小店**（可靠度 0分）https://dmakk.top — 游戏 DMA 作弊卡密小店，主营 OW2/CS2/ARC Raiders 等作弊软件月卡与 PUBG 硬件 ID 重置，自动发卡。
-  - 风险：作弊软件违反各游戏 ToS，封号风险极高; 运营主体不明; 无客服与退款政策公示; SSL 证书已过期（2026-09-11），访问时浏览器会显示安全警告; 连续24天无法访问（URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ）
+  - 风险：作弊软件违反各游戏 ToS，封号风险极高; 运营主体不明; 无客服与退款政策公示; SSL 证书已过期（2026-09-11），访问时浏览器会显示安全警告; 连续25天无法访问（URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ）
 - **会优权益**（可靠度 0分）https://www.huiuvip.cn/ — 国内会员权益折扣充值平台，腾讯/爱奇艺/B站/网易云/京东等会员分类现货在售，微信/支付宝与小程序下单。
-  - 风险：“官方接口/官方直充”仅为站方自称，未验证; 首页混有 ¥0.21 分享码等超低价灰色商品; 第三方口碑证据仅为一篇推广软文; 连续19天无法访问（RemoteDisconnected: Remote end closed connection without response）
+  - 风险：“官方接口/官方直充”仅为站方自称，未验证; 首页混有 ¥0.21 分享码等超低价灰色商品; 第三方口碑证据仅为一篇推广软文; 连续20天无法访问（RemoteDisconnected: Remote end closed connection without response）
 - **1topup**（可靠度 0分）https://1topup.com/ — 数字礼品卡与游戏内购/UID 充值平台，主营 Google Play、iTunes、Steam、Razer Gold 礼品卡与软件订阅，支持加密货币支付。
-  - 风险：运营时长未核验; 无 ICP 备案; 加密货币支付售后弱; 连续29天无法访问（HTTPError: HTTP Error 500: HTTP Error 500: Internal Server Error）
+  - 风险：运营时长未核验; 无 ICP 备案; 加密货币支付售后弱; 连续30天无法访问（HTTPError: HTTP Error 500: HTTP Error 500: Internal Server Error）
 - **G4 Keys**（可靠度 0分）https://g4keys.com/ — Steam 游戏 Key 商店，以 Altergift/礼品形式销售，商品带明码标价与购物车结账。
   - Steam 游戏 Key：USD 1.99（EU PC Steam Altergift） → https://g4keys.com/shop/
   - Steam 游戏 Key：USD 12.67（EU PC Steam Altergift） → https://g4keys.com/shop/
   - 风险：无公司主体、支付方式、客服信息可见; 运营时间与口碑未知; 域名已过期（2026-12-03 浏览器实测：首页为 Namecheap 停放页，/shop/ 返回 404）
 - **License Tom**（可靠度 0分）https://licensetom.net/ — 软件与游戏密钥商城：Windows/Office/杀毒软件及 Xbox、Steam 游戏 key，批量采购低价，邮件分钟级交付。
-  - 风险：Microsoft Partner 宣称的授权范围未经微软页面证实，低价 key 来源为批量采购; 部分订单需人工审核，交付最长 24 小时; 有用户反映 key 失效与兼容性说明不清; 连续7天无法访问（RemoteDisconnected: Remote end closed connection without response）
+  - 风险：Microsoft Partner 宣称的授权范围未经微软页面证实，低价 key 来源为批量采购; 部分订单需人工审核，交付最长 24 小时; 有用户反映 key 失效与兼容性说明不清; 连续8天无法访问（RemoteDisconnected: Remote end closed connection without response）
 
 ## 🤖 AI账号
 - **账号星球（AccountBoy）**（可靠度 75分）https://accountboy.com/ — 海外数字账号一站式商城，含ChatGPT/Claude/Midjourney等AI工具账号、代充与合租，自称2019年成立。
@@ -359,10 +373,10 @@
   - 谷歌邮箱：USD 60（约12个月 PVA 10个装） → https://thesmmexpert.co/service/buy-gmail-accounts/
   - 谷歌邮箱：USD 10（约3个月 PVA 2个装） → https://thesmmexpert.co/service/buy-gmail-accounts/
   - 风险：买卖 Gmail 账号违反 Google 条款，有封号风险; 更换窗口仅 24 小时，过期不受理; 支付方式未在商品页明示
+- **老铁铺 laotie.app**（可靠度 50分）https://laotie.app/ — 海外会员代充与 Apple ID 成品号：ChatGPT Plus/Claude Pro/Midjourney/Netflix/Spotify 等充到自己账号，官方价折算+50元服务费，微信/支付宝/USDT 结算
+  - 风险：第三方代付/账号买卖违反平台条款，有封号风险; 部分服务可能需临时提供账号登录信息，须事后改密; 无ICP备案信息，第三方口碑未核实
 - **aishop.homes**（可靠度 45分）https://aishop.homes/ — AI 订阅代充站，覆盖 ChatGPT/Claude/Gemini/Grok/X，售充值卡密与成品号。
   - 风险：新站，成立年份不明; 代充需提交账号密码，有隐私风险; 虚拟产品售后限制多（卡密数据仅保留 7 天）; 无 ICP 备案
-- **Mexaccs**（可靠度 45分）https://mexaccs.com/buy-twitter-accounts/ — 2019年起自营慢养X账号的卖家，强调真实粉丝与原始邮箱交接，500+已售，交易走PlayerSells等平台托管。
-  - 风险：买卖X账号违反X服务条款，账号有被封禁风险; 无固定标价，需按预算询价; 连续3天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
 - **i10X**（可靠度 45分）https://i10x.ai/ — AI 聚合工作台，一个订阅用 Claude/ChatGPT/Gemini/Grok 等全部模型，$20/月起，称 15 万用户，SOC 2/ISO 27001 认证。
   - ChatGPT Plus 代充：USD 20（月付起） → https://i10x.ai/
   - 风险：聚合服务非官方账号，模型以平台实际提供为准
@@ -429,11 +443,6 @@
   - 风险：第三方代充，账号合规风险与其它代充站相同（违反平台条款有封号风险）; “99.7% 安全率”为站方自称，无第三方佐证
 - **Pricedinmodels**（可靠度 40分）https://pricedinmodels.com/ — 港币付款的 ChatGPT/Claude 自有账号升级与成品号店，ChatGPT 升级 1–2 分钟邮件交付，30 天服务保障。
   - 风险：首页商品卡为 Product title/$19.99 占位，商品页价格需下单前再核; 成品号类商品同样有平台条款封号风险
-- **AI充值站**（可靠度 40分）https://ai-chongzhi.com — ChatGPT 自有账号直充站，Go/Plus/Pro 全档位，无需账号密码（提交会话资料），失败全额退款、30 天质保。
-  - ChatGPT Plus 代充：¥148（自有账号直充/月） → https://ai-chongzhi.com
-  - ChatGPT Pro 100 充值：¥790（自有账号直充/月） → https://ai-chongzhi.com
-  - ChatGPT Pro 200 充值：¥1390（自有账号直充/月） → https://ai-chongzhi.com
-  - 风险：需向站点粘贴 ChatGPT 会话 JSON（含 accessToken），存在会话资料外泄风险; 第三方代充，平台条款封号风险不在质保内
 - **KAI GPT代充**（可靠度 40分）https://kaigpt.ai/ — ChatGPT Plus/Pro 会员代充与代开，支付宝付款，订单全程可追踪，不向客服索取账号密码或验证码，失败人工复核。
   - ChatGPT Plus 代充：¥166（30 天） → https://kaigpt.ai/products/chatgpt
   - ChatGPT Pro100 30 天代充：¥788（30 天） → https://kaigpt.ai/products/chatgpt
@@ -559,14 +568,18 @@
   - 风险：非官方渠道，订阅开通违反平台条款有封号/掉订阅风险; 个人小店，无第三方口碑证据
 - **Brioi Store**（可靠度 40分）https://shop.brioi.com/ — ChatGPT/Claude/Gemini/Grok代充与成品号，支持支付宝/USDT
   - ChatGPT Plus 代充：¥128（1个月） → https://shop.brioi.com/
-  - Claude 代充：USD 43.1（1个月） → https://shop.brioi.com/
+  - Claude 代充：¥289（1个月） → https://shop.brioi.com/
   - ChatGPT Pro 5x代充：¥649（1个月） → https://shop.brioi.com/
   - 风险：非官方渠道，买卖账号违反平台条款有封号风险; 成品号仅保首次登录
 - **ProdClub**（可靠度 40分）https://prodclub.ai/ — ChatGPT Plus/Pro 与 Gemini 代充站，支付宝扫码、提交 Session 自动开通到自有账号
   - ChatGPT Pro 10x 代充：¥800（1个月） → https://prodclub.ai/offers/chatgpt-pro-10x-1m
   - 风险：代充违反平台条款有封号风险，违规使用封号不售后; 需提交登录 Session，存在账号安全风险; 运营年限与第三方口碑未核实
+- **阿杨ai源头**（可靠度 40分）https://aiytw.com/ — ChatGPT Plus/Pro 四区自助卡密代充与成品号，兼营 Gemini、Grok 代充与美区 Apple ID，支付宝/USDT 付款，卡密到 ayai666.com 自助兑换
+  - ChatGPT Plus 代充：¥125.8（1个月·自助卡密兑换） → https://aiytw.com/
+  - ChatGPT Pro 100 菲区代充：¥688（1个月·10X档·自助卡密兑换） → https://aiytw.com/
+  - 风险：第三方代充/成品号违反 OpenAI 平台条款，有封号风险且不保封号; 无ICP备案信息，运营年限与第三方口碑未核实; 低价区代充存在订阅被撤销风险
 - **SUKAI（速开AI）**（可靠度 35分）https://sukai.ai/ — ChatGPT/Claude成品账号购买与套餐代充平台，支持菲区/美区/日区多区域选择，订单进度可查。
-  - 风险：新站，运营时间短; 仅支持USDT/钱包余额支付; 代充需提交账号资料; 推广含邀请返佣; 首页已改版为 B2B 批发平台，零售商品页均返回 404（2026-12-20 复核，零售商品已下架）
+  - 风险：新站，运营时间短; 仅支持USDT/钱包余额支付; 代充需提交账号资料; 推广含邀请返佣; 首页已改版为 B2B 批发平台，零售商品页均返回 404（2026-12-21 复核，零售商品已下架）
 - **五五AI（55ai.net）**（可靠度 35分）https://55ai.net/ — Claude/GPT订阅代充小店，微信客服对接，自称合法经营、可看营业执照。
   - ChatGPT Plus 代充：¥135（一个月激活码） → https://55ai.net/
   - ChatGPT Pro5X 正版订阅一个月激活码：¥690（一个月激活码） → https://55ai.net/
@@ -574,6 +587,8 @@
   - 风险：疑似个人/小团队运营（微信客服即V2EX发帖人）; '可开正规企业发票'与营业执照自称未核验; 无ICP备案公示; 支付方式未在公开页确认
 - **明月Plus**（可靠度 35分）https://aicz123.com — 国内 ChatGPT Plus/Pro 订阅充值平台（曾名明月GPT），美区 iOS 订阅通道一卡一充，全程无需提供账号密码。
   - 风险：双域名并行运营（mingyue188.com 已无法解析，现用 aicz123.com）; 用户数等数字为平台自述未独立验证
+- **Mexaccs**（可靠度 35分）https://mexaccs.com/buy-twitter-accounts/ — 2019年起自营慢养X账号的卖家，强调真实粉丝与原始邮箱交接，500+已售，交易走PlayerSells等平台托管。
+  - 风险：买卖X账号违反X服务条款，账号有被封禁风险; 无固定标价，需按预算询价; 连续4天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
 - **Coosub**（可靠度 35分）https://coosub.com/ — 订阅拼车平台：Netflix、Spotify、ChatGPT、Claude、Canva、Adobe 等共享订阅，alucare 2026 年 10 月实测评分 4.5/5
   - 风险：首页商品名多为图片加载，本轮未采到可对应商品名的具体价格; 运营时长与退款政策未核实
 - **duang.org（GPTibo）**（可靠度 35分）https://duang.org/ — 海外 AI 订阅自助代充小站（站名 GPTibo），ChatGPT Plus/Pro 原账号直充，V2EX 新站补贴 110 元/月起。
@@ -664,6 +679,11 @@
 - **AdShopKeys**（可靠度 30分）https://adshopkeys.com/ — 越南语 ChatGPT Plus 账号店，提供自有邮箱升级与共享账号两种形式，QR 支付，15-40 分钟交付。
   - ChatGPT Plus 代充：VND 159000（价格区间 159000-379000 VND，含正版升级与共享两种形式） → https://adshopkeys.com/tai-khoan-chatgpt-plus/
   - 风险：越南语站点，对中文用户不友好; 共享账号可互相看到聊天记录，勿用于敏感数据; 账号交易/共享违反 OpenAI 条款，有封号风险
+- **AI充值站**（可靠度 30分）https://ai-chongzhi.com — ChatGPT 自有账号直充站，Go/Plus/Pro 全档位，无需账号密码（提交会话资料），失败全额退款、30 天质保。
+  - ChatGPT Plus 代充：¥148（自有账号直充/月） → https://ai-chongzhi.com
+  - ChatGPT Pro 100 充值：¥790（自有账号直充/月） → https://ai-chongzhi.com
+  - ChatGPT Pro 200 充值：¥1390（自有账号直充/月） → https://ai-chongzhi.com
+  - 风险：需向站点粘贴 ChatGPT 会话 JSON（含 accessToken），存在会话资料外泄风险; 第三方代充，平台条款封号风险不在质保内; 连续1天无法访问（HTTPError: HTTP Error 404: HTTP Error 404: Not Found）
 - **Zemith**（可靠度 30分）https://zemith.com/ — AI 一站式订阅应用：GPT、Claude、Gemini、Grok 等汇于一个应用，Plus 席位 $15.99/月，Stripe/Apple/Google 支付。
   - Zemith Plus（GPT+Claude+Gemini 等合集）：USD 15.99（多 AI 合一订阅/月） → https://zemith.com/
   - 风险：聚合订阅模式，账号共享合规风险; 退款政策未在首页明示; 运营年份未公示
@@ -688,9 +708,6 @@
 - **DarkMagic**（可靠度 30分）https://dark-magic.lionet.vn/ — 越南AI账号与数字工具商城，主营ChatGPT Plus、Claude、Gemini、Canva与YouTube Premium账号，VietQR支付、邮件交付。
   - ChatGPT Plus 代充：VND 240000（1个月（BHF 全程质保）） → https://dark-magic.lionet.vn/en/chatgpt
   - 风险：仅支持越南本地银行转账VietQR支付; 运营年限不明; 无第三方口碑
-- **PVAVRT**（可靠度 30分）https://pvavrt.com/ — 批量 PVA 账号商城，Gmail、Google Voice、X、Instagram、Facebook、LinkedIn 等 30 多种账号，Gmail 1 美元起，Telegram 下单。
-  - 谷歌邮箱：USD 1（单个账号，5 个起购） → https://pvavrt.com/
-  - 风险：买卖账号违反各平台条款，有封号风险; 自家榜单自评第一，存在利益冲突; 与 OldPVAHub 文案高度雷同，疑似同一运营方或模板站; 站内评价为自述，无独立第三方口碑; 连续3天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
 - **很多号批发**（可靠度 30分）https://henduohaopifa.com/ — AI 账号与订阅批发站，ChatGPT/Claude/Gemini/Grok 成品号与代充，405 款在售。
   - ChatGPT 账号：¥6（成品号） → https://henduohaopifa.com/hub/ai-subscriptions
   - ChatGPT Plus 代充：¥70（共享/1个月） → https://henduohaopifa.com/hub/ai-subscriptions
@@ -715,12 +732,11 @@
   - 风险：仅收 USDT 加密货币，无主流卡支付; 共享/代充类账号违反平台条款，有封号风险; 运营年限与第三方口碑未见
 - **Digital Store**（可靠度 30分）https://digitalstoredks.com/ — 数字商品商店，主营 ChatGPT Plus/Gemini/Claude 等 AI 订阅与 API 额度、Windows/Office 激活码与邮箱账号，即时发货、明码标价、商品页明示保修。
   - ChatGPT Plus 代充：USD 19.97（官方 CDK，个人账号充值，21 件库存） → https://digitalstoredks.com/
-  - Gemini Pro 3个月兑换码：USD 2.47（GEMINI PRO 3M CDK，无需信用卡，364 件库存） → https://digitalstoredks.com/
   - 风险：运营时长与第三方口碑未独立核验; 账号/代充类商品存在官方风控封号风险; 退款政策未明示（仅商品页保修）
 - **Subnio**（可靠度 30分）https://subnio.com/ — 全球 AI 订阅代充站，ChatGPT/Claude/Gemini 等官方直充与成品号，支持支付宝与 USDT，失败自动全额退款、30天质保。
   - ChatGPT Plus 代充：USD 23.9（1个月/充到自有账号/30天质保） → https://subnio.com/products/chatgpt
   - Claude 代充：USD 23.9（Pro/Max 5x/20x/充到自有账号） → https://subnio.com/products/claude
-  - Google Gemini Pro：USD 4.9（3个月激活码/自助兑换） → https://subnio.com/products/gemini
+  - Google Gemini Pro：USD 23.9（3个月激活码/自助兑换） → https://subnio.com/products/gemini
   - 风险：新站，运营时长未核验; 站内 403 条评价为自述，未经第三方核验; 部分商品为成品号/共享席位，违反平台条款有封号风险; 价格为起价，实际按套餐浮动
 - **CCMax AI 小铺**（可靠度 30分）https://shop.ccmax.dev/ — AI 订阅代充小铺：ChatGPT Plus/Pro、Claude Pro 等代充与成品号，自动发货卡密自助激活，支持代理分站。
   - 风险：个人小铺，运营年限与第三方口碑无佐证; 首页商品目录 JS 加载，未在首页看到具体价格与支付方式; 代充/成品号违反平台条款，有封号与订阅被收回风险
@@ -739,6 +755,8 @@
   - 风险：账号买卖与代充违反平台条款有封号风险; 页面明示全系套餐不保封号; 多款商品缺货，运营年限与第三方口碑未核实
 - **TokenSpark**（可靠度 30分）https://tokenspark.app/ — AI 订阅代充与 API 额度站，售 Cursor/Midjourney/Gemini/ChatGPT/Claude 充值，支持卡、支付宝、微信与加密货币
   - 风险：第三方代充违反平台条款有封号风险; 退款政策未在所核页面明示; 运营年限与第三方口碑未核实，Midjourney 商品价未在页面渲染故未采集
+- **出号 chuhao.shop**（可靠度 30分）https://chuhao.shop/ — 海外账号单件零售：苹果ID、Telegram、TikTok、X、Gmail 与 GPT 自助代充，USDT 付款自动发卡密，订单自助查询与补号
+  - 风险：账号买卖违反平台条款，有封号/找回风险; 仅支持USDT付款，无主流支付; 共享号无售后、独享号质保短，运营年限未核实
 - **GlobalGPT**（可靠度 25分）https://www.glbgpt.com/ — 多模型聚合订阅平台，一个账号可用 GPT/Claude/Gemini/Midjourney 等百余模型与图像视频工具，按积分计费，订阅起价 $5.75/月（年付）。
   - GlobalGPT 订阅：USD 5.75（起步价，年付） → https://www.glbgpt.com/
   - 风险：新兴聚合平台，运营时长不明; 退款/客服政策页面未明示; 是服务聚合而非官方账号转售，模型可用性依平台而定
@@ -784,9 +802,9 @@
 - **zhanghao66**（可靠度 20分）https://zhanghao66.com/ — AI 账号批发店，主营 Claude/ChatGPT/Gemini 等成品号与代充，号称日销 30 万
   - Gemini 5x 成品账号：¥185（成品账号，批发价） → https://zhanghao66.com/
   - 风险：售后严格：卡密下单 7 天后无法退卡; 仅微信联系站长，无主流支付信息; 日销 30 万等宣传数字未经核实; 明确暂不支持中国大陆地区用户购买
-- **OldPVAHub**（可靠度 20分）https://www.oldpvahub.com/ — 专卖 Gmail 账号的 PVA 账号店，新鲜号 1 美元起，老号分 2014–2023 年档，Telegram 下单、4 小时内发货。
-  - 谷歌邮箱：USD 1（单个账号，1–7 天新号） → https://www.oldpvahub.com/products/gmail-accounts/
-  - 风险：买卖账号违反 Google 平台条款，有封号风险; 仅 Telegram 下单，无站内下单与公开支付页; 与 PVAVRT 文案高度雷同，疑似同一运营方或模板站; 站内评价为自述，无独立第三方口碑; 连续3天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
+- **PVAVRT**（可靠度 20分）https://pvavrt.com/ — 批量 PVA 账号商城，Gmail、Google Voice、X、Instagram、Facebook、LinkedIn 等 30 多种账号，Gmail 1 美元起，Telegram 下单。
+  - 谷歌邮箱：USD 1（单个账号，5 个起购） → https://pvavrt.com/
+  - 风险：买卖账号违反各平台条款，有封号风险; 自家榜单自评第一，存在利益冲突; 与 OldPVAHub 文案高度雷同，疑似同一运营方或模板站; 站内评价为自述，无独立第三方口碑; 连续4天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
 - **GPTYAR**（可靠度 20分）https://www.gptyar.com/ — 伊朗 AI 订阅商城，卖 ChatGPT/Claude/Gemini 等成品号与订阅，支持里亚尔支付，自称伊朗最大 AI 商店
   - 风险：仅波斯语界面、仅伊朗本地支付，国内用户基本无法购买; 运营时长与第三方口碑未查证; 账号类商品违反平台条款，有封号风险
 - **985 Store**（可靠度 20分）https://nb985.com/ — AI 会员充值站，主营 ChatGPT Plus/Pro、Claude、Gemini、Grok 卡充与成品号，微信/支付宝付款，自动发货，客服微信 8:00–24:00。
@@ -796,7 +814,7 @@
   - ChatGPT Plus 代充：USD 12.9（独享成品号/月·加密货币支付（博客标价）） → https://cpatools.pro/
   - 风险：仅收加密货币，无主流卡支付; 运营时间不明，第三方口碑未见; 退款政策未明示; 主营 SEO/CPA 工具，账号销售为副业
 - **嘀嘀AI**（可靠度 20分）https://didiai.cc/ — V2EX 新站：ChatGPT 官方代充（Plus/Pro 直充自有账号）与 Codex 接码、Telegram 会员充值，30 天质保。
-  - 风险：新站（2026-11 上线），运营不足 1 年; 商城为 JS 单页，browser.open 文本抓取未显示商品明细，价格以 V2EX 官宣帖为准; 在线支付对接第三方支付平台，手续费另计; 连续1天无法访问（HTTPError: HTTP Error 502: HTTP Error 502: Bad Gateway）
+  - 风险：新站（2026-11 上线），运营不足 1 年; 商城为 JS 单页，browser.open 文本抓取未显示商品明细，价格以 V2EX 官宣帖为准; 在线支付对接第三方支付平台，手续费另计
 - **小小AI**（可靠度 20分）https://xiaoxiao-ai.com/ — AI 会员代订阅与工具安装服务商：ChatGPT Plus/Pro 代订阅（旗下 xiaoxiao.pro）及 Codex、Claude Code 等 AI 工具安装与定制，企业微信客服一对一办理。
   - ChatGPT Plus 代充：¥145（月卡，人工办理） → https://xiaoxiao.pro/
   - ChatGPT Pro 100 代订阅：¥799（月卡，高频开发与研究） → https://xiaoxiao.pro/
@@ -827,9 +845,6 @@
   - Netflix 会员：USD 14.0（4K 私人账号） → https://trenddorado.com/
   - 游戏账号交易：USD 10.0（全新验证账号） → https://trenddorado.com/
   - 风险：未公示公司主体与注册地，托管/退款承诺未验证兑现; 流量极低（页脚显示总访客114）; 多分类0商品，部分卖家评分0.0; 账号转售违反平台条款，有封号/找回风险
-- **CDKStore**（可靠度 20分）https://cdkstore.com/ — 独立 AI 订阅代充商城，卖 ChatGPT Plus/Pro、Claude 等官方订阅直充与 CDK，加密支付，Telegram 客服。
-  - ChatGPT Plus 代充：¥86（1 个月，本人账号直充，CDK 即时发货） → https://cdkstore.com/products/chatgpt-plus/
-  - 风险：仅收加密货币（USDT/USDC 等），无主流法币支付; 退款/售后条款未在页面明示; 无独立第三方口碑核实; 2026-12-12 VPS 复核首页 HTTP 200; 连续1天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
 - **AccountPVA**（可靠度 20分）http://accountpva.com/buy-gmail-accounts — 批量出售 Gmail PVA 账号（新号与老号）
   - 谷歌邮箱：USD 24.9（10个装） → http://accountpva.com/buy-gmail-accounts
   - 风险：商品页为 HTTP 非 HTTPS; 买卖 Gmail 账号违反 Google 条款，有封号风险; 销量与评分均为站方自述，未见第三方口碑; 运营年限未核实
@@ -841,8 +856,10 @@
   - 风险：运营主体不明; 支付方式与退款政策未公示; 账号封禁风险
 - **Crab-ai**（可靠度 10分）https://crab-ai.net — API 中转与 AI 代充一站式平台，ChatGPT Plus/Pro 代充 24 小时自动充值，另售多模型 API 余额
   - 风险：2026年11月初才在 linux.do 自推的新站，无运营历史与第三方口碑; Plus 为菲律宾区代充，页面明示封号无质保; 首页未展示商品价格，Plus ¥115/月等价仅见于论坛帖，未在官网页面核实
+- **OldPVAHub**（可靠度 10分）https://www.oldpvahub.com/ — 专卖 Gmail 账号的 PVA 账号店，新鲜号 1 美元起，老号分 2014–2023 年档，Telegram 下单、4 小时内发货。
+  - 谷歌邮箱：USD 1（单个账号，1–7 天新号） → https://www.oldpvahub.com/products/gmail-accounts/
+  - 风险：买卖账号违反 Google 平台条款，有封号风险; 仅 Telegram 下单，无站内下单与公开支付页; 与 PVAVRT 文案高度雷同，疑似同一运营方或模板站; 站内评价为自述，无独立第三方口碑; 连续4天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
 - **AI 优选**（可靠度 10分）https://shop.fanxiaoqin0852.com — AI 成品账号与订阅小店，ChatGPT/Claude/muse/Grok 等 61 件商品，价格定时同步。
-  - ChatGPT Plus 代充：¥32.9（成品号/全保） → https://shop.fanxiaoqin0852.com
   - Claude 代充：¥399（成品号/人工交付） → https://shop.fanxiaoqin0852.com
   - 风险：买卖账号违反平台条款，有封号风险; 个人小店，第三方口碑待验证; 未见主流支付方式与运营年限公示; gpt-plus 2026-12-14 复核：Plus 成品号 ¥39.90 已售罄
 - **AI Bears**（可靠度 10分）https://www.aibears.ai/ — AI 订阅与 API 充值站：ChatGPT Plus / Claude Pro 代充、GPT 与 Claude 礼品卡、OpenAI / Gemini / Claude / DeepSeek API 余额充值，美元标价。
@@ -850,19 +867,22 @@
   - GPT Pro 5X 会员卡：USD 98（月卡，自助兑换） → https://www.aibears.ai/pay/checkout.php?lang=zh-Hant
   - Claude 代充：USD 22（月卡，24小时内到账） → https://www.aibears.ai/pay/checkout.php?lang=zh-Hant
   - 风险：证据最薄的一站：首页为 JS 空壳，仅导航链接可见; 支付方式、客服渠道、退款政策均未在页面明示; 运营时间不明，第三方口碑暂无; 代充违反平台条款，有封号风险; 建议合并前再人工复核，证据不足可剔除
+- **CDKStore**（可靠度 10分）https://cdkstore.com/ — 独立 AI 订阅代充商城，卖 ChatGPT Plus/Pro、Claude 等官方订阅直充与 CDK，加密支付，Telegram 客服。
+  - ChatGPT Plus 代充：¥86（1 个月，本人账号直充，CDK 即时发货） → https://cdkstore.com/products/chatgpt-plus/
+  - 风险：仅收加密货币（USDT/USDC 等），无主流法币支付; 退款/售后条款未在页面明示; 无独立第三方口碑核实; 2026-12-12 VPS 复核首页 HTTP 200; 连续2天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
 - **SaysAI**（可靠度 10分）https://saysai.ai/ — AI 订阅与 CDK 商城，在售 ChatGPT Plus/Codex、OpenCode 等卡密与账号类商品共 29 件。
   - 风险：新站，运营时长、支付方式、客服、口碑、售后均未核实; 西语界面为主; 未采到商品价格（目录快照无标价）; 2026-12-12 VPS 复核首页 HTTP 200
 - **AI杂货铺**（可靠度 0分）https://store.ai-headshot.net — 2023 年 12 月成立的 AI 代充杂货铺，主营 ChatGPT/Claude 等代充卡密，7×24 自动发货，带分销返利与分站加盟体系。
-  - 风险：ICP 备案未见; 退款售后政策未明确; 第三方口碑待查; 连续4天无法访问（URLError: <urlopen error timed out>）
+  - 风险：ICP 备案未见; 退款售后政策未明确; 第三方口碑待查; 连续5天无法访问（URLError: <urlopen error timed out>）
 - **Tibo AI**（可靠度 0分）https://gptibo.com — Threads 中文卖家直链的 AI 订阅小店，主营 ChatGPT Plus/Pro、Gemini、Duolingo、X Premium 代充与 Gmail 账号，人民币明码标价。
   - 风险：个人小店，运营时长/备案未知; 支付方式未公示; 质保承诺仅见于社媒帖子; 2026-10-15 V2EX 实名举报：购买的会员几天后失效、网站关停且无售后（t/1248869）; ChatGPT Plus 商品页已替换为 Muse AI 账号（2026-11-15）
 - **笔墨小铺 BmoPlus**（可靠度 0分）https://shop.bmoplus.com/ — GPT/Claude Max/Gemini Pro/Grok 代充，TG客服对接
-  - 风险：个人小店性质; 运营时长未知; 售后政策未明确; 支付方式未在首页明示; 域名无法访问（DNS 失效 NXDOMAIN，2026-12-06；证书验证失败，2026-12-07 VPS 复核）; 连续15天无法访问（URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ）
+  - 风险：个人小店性质; 运营时长未知; 售后政策未明确; 支付方式未在首页明示; 域名无法访问（DNS 失效 NXDOMAIN，2026-12-06；证书验证失败，2026-12-07 VPS 复核）; 连续16天无法访问（URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ）
 - **CheapClaude**（可靠度 0分）https://cheapclaude.online/ — 出售共享式 Claude Pro / Max 账号许可密钥的欧洲站，按 30 天计费，付款后在页面自动捕获官方邮箱登录链接。
   - Claude Pro（共享）：EUR 4.95（30 天许可密钥） → https://cheapclaude.online/
   - Claude Max 5x（共享）：EUR 18.95（30 天许可密钥） → https://cheapclaude.online/
   - Claude Max 20x（共享）：EUR 38.95（30 天许可密钥） → https://cheapclaude.online/
-  - 风险：域名较新，运营时长未知; 第三方口碑样本未见，介于拼团合租模式; 连续18天无法访问（URLError: <urlopen error [Errno -3] Temporary failure in name resoluti）
+  - 风险：域名较新，运营时长未知; 第三方口碑样本未见，介于拼团合租模式; 连续19天无法访问（URLError: <urlopen error [Errno -3] Temporary failure in name resoluti）
 - **TrustSmmBiz**（可靠度 0分）https://trustsmmbiz.com/ — 数字账号综合服务商，含邮箱账号类目，2026 年 6 月上线，另售银行/加密/社媒账号。
   - 风险：买卖 Gmail 账号违反 Google 服务条款，账号可能被封禁或找回; 未见 Gmail 单品页与单价，邮箱类目较泛; 2026-06 才上线，运营不足 1 年; 无第三方口碑佐证; 2026-11-12 复核：域名内容恢复为原 SMM 业务（11-11 曾短暂显示为孟加拉有机芒果网店，内容不稳定）
 - **GroupAI Tools**（可靠度 0分）https://groupaitools.com/ — 印度拼单平台，170+ AI/SEO 工具共享席位，ChatGPT Plus ₹399/月、Claude ₹999/月，UPI 支付，48小时退款。
@@ -873,7 +893,7 @@
 - **AI Subscription**（可靠度 0分）https://ai-subscription.io — 加密货币支付购买 ChatGPT/Claude/Gemini 等 AI 订阅新号，无 KYC，30 分钟–3 小时交付，7 种加密货币。
   - ChatGPT Plus 代充：USD 27（新账号，30分钟–3小时交付） → https://ai-subscription.io/chatgpt
   - Claude 代充：USD 27（新账号，30分钟–3小时交付） → https://ai-subscription.io/
-  - 风险：仅收加密货币，无银行卡支付; 账号被封不退款不换号; 运营时间与第三方口碑未知; 连续25天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
+  - 风险：仅收加密货币，无银行卡支付; 账号被封不退款不换号; 运营时间与第三方口碑未知; 连续26天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
 - **PremiumHub Digital**（可靠度 0分）https://premiumhub.digital/ — 数字订阅折扣店，卖 ChatGPT Plus、Claude Pro、Netflix、Spotify 等订阅，即时发货、24/7客服、7天换货或退款。
   - ChatGPT Plus 代充：USD 13（月付） → https://premiumhub.digital/chatgpt-vs-claude-pro
   - Claude Pro：USD 18（月付） → https://premiumhub.digital/chatgpt-vs-claude-pro
@@ -954,6 +974,8 @@
 - **SNSSIM**（可靠度 30分）https://snssim.com/ — 虚拟号码接码平台，145个国家/1255个服务，支持 API，加密货币充值，20分钟无码自动退款
   - 短信接码：USD 0.0231（76个国家起价） → https://snssim.com/
   - 风险：仅支持加密货币充值且最低充值40美元; 号码仅20分钟有效
+- **NexSMS**（可靠度 30分）https://nexsms.net/en/ — 全球短信接码平台：200+国家虚拟号码接收 OTP，短期号与12-90天长期实卡号，支持 API，USDT/支付宝/微信付款，OTP 起价 $0.05
+  - 风险：接码注册违反多数平台条款，有封号风险; 虚拟号可能被目标平台风控拦截，勿绑定重要资产账号; 无KYC运营，退款政策与运营年限未核实
 - **LongSMS**（可靠度 25分）https://longsms.net/ — 接码平台：100+国家虚拟号收码，支持最长360天长期租赁，中文界面。
   - 风险：价格需登录查看; 运营时长未公开
 - **HeroSMS**（可靠度 25分）https://hero-sms.com/ — 接码平台：180+国家、700+服务的接码站，基于SMS-Activate技术架构。
@@ -988,9 +1010,9 @@
 - **免费接码**（可靠度 10分）https://mianfeijiema.com/ — 接码平台：英国/荷兰/芬兰等免费号收码，5-15秒刷新出码。
   - 风险：免费公共号、短信公开; 主体与运营时长不明
 - **NumberVirtual**（可靠度 0分）https://www.numbervirtual.com/en — 45 国虚拟号码接码平台，70 个服务，聚合多供应商比价，未收到短信自动退款，无订阅按次付费。
-  - 风险：运营时间与第三方口碑未知; 连续31天无法访问（HTTPError: HTTP Error 404: HTTP Error 404: Not Found）
+  - 风险：运营时间与第三方口碑未知; 连续32天无法访问（HTTPError: HTTP Error 404: HTTP Error 404: Not Found）
 - **api-sms.io**（可靠度 0分）https://api-sms.io/en — 虚拟号码接码平台：225 国、517 项服务，单次激活 20 分钟窗口，未收到码不扣费。
-  - 风险：最低充值 $25; 部分服务可能拒收池号; 运营时间不明，客服渠道未明示; Cloudflare 522 源站超时（VPS 超时 + live browser 复核，2026-12-08）; 连续1天无法访问（TimeoutError: The read operation timed out）
+  - 风险：最低充值 $25; 部分服务可能拒收池号; 运营时间不明，客服渠道未明示; Cloudflare 522 源站超时（VPS 超时 + live browser 复核，2026-12-08）
 
 ## 🎮 游戏账号 / 充值代充
 - **交易猫**（可靠度 90分）https://jiaoyimao.com/ — 阿里巴巴灵犀互娱旗下游戏交易平台，手游/端游账号、道具、代充全品类，业内唯一全场永久包赔。
@@ -1140,7 +1162,7 @@
   - 游戏账号交易：议价 → https://www.jiaoyiyou.com/
   - 风险：游戏账号找回是品类固有风险; 运营年份未在首页确认; 支付方式未在首页确认; 首页加载缓慢，售后案例区多处加载失败
 - **BuyAccount**（可靠度 45分）https://buyaccount.gg/ — 英国公司运营的游戏账号直售店，售 Fortnite/CS2/LoL/Valorant 等账号，订单聊天内人工交付。
-  - 游戏账号交易：USD 11.77（起价/在售171个） → https://buyaccount.gg/valorant/bundles/prime
+  - 游戏账号交易：USD 12.38（起价/在售171个） → https://buyaccount.gg/valorant/bundles/prime
   - 风险：买卖游戏账号违反多数游戏厂商服务条款，有封号风险; 账号有被原主找回风险，保障期仅14天
 - **2000Fun商城**（可靠度 40分）https://openshop.com.hk — 香港老牌游戏点卡商城（2003 年门市、2008 年开网店），主营 Steam/PSN/Xbox/Netflix 等礼品卡与游戏点卡。
   - 风险：香港公司，无 ICP 备案; 首页客服与售后政策信息未充分公示; 中文第三方口碑待查
@@ -1213,6 +1235,8 @@
   - 风险：买卖游戏账号违反游戏条款有封号/找回风险
 - **Rage Market**（可靠度 40分）https://rage.market/ — Fortnite/Valorant/GTA V等游戏账号市场，自动校验即时交付
   - 风险：买卖游戏账号违反游戏条款有封号风险; 退款仅退站内余额; 质保仅24小时
+- **R2A.COM**（可靠度 40分）https://r2a.com/ — 游戏点数与直充商城：Valorant/Roblox/原神/PUBG 等1000+充值商品，Player ID 直充或数字码交付，支持 Visa/Mastercard/Apple Pay/加密货币
+  - 风险：充值区服/Player ID 填错一般不可退不可转移; 运营年限与第三方口碑未核实; 部分商品为预付券，支付方式受限
 - **盼之账号**（可靠度 35分）https://www.pzds.com/ — 国内游戏账号交易代售平台，覆盖 200+ 游戏、百万账号，中介担保、1 对 1 专属客服，支持找回包赔与无货赔付。
   - 游戏账号交易：¥230（80级，26金角色，20金武器） → https://www.pzds.com/
   - 游戏账号交易：¥1400（12.16 素问，256套时装） → https://www.pzds.com/
@@ -1249,7 +1273,7 @@
   - PUBG Mobile 300+25 UC：USD 4.56（UID 直充） → https://www.wishgm.com/
   - 风险：部分代充需提供游戏账号密码，存在账号安全风险; 运营年份与支付方式未在首页公示
 - **TopupCheap**（可靠度 30分）https://topupcheap.com/ — 全球游戏充值与礼品卡商城，支持USDT/PayPal，UID直充数分钟到账
-  - Steam 游戏 Key：USD 0.4（Steam Gift Card 自动发货，起价） → https://topupcheap.com/product/steam-gift-card
+  - Steam 游戏 Key：USD 0.42（Steam Gift Card 自动发货，起价） → https://topupcheap.com/product/steam-gift-card
   - 风险：39,607+订单量为站方自述，未第三方核实; 运营年限未核实，未计分; 主打加密货币支付，国内用户支付不便
 - **Play Wallet**（可靠度 30分）https://playwallet.bot/ — 游戏代充站，支持 Steam/Xbox/PSN 及原神、PUBG、绝区零等手游按 UID 代充，加密货币支付为主
   - 风险：主要面向俄语区用户; 以加密货币支付为主; Steam 代充需提供账号登录名; 第三方口碑未查证
@@ -1279,7 +1303,7 @@
   - 风险：代储需提供游戏账号密码，存在账号安全风险; 具体价格需加LINE询客服，页面多为 NT$10 起引流价
 - **GamesDrop**（可靠度 20分）https://gamesdrop.io — 手游钻石直充站，主营 Mobile Legends 钻石与周卡类商品，UID+服务器直充、即时交付，支持银行卡与加密货币，失败可退。
   - 55 Diamonds：USD 0.82（直充/55钻） → https://gamesdrop.io/en/product/mobile-legends
-  - 风险：运营时长与备案未知; 页面标注激活地区受限，购买前需确认地区; 第三方独立口碑未核验; 连续1天无法访问（URLError: <urlopen error timed out>）
+  - 风险：运营时长与备案未知; 页面标注激活地区受限，购买前需确认地区; 第三方独立口碑未核验
 - **ASHOP**（可靠度 20分）https://ashop-games.com/ — 游戏与 AI 充值商城，自动发货，支持 Kling AI 等 AI 工具礼品卡充值与 Steam 等热门游戏。
   - 风险：仅支持加密货币支付，无主流法币支付; 运营时长与第三方口碑未证实; 首页本次因抓取限流未能直接打开，但同域商品目录页已验证可打开
 - **ReloadHero**（可靠度 20分）https://www.reloadhero.com/ — Steam 礼品卡直销站，按面值出售（$10卡售$10），邮件即时交付，支持 PayPal、Apple Pay 等 15+ 种支付
@@ -1302,10 +1326,10 @@
 - **WholesaleCDK**（可靠度 10分）https://www.wholesalecdk.com/ — Steam 账号与钱包码批发供应商，面向转售商与账号店，57 个品类在售，按量询价，无零售标价。
   - 风险：批发商，不公布价格，需逐单询价，无零售商品可比价; 运营时长、支付方式、客服、口碑、售后均未核实; 2026-12-12 VPS 复核首页 HTTP 200
 - **UU898（悠悠游戏服务网）**（可靠度 0分）https://uu898.com/ — 三角洲行动租号平台（原悠悠游戏服务网），哈夫币与物资打包出租，扫码/账密上号。
-  - 风险：公开页面信息有限，客服/退款/第三方口碑未独立核验; 首页连接超时（VPS 超时 + live browser ERR_TIMED_OUT，2026-12-08 复核）; 连续13天无法访问（URLError: <urlopen error timed out>）
+  - 风险：公开页面信息有限，客服/退款/第三方口碑未独立核验; 首页连接超时（VPS 超时 + live browser ERR_TIMED_OUT，2026-12-08 复核）; 连续14天无法访问（URLError: <urlopen error timed out>）
 - **LDShop**（可靠度 0分）https://www.ldshop.gg/ — LDPlayer旗下游戏代充站，原神UID直充折扣。
   - 原神 6480+1600 创世结晶：USD 67.99（UID 直充） → https://www.ldshop.gg/top-up/genshin-impact.html
   - 原神 空月祝福（月卡）：USD 1.0（UID 直充） → https://www.ldshop.gg/top-up/genshin-impact.html
   - 风险：首页文本抓取偶发失败（疑反爬），商品页可正常打开、站点确存活; 第三方代充非官方渠道，存在封号风险争议; 交付后严格无退款政策; Trustpilot 个别联盟佣金与客服投诉
 - **氪金兽**（可靠度 0分）https://www.kejinshou.com/ — 国内游戏账号交易平台，提供账号选购、担保中介、鉴定估值、极速回收与账号转移服务。
-  - 风险：账号买卖违反游戏厂商服务条款，存在封号与原号主找回风险; 连续20天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）
+  - 风险：账号买卖违反游戏厂商服务条款，存在封号与原号主找回风险; 连续21天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）

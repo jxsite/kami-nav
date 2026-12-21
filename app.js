@@ -188,6 +188,21 @@ return hay.includes(query);
 .sort((a, b) => b.score - a.score);
 }
 
+
+function pinnedHTML(){
+const today = new Date().toISOString().slice(0,10);
+const top = SITES.filter(s => s.pinned_until && s.pinned_until >= today && s.status !== "down");
+if (!top.length) return "";
+return `<section class="cat"><h2>📌 置顶推荐 <span class="count">广告</span></h2><div class="feat-grid">` +
+top.map(s => {
+const cat = CATS[s.category] || {icon:"🏷️"};
+return `<div class="feat-card">
+<div class="f-top"><span class="f-icon">${cat.icon}</span><h3>${esc(s.name)}</h3><span class="f-score">${s.score}分</span></div>
+<div class="f-desc">${esc(s.desc)}</div>
+<a class="f-go" href="${esc(s.url)}" target="_blank" rel="noopener nofollow">去看看 →</a>
+</div>`;}).join("") + `</div></section>`;
+}
+
 function featHTML(){
 const top = SITES.map((s, i) => ({...s, _i: i})).sort((a, b) => b.score - a.score).slice(0, 4);
 return `<section class="cat"><h2>精选推荐 <span class="count">可靠度最高</span></h2><div class="feat-grid">` +
@@ -208,7 +223,7 @@ nav.innerHTML = cats.map(([k, label]) =>
 const main = document.getElementById("main");
 const showCats = activeCat === "all"? Object.keys(CATS): [activeCat];
 let html = "";
-if (activeCat === "all" && !query) html += featHTML();
+if (activeCat === "all" && !query) html += pinnedHTML() + featHTML();
 showCats.forEach(c => {
 const list = filtered(c);
 if (activeCat!== "all" && list.length === 0) { html += `<div class="empty">没有匹配的结果，换个关键词试试。</div>`; return;}

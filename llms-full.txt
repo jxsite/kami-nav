@@ -1,12 +1,12 @@
 # 卡密导航 · 完整收录数据
 
-> 更新于 2026-12-21，共 482 个站点。官网 https://jxsite.github.io/kami-nav/
+> 更新于 2026-12-21，共 485 个站点。官网 https://jxsite.github.io/kami-nav/
 > 评分 0-100：HTTPS、运营时长、ICP 备案、主流支付、客服、第三方口碑、退款售后；排序不构成购买推荐，交易风险自负。
 
 ## 🃏 发卡平台
 - **G2A**（可靠度 65分）https://www.g2a.com — 全球最大数字娱乐品市场之一，游戏激活码、软件、订阅由认证商家上架自动发卡。
   - Steam 游戏 Key：USD 36.74（标准版/欧区） → https://www.g2a.com/elden-ring-pc-steam-key-europe-i10000273674006?adid=news_gaming.guides_119208_read.more.button&id=119
-  - Netflix 会员：USD 6.0（Basic 1个月/成品账号直登） → https://www.g2a.com/netflix-account-basic-1-month-netflix-account-global-i10000337248004
+  - Netflix 会员：USD 6（Basic 1个月/成品账号直登） → https://www.g2a.com/netflix-account-basic-1-month-netflix-account-global-i10000337248004
   - 风险：灰市属性：曾卷入盗刷key争议（如2016年tinyBuild事件），key来源依赖卖家，存在被撤销风险
 - **Kinguin**（可靠度 65分）https://www.kinguin.net — 总部香港的数字商品市场，游戏key、软件授权、订阅码由审核商家上架销售。
   - Steam 游戏 Key：USD 33.89（标准版/欧区） → https://www.kinguin.net/category/111448/elden-ring-eu-steam-cd-key
@@ -160,7 +160,7 @@
   - Apple 礼品卡：TRY 100.11（100 TL / 土耳其区Apple账号） → https://www.turgame.com/apple-itunes-gift-card-100-tl-itunes-key-turkey/
   - 风险：主打土区卡，仅限土耳其区账号兑换; 大额订单偶有人工审核; 卡密售出后不可退款
 - **Apartment 507**（可靠度 55分）https://www.apartment507.com/ — 2014年起专售日区礼品卡（iTunes/PSN/Google Play），邮件发码、PayPal付款
-  - Apple 礼品卡：USD 8.0（1000日元 / 日区Apple账号） → https://www.apartment507.com/products/japan-itunes-gift-card-1000-yen
+  - Apple 礼品卡：USD 8（1000日元 / 日区Apple账号） → https://www.apartment507.com/products/japan-itunes-gift-card-1000-yen
   - 风险：仅限日区账号兑换; 首单需账号验证后才发码; 订单发出后不退款
 - **BuySellVouchers**（可靠度 50分）https://buysellvouchers.com/ — 运营超10年的加密货币礼品卡 P2P 市场，支持70余种加密货币买卖 Apple/Steam/PSN 等礼品卡，资金托管+卖家评级。
   - 风险：第三方检测站点结论不一（ScamAdviser/scam-detector 算法标记可疑，另两家给高分）; P2P 市场，需选择高信誉卖家
@@ -313,7 +313,7 @@
 - **Spliiit**（可靠度 65分）https://spliiit.com/ — 法国老牌订阅合租平台（2019年成立），连接订阅持有者与合租用户，覆盖流媒体、音乐、游戏与AI订阅。
   - 风险：2026年5月法国法院判决要求停止分享Netflix/Disney+/Apple订阅; 共享账号违反原平台服务条款，有被封停风险
 - **奈飞小铺**（可靠度 65分）https://www.ihezu.cn/ — 2019 年起运营的流媒体合租与独享号平台，主营 Netflix 4K 独享号、YouTube/Spotify/Disney+/HBO Max 等，微信/支付宝付款、全自动发号，页脚公示 ICP 备案与经营许可证。
-  - Netflix 会员：¥69.0（4K独享、可改邮箱、可用1-30天、无售后） → https://www.ihezu.cn/
+  - Netflix 会员：¥69（4K独享、可改邮箱、可用1-30天、无售后） → https://www.ihezu.cn/
   - Spotify 会员：¥21.5（印度付费、个人会员、可升级自己账号） → https://www.ihezu.cn/
   - 风险：合租/成品账号模式可能违反各平台 ToS，存在封号风险; Netflix 4K 独享号明确无售后、不可续费（2026-12-07 实测）; 第三方口碑仅单一推广评测（看奈飞），未独立核验; 评测文章标价（¥59/¥51.92）与实测首页标价（¥69）不一致，价格以实测为准
 - **PlayerUp**（可靠度 60分）https://www.middleman.net/ — 运营超10年的数字账号交易论坛（现域名middleman.net），Twitter/X分类有4.6万帖，免费中间人托管是其招牌。
@@ -578,6 +578,10 @@
   - ChatGPT Plus 代充：¥125.8（1个月·自助卡密兑换） → https://aiytw.com/
   - ChatGPT Pro 100 菲区代充：¥688（1个月·10X档·自助卡密兑换） → https://aiytw.com/
   - 风险：第三方代充/成品号违反 OpenAI 平台条款，有封号风险且不保封号; 无ICP备案信息，运营年限与第三方口碑未核实; 低价区代充存在订阅被撤销风险
+- **财宝AI资讯**（可靠度 40分）https://www.aizc.club/ — ChatGPT/Claude/Gemini/Grok 会员直充与订阅充值，会员开在买家本人账号，可开发票
+  - ChatGPT Plus 代充：¥125（可开发票） → https://www.aizc.club/
+  - Claude Pro 直充：¥177（可开发票） → https://www.aizc.club/
+  - 风险：运营时长与第三方口碑未核实，先小额试单; 代充违反平台条款有封号风险
 - **SUKAI（速开AI）**（可靠度 35分）https://sukai.ai/ — ChatGPT/Claude成品账号购买与套餐代充平台，支持菲区/美区/日区多区域选择，订单进度可查。
   - 风险：新站，运营时间短; 仅支持USDT/钱包余额支付; 代充需提交账号资料; 推广含邀请返佣; 首页已改版为 B2B 批发平台，零售商品页均返回 404（2026-12-21 复核，零售商品已下架）
 - **五五AI（55ai.net）**（可靠度 35分）https://55ai.net/ — Claude/GPT订阅代充小店，微信客服对接，自称合法经营、可看营业执照。
@@ -757,6 +761,9 @@
   - 风险：第三方代充违反平台条款有封号风险; 退款政策未在所核页面明示; 运营年限与第三方口碑未核实，Midjourney 商品价未在页面渲染故未采集
 - **出号 chuhao.shop**（可靠度 30分）https://chuhao.shop/ — 海外账号单件零售：苹果ID、Telegram、TikTok、X、Gmail 与 GPT 自助代充，USDT 付款自动发卡密，订单自助查询与补号
   - 风险：账号买卖违反平台条款，有封号/找回风险; 仅支持USDT付款，无主流支付; 共享号无售后、独享号质保短，运营年限未核实
+- **ZeroAi**（可靠度 30分）https://www.16688.com.cn/shop/S679986 — 16688 平台店铺，主营海外软件 iOS 正规充值质保 CDK、卡充 CDK 与成品号，24h 自动发货
+  - ChatGPT 账号：¥154（一个月·质保订阅） → https://www.16688.com.cn/shop/S679986
+  - 风险：入驻仅1个月新店，先小额试单; 质保期限细则与退款条款未公示，下单前先问客服; 代充/成品号违反平台条款有封号风险
 - **GlobalGPT**（可靠度 25分）https://www.glbgpt.com/ — 多模型聚合订阅平台，一个账号可用 GPT/Claude/Gemini/Midjourney 等百余模型与图像视频工具，按积分计费，订阅起价 $5.75/月（年付）。
   - GlobalGPT 订阅：USD 5.75（起步价，年付） → https://www.glbgpt.com/
   - 风险：新兴聚合平台，运营时长不明; 退款/客服政策页面未明示; 是服务聚合而非官方账号转售，模型可用性依平台而定
@@ -833,7 +840,7 @@
   - Claude 代充：¥160（1个月/兑换码自助核销/参考价以商品页为准） → https://claudechongzhi.com/
   - 风险：核销需提交 Claude sessionKey（等同登录凭证，勿发给客服或群聊）; 运营时长、ICP备案与退款政策未核验; 代充违反 Anthropic 服务条款，存在封号风险
 - **320.SI**（可靠度 20分）https://320.si/products — AI会员与数字商品商店，售 ChatGPT/Claude/Gemini 代充与成品号、Gmail 账号，比特币支付。
-  - ChatGPT Plus 代充：USD 30.0（1个月/含订阅与封号保障） → https://320.si/products
+  - ChatGPT Plus 代充：USD 30（1个月/含订阅与封号保障） → https://320.si/products
   - Claude 代充：USD 37.92（1个月/30天订阅保障） → https://320.si/products
   - 谷歌邮箱：USD 5.56（成品号） → https://320.si/products
   - 风险：仅支持比特币/闪电网络支付，无主流支付; 买卖AI账号违反平台条款，有封号风险
@@ -841,9 +848,9 @@
   - ChatGPT Plus 代充：USD 6.75（1个月/无质保） → https://thetokenjar.com
   - 风险：仅支持加密货币支付; 低价成品号无质保，买卖账号违反平台条款有封号风险
 - **TrendDorado**（可靠度 20分）https://trenddorado.com/ — 数字账号交易市场，卖 Netflix、ChatGPT 等数字账号与支付类账号，宣称7天托管与3天争议保护。
-  - ChatGPT Plus 代充：USD 16.0（30天质保） → https://trenddorado.com/
-  - Netflix 会员：USD 14.0（4K 私人账号） → https://trenddorado.com/
-  - 游戏账号交易：USD 10.0（全新验证账号） → https://trenddorado.com/
+  - ChatGPT Plus 代充：USD 16（30天质保） → https://trenddorado.com/
+  - Netflix 会员：USD 14（4K 私人账号） → https://trenddorado.com/
+  - 游戏账号交易：USD 10（全新验证账号） → https://trenddorado.com/
   - 风险：未公示公司主体与注册地，托管/退款承诺未验证兑现; 流量极低（页脚显示总访客114）; 多分类0商品，部分卖家评分0.0; 账号转售违反平台条款，有封号/找回风险
 - **AccountPVA**（可靠度 20分）http://accountpva.com/buy-gmail-accounts — 批量出售 Gmail PVA 账号（新号与老号）
   - 谷歌邮箱：USD 24.9（10个装） → http://accountpva.com/buy-gmail-accounts
@@ -926,8 +933,8 @@
   - 风险：虚拟号可能被部分平台风控; 客服与退款政策首页未明示
 - **RCVSMS**（可靠度 40分）https://rcvsms.com/ — 接码平台：美国非VoIP实体SIM号按条收码，$0.09/条，另有日租/周租。
   - 短信接码：USD 0.09（按条计费，美国非VoIP号） → https://rcvsms.com/
-  - 接码日租：USD 1.0（24小时租期，不限次收码） → https://rcvsms.com/
-  - 接码周租：USD 5.0（7天租期，不限次收码） → https://rcvsms.com/
+  - 接码日租：USD 1（24小时租期，不限次收码） → https://rcvsms.com/
+  - 接码周租：USD 5（7天租期，不限次收码） → https://rcvsms.com/
   - 风险：运营时长未公开; 自称99%成功率未经第三方验证
 - **SMSOTPS**（可靠度 40分）https://smsotps.com — 临时虚拟号码接码平台，支持加密货币支付与开发者 REST API，未收到码自动退款。
   - 风险：仅收加密货币; 运营时间与第三方口碑未知
@@ -976,6 +983,10 @@
   - 风险：仅支持加密货币充值且最低充值40美元; 号码仅20分钟有效
 - **NexSMS**（可靠度 30分）https://nexsms.net/en/ — 全球短信接码平台：200+国家虚拟号码接收 OTP，短期号与12-90天长期实卡号，支持 API，USDT/支付宝/微信付款，OTP 起价 $0.05
   - 风险：接码注册违反多数平台条款，有封号风险; 虚拟号可能被目标平台风控拦截，勿绑定重要资产账号; 无KYC运营，退款政策与运营年限未核实
+- **Remの店**（可靠度 30分）https://wzyp.cn/shop/65EIW0K7 — 链动小铺接码店铺，主营 Google/Gmail 短信验证（一次性/实卡长效复收），24h 自动发货
+  - 短信接码：¥1（单次过验·未收码可换号） → https://wzyp.cn/shop/65EIW0K7
+  - 短信接码：¥2.8（活号硬穿·未收码无限换） → https://wzyp.cn/shop/65EIW0K7
+  - 风险：新店成交量小（33单），先小额试单; 收码成功即核销不支持退换，账号风控未放行不退款; 接码服务违反平台条款有封号风险
 - **LongSMS**（可靠度 25分）https://longsms.net/ — 接码平台：100+国家虚拟号收码，支持最长360天长期租赁，中文界面。
   - 风险：价格需登录查看; 运营时长未公开
 - **HeroSMS**（可靠度 25分）https://hero-sms.com/ — 接码平台：180+国家、700+服务的接码站，基于SMS-Activate技术架构。
@@ -1174,7 +1185,7 @@
   - 游戏账号交易：USD 1.2（新号/单游戏/捆绑包多档，成品号 1.20 美元起） → https://www.u7buy.com/steam/steam-accounts
   - 风险：账号买卖为非官方授权的灰色地带; 15 万+交易为平台自述
 - **Treabar**（可靠度 40分）https://treabar.com/ — 原神/多游戏 UID 直充站，原神 6480 结晶 $86（官方 $99.99），支持信用卡与东南亚电子钱包。
-  - 原神 6480+1600 创世结晶：USD 86.0（UID 直充） → https://treabar.com/en/gameZone/genshin-impact-top-up
+  - 原神 6480+1600 创世结晶：USD 86（UID 直充） → https://treabar.com/en/gameZone/genshin-impact-top-up
   - 原神 空月祝福（月卡）：USD 4.39（UID 直充） → https://treabar.com/en/gameZone/genshin-impact-top-up
   - 风险：自称持有互联网经营许可，未独立核实; 第三方代充非官方渠道; 2 年口碑为网站自述，无独立第三方测评
 - **BuffBuff**（可靠度 40分）https://buffbuff.com/ — 面向全球的手游代充平台，覆盖原神/MLBB/PUBG 等 250+ 游戏，号称直充到 UID。
@@ -1329,7 +1340,7 @@
   - 风险：公开页面信息有限，客服/退款/第三方口碑未独立核验; 首页连接超时（VPS 超时 + live browser ERR_TIMED_OUT，2026-12-08 复核）; 连续14天无法访问（URLError: <urlopen error timed out>）
 - **LDShop**（可靠度 0分）https://www.ldshop.gg/ — LDPlayer旗下游戏代充站，原神UID直充折扣。
   - 原神 6480+1600 创世结晶：USD 67.99（UID 直充） → https://www.ldshop.gg/top-up/genshin-impact.html
-  - 原神 空月祝福（月卡）：USD 1.0（UID 直充） → https://www.ldshop.gg/top-up/genshin-impact.html
+  - 原神 空月祝福（月卡）：USD 1（UID 直充） → https://www.ldshop.gg/top-up/genshin-impact.html
   - 风险：首页文本抓取偶发失败（疑反爬），商品页可正常打开、站点确存活; 第三方代充非官方渠道，存在封号风险争议; 交付后严格无退款政策; Trustpilot 个别联盟佣金与客服投诉
 - **氪金兽**（可靠度 0分）https://www.kejinshou.com/ — 国内游戏账号交易平台，提供账号选购、担保中介、鉴定估值、极速回收与账号转移服务。
   - 风险：账号买卖违反游戏厂商服务条款，存在封号与原号主找回风险; 连续21天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）

@@ -32,6 +32,8 @@ const RATE = { "CNY": 1, "USD": 7.2, "EUR": 7.8, "JPY": 0.048, "MYR": 1.55, "SGD
 const SITE_URL = "https://jxsite.github.io/kami-nav/";
 const REPO = "https://github.com/jxsite/kami-nav";
 let activeCat = "all", query = "";
+let page = 1;
+let pageSize = [20,30,50,100].includes(+localStorage.getItem("kamiPageSize")) ? +localStorage.getItem("kamiPageSize") : 50;
 let view = { type: "cats"}; // {type:"cats"} | {type:"product", pid, sort:"price"|"score"}
 
 function scoreClass(s){ return s >= 80? "s-high": s >= 55? "s-mid": "s-low";}
@@ -114,11 +116,11 @@ if (o.pid === pid && o.stock!== false) list.push({ s, si, o, oi});
 return list;
 }
 function showProduct(pid, sort){
-view = { type: "product", pid, sort: sort || "price"};
+view = { type: "product", pid, sort: sort || "price"}; page = 1;
 render();
 document.getElementById("main").scrollIntoView();
 }
-function backToNav(){ view = { type: "cats"}; render();}
+function backToNav(){ view = { type: "cats"}; page = 1; render();}
 
 function offerCard(it, idx){
 const { s, si, o, oi} = it;
@@ -136,6 +138,38 @@ return `<div class="card offer">
 </div>`;
 }
 
+
+function pagerHTML(total){
+const pages = Math.max(1, Math.ceil(total / pageSize));
+if (page > pages) page = pages;
+let nums = [];
+for (let i = 1; i <= pages; i++) {
+if (i === 1 || i === pages || Math.abs(i - page) <= 2) nums.push(i);
+else if (nums[nums.length - 1] !== "…") nums.push("…");
+}
+const btns = nums.map(n => n === "…" ? `<span class="pinfo">…</span>`
+: `<button class="${n === page ? "active" : ""}" onclick="goPage(${n})">${n}</button>`).join("");
+return `<div class="pager">
+<button onclick="goPage(${page - 1})" ${page <= 1 ? "disabled" : ""}>上一页</button>${btns}
+<button onclick="goPage(${page + 1})" ${page >= pages ? "disabled" : ""}>下一页</button>
+<span class="pinfo">共 ${total} 个 · 第 ${page}/${pages} 页</span>
+<label class="psize">每页 <select onchange="setPageSize(this.value)">${[20,30,50,100].map(n =>
+`<option value="${n}" ${n === pageSize ? "selected" : ""}>${n} 个</option>`).join("")}</select></label>
+</div>`;
+}
+function goPage(n){
+const total = view.type === "product" ? offersFor(view.pid).length : filtered(activeCat).length;
+page = Math.min(Math.max(1, n), Math.max(1, Math.ceil(total / pageSize)));
+render();
+document.getElementById("main").scrollIntoView();
+}
+function setPageSize(v){
+pageSize = +v; page = 1;
+try { localStorage.setItem("kamiPageSize", v); } catch(e){}
+render();
+}
+function pageSlice(list){ return list.slice((page - 1) * pageSize, page * pageSize); }
+
 function renderProduct(){
 const { pid, sort} = view;
 const meta = PRODUCTS[pid] || { name: pid, icon: "🏷️"};
@@ -152,7 +186,9 @@ main.innerHTML = `
 <button class="${sort === "score"? "active": ""}" onclick="showProduct('${pid}','score')">🛡️ 按可靠度排序</button>
 </div>
 <p class="fxnote">跨币种按约算汇率折算排序（1 USD≈7.2 CNY），价格以商家页面实时为准，下单前请核对。</p>
-<div class="grid">${list.map((it, i) => offerCard(it, i)).join("") || `<div class="empty">暂无在售信息</div>`}</div>
+${pagerHTML(list.length)}
+<div class="grid">${pageSlice(list).map((it, i) => offerCard(it, (page - 1) * pageSize + i)).join("") || `<div class="empty">暂无在售信息</div>`}</div>
+${pagerHTML(list.length)}
 </section>`;
 }
 
@@ -221,18 +257,19 @@ const cats = [["all", "全部"]].concat(Object.entries(CATS).map(([k, v]) => [k,
 nav.innerHTML = cats.map(([k, label]) =>
 `<button class="${k === activeCat? "active": ""}" onclick="setCat('${k}')">${label}</button>`).join("");
 const main = document.getElementById("main");
-const showCats = activeCat === "all"? Object.keys(CATS): [activeCat];
+const list = filtered(activeCat);
 let html = "";
-if (activeCat === "all" && !query) html += pinnedHTML() + featHTML();
-showCats.forEach(c => {
-const list = filtered(c);
-if (activeCat!== "all" && list.length === 0) { html += `<div class="empty">没有匹配的结果，换个关键词试试。</div>`; return;}
-if (list.length === 0) return;
-html += `<section class="cat"><h2>${CATS[c].icon} ${CATS[c].name} <span class="count">${list.length} 个 · 按可靠度排序</span></h2><div class="grid">`;
-html += list.map((s, i) => cardHTML(s, i)).join("");
-html += `</div></section>`;
-});
-if (!html) html = `<div class="empty">没有匹配的结果，换个关键词试试。</div>`;
+if (activeCat === "all" && !query && page === 1) html += pinnedHTML() + featHTML();
+if (!list.length) {
+html += `<div class="empty">没有匹配的结果，换个关键词试试。</div>`;
+} else {
+const title = query ? `搜索结果` : (activeCat === "all" ? "全部网站" : `${CATS[activeCat].icon} ${CATS[activeCat].name}`);
+html += `<section class="cat"><h2>${title} <span class="count">${list.length} 个 · 按可靠度排序</span></h2>`;
+html += pagerHTML(list.length);
+html += `<div class="grid">` + pageSlice(list).map((s, i) => cardHTML(s, (page - 1) * pageSize + i)).join("") + `</div>`;
+html += pagerHTML(list.length);
+html += `</section>`;
+}
 main.innerHTML = html;
 }
 
@@ -243,9 +280,9 @@ if (view.type === "product") renderProduct(); else renderCats();
 document.getElementById("updated").textContent = "数据更新于 " + (UPDATED_AT || "");
 }
 
-function setCat(c){ activeCat = c; view = { type: "cats"}; render(); document.getElementById("main").scrollIntoView();}
-function doSearch(){ query = document.getElementById("q").value.trim().toLowerCase(); view = { type: "cats"}; render();}
-document.getElementById("q").addEventListener("input", e => { query = e.target.value.trim().toLowerCase(); view = { type: "cats"}; render();});
+function setCat(c){ activeCat = c; view = { type: "cats"}; page = 1; render(); document.getElementById("main").scrollIntoView();}
+function doSearch(){ query = document.getElementById("q").value.trim().toLowerCase(); view = { type: "cats"}; page = 1; render();}
+document.getElementById("q").addEventListener("input", e => { query = e.target.value.trim().toLowerCase(); view = { type: "cats"}; page = 1; render();});
 document.getElementById("q").addEventListener("keydown", e => { if (e.key === "Enter") e.preventDefault();});
 
 function formData(){

@@ -120,6 +120,41 @@ footer .warn{max-width:720px;margin:0 auto 12px;color:#8A5A1E}
 .spec{color:var(--muted);font-size:12.5px}
 .miniprods{display:flex;flex-wrap:wrap;gap:6px}
 .miniprod{font-size:12.5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font-family:inherit;color:var(--ink)}
+
+/* 2026-12-25 手机适配 + 分页 */
+html,body{overflow-x:hidden}
+body{width:100%}
+main,.hotwrap{width:100%}
+.grid{grid-template-columns:minmax(0,1fr)}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card,.feat-card,.hot-card{min-width:0}
+.desc,.host,.chip,.risk,.verified,.c-sub,footer p,section.panel p{overflow-wrap:anywhere}
+.searchbar input{min-width:0}
+.searchbar button{flex:0 0 auto}
+.hot-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:640px){.hot-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.feat-grid{grid-template-columns:minmax(0,1fr)}
+@media(min-width:640px){.feat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pager{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 4px}
+.pager button,.pager select{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer;color:var(--ink);font-family:inherit}
+.pager button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pager button:disabled{opacity:.4;cursor:default}
+.pager .pinfo{font-size:13px;color:var(--muted)}
+.pager .psize{margin-left:auto;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+@media(max-width:640px){
+  header.hero{padding:34px 14px 24px}
+  header.hero h1{font-size:28px;letter-spacing:5px}
+  main{padding:16px 12px 36px}
+  .hotwrap{padding:14px 12px 0}
+  section.panel{padding:18px 14px}
+  .searchbar{padding:0}
+  .searchbar button{padding:0 16px}
+  .pager{gap:6px}
+  .pager button,.pager select{padding:7px 11px}
+  .pager .psize{margin-left:0}
+  footer{padding:24px 14px}
+}
 </style>
 
 </head>
@@ -137,7 +172,7 @@ footer .warn{max-width:720px;margin:0 auto 12px;color:#8A5A1E}
 <section class="hotwrap" id="hot-products" aria-label="热门商品比价"></section>
 <main id="main"></main>
 
-<section class="panel" style="max-width:1080px;margin:0 auto 24px" id="submit-panel">
+<section class="panel" style="max-width:1080px;width:calc(100% - 28px);margin:0 auto 24px" id="submit-panel">
   <div style="padding:0 12px">
   <h2>提交收录</h2>
   <p style="font-size:13.5px;color:var(--muted)">发现新的发卡 / 账号 / 卡密网站？填写后可通过 GitHub Issue 或邮件自动提交，申请后约 2 天审核，合格收录上线，标准太差（打不开/无在售/诈骗仿冒）不收。</p>
@@ -163,7 +198,7 @@ footer .warn{max-width:720px;margin:0 auto 12px;color:#8A5A1E}
 </section>
 
 
-<section class="panel" style="max-width:1080px;margin:0 auto 24px" id="ad-panel">
+<section class="panel" style="max-width:1080px;width:calc(100% - 28px);margin:0 auto 24px" id="ad-panel">
   <div style="padding:0 12px">
   <h2>📌 置顶广告位 · 100 USDT / 月</h2>
   <p style="font-size:13.5px;color:var(--muted)">已收录网站可购买首页置顶展示 30 天，价格 <b>100 USDT/月</b>。付款到 BSC（BEP20）USDT 地址：<br><code style="word-break:break-all">0x5b56e7821b2a5a765d4dc0280f6e6e80158b3509</code></p>
@@ -185,22 +220,22 @@ window.open('https://github.com/jxsite/kami-nav/issues/new?title='+encodeURIComp
 return false;}
 </script>
 
-<section class="panel" style="max-width:1080px;margin:0 auto 24px" id="contact-panel">
+<section class="panel" style="max-width:1080px;width:calc(100% - 28px);margin:0 auto 24px" id="contact-panel">
   <div style="padding:0 12px" class="contact">
   <h2>商务合作</h2>
   <p>收录申请、广告合作、数据纠错，欢迎联系：</p>
   <p>📧 邮箱：<a href="mailto:hhvip8@gmail.com">hhvip8@gmail.com</a></p>
-  <p>𝕏 &nbsp;X：<a href="https://x.com/XBumei" target="_blank" rel="noopener">@XBumei</a></p>
+  <p>𝕏 &nbsp;X：<a href="https://x.com/zhegemin" target="_blank" rel="noopener">@zhegemin（诸葛明）</a></p>
   </div>
 </section>
 
 <footer>
   <p class="warn">⚠️ 风险提示：本站仅收录公开网站信息并做可访问性与公开信号核验，排序不构成购买推荐。虚拟商品交易存在跑路、封号、货不对版等风险，下单前请自行核实、小额试单，风险自负。</p>
   <p>卡密导航 · 数据每日自动验证更新 · <a href="catalog.html" style="color:var(--muted)">全部收录（文字版）</a> · <a href="llms.txt" style="color:var(--muted)">llms.txt</a> · <a href="sitemap.xml" style="color:var(--muted)">sitemap</a></p>
-  <p>联系邮箱：<a href="mailto:hhvip8@gmail.com" style="color:var(--muted)">hhvip8@gmail.com</a> · <span id="busuanzi_container_site_pv">本站总访问量 <span id="busuanzi_value_site_pv"></span> 次</span><span id="busuanzi_container_site_uv"> · 访客 <span id="busuanzi_value_site_uv"></span> 人</span></p>
+  <p>联系邮箱：<a href="mailto:hhvip8@gmail.com" style="color:var(--muted)">hhvip8@gmail.com</a> · <span id="site-stats">本站总访问量 <b id="site-pv">…</b> 次 · 访客 <b id="site-uv">…</b> 人次</span></p>
 </footer>
 <div class="toast" id="toast"></div>
 <script src="data.js"></script>
 <script src="app.js"></script>
-<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script>new Image().src='https://tapecard.net/nav-stats/c?s=kami&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer)</script>
+<script>new Image().src='https://tapecard.net/nav-stats/c?s=kami&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer);
+setTimeout(function(){fetch('https://tapecard.net/nav-stats/total?s=kami').then(function(r){return r.json()}).then(function(d){document.getElementById('site-pv').textContent=d.pv;document.getElementById('site-uv').textContent=d.uv;}).catch(function(){var e=document.getElementById('site-stats');if(e)e.textContent='';});},600);</script>

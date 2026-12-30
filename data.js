@@ -2,7 +2,7 @@
    name: 网站名, url: 首页地址, category: faka|kami|ai-account|game-topup,
    desc: 一句话简介, score: 可靠度0-100, signals: 加分依据[], risks: 风险点[],
    verified: 验证日期, status: ok|down, down_days: 连续无法访问天数 */
-const UPDATED_AT = "2026-12-29";
+const UPDATED_AT = "2026-12-30";
 const SITES = [
   {
     "category": "kami",
@@ -16,7 +16,7 @@ const SITES = [
         "name": "Elden Ring（PC Steam Key）",
         "pid": "steam-key",
         "price": 33.92,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "标准版",
         "stock": false
       }
@@ -36,7 +36,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://greenmangaming.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -54,7 +54,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://seagm.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -68,7 +68,7 @@ const SITES = [
         "name": "iTunes Gift Card JPY 15,000 (JP)",
         "pid": "apple-gift",
         "price": 16302.09,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "15000日元/日区",
         "stock": true
       }
@@ -84,7 +84,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://offgamers.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -97,8 +97,8 @@ const SITES = [
         "currency": "USD",
         "name": "Elden Ring (PC) - Steam Key - EUROPE",
         "pid": "steam-key",
-        "price": 37.29,
-        "pverified": "2026-12-29",
+        "price": 36.86,
+        "pverified": "2026-12-30",
         "spec": "标准版/欧区",
         "stock": true
       },
@@ -108,7 +108,7 @@ const SITES = [
         "name": "Netflix Account Basic 1 Month - GLOBAL",
         "pid": "netflix",
         "price": 6.0,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Basic 1个月/成品账号直登",
         "stock": true
       },
@@ -118,7 +118,7 @@ const SITES = [
         "name": "Spotify Premium Subscription Card Individual 12 Months",
         "pid": "spotify",
         "price": 29.17,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "个人版12个月",
         "stock": false
       }
@@ -136,7 +136,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.g2a.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -149,8 +149,8 @@ const SITES = [
         "currency": "EUR",
         "name": "Elden Ring EU Steam CD Key",
         "pid": "steam-key",
-        "price": 28.08,
-        "pverified": "2026-12-29",
+        "price": 31.99,
+        "pverified": "2026-12-30",
         "spec": "标准版/欧区",
         "stock": true
       }
@@ -168,7 +168,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.kinguin.net",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -181,8 +181,8 @@ const SITES = [
         "currency": "USD",
         "name": "Elden Ring (PC) Steam Key NORTH AMERICA",
         "pid": "steam-key",
-        "price": 36.68,
-        "pverified": "2026-12-29",
+        "price": 36.61,
+        "pverified": "2026-12-30",
         "spec": "标准版/北美区",
         "stock": true
       }
@@ -200,7 +200,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.eneba.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -213,8 +213,8 @@ const SITES = [
         "currency": "USD",
         "name": "Elden Ring（Steam Key）",
         "pid": "steam-key",
-        "price": 43.97,
-        "pverified": "2026-12-29",
+        "price": 43.8,
+        "pverified": "2026-12-30",
         "spec": "标准版/欧区",
         "stock": true
       }
@@ -233,7 +233,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mmoga.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -246,8 +246,8 @@ const SITES = [
         "currency": "USD",
         "name": "Elden Ring（Steam PC Key）",
         "pid": "steam-key",
-        "price": 183.9,
-        "pverified": "2026-12-29",
+        "price": 183.11,
+        "pverified": "2026-12-30",
         "spec": "标准版",
         "stock": false
       }
@@ -266,7 +266,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://hrkgame.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -280,7 +280,7 @@ const SITES = [
         "name": "游戏账号（C2C议价）",
         "pid": "game-account",
         "price": null,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "",
         "stock": true
       }
@@ -302,7 +302,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://jiaoyimao.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -398,7 +398,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://accountboy.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -412,7 +412,7 @@ const SITES = [
         "name": "GPT-6 ChatGPT",
         "pid": "gpt-plus",
         "price": 4.83,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "合租/月",
         "stock": true
       },
@@ -422,7 +422,7 @@ const SITES = [
         "name": "Spotify",
         "pid": "spotify",
         "price": 3.17,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "合租/月",
         "stock": true
       },
@@ -432,7 +432,7 @@ const SITES = [
         "name": "Netflix",
         "pid": "netflix",
         "price": 3.49,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "合租起/月",
         "stock": true
       },
@@ -442,7 +442,7 @@ const SITES = [
         "name": "Midjourney Standard",
         "pid": "midjourney",
         "price": 9.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "共享/1个月（4.9分卖家款$13）",
         "stock": true
       }
@@ -462,7 +462,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gamsgo.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -496,7 +496,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://5173.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -530,7 +530,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://g2g.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -563,7 +563,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.playerauctions.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -577,7 +577,7 @@ const SITES = [
         "name": "游戏账号（C2C议价）",
         "pid": "game-account",
         "price": null,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "",
         "stock": true
       }
@@ -596,7 +596,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://dd373.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -620,7 +620,7 @@ const SITES = [
         "name": "Claude Pro 月卡｜iOS 充值卡",
         "pid": "claude",
         "price": 199,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "iOS充值卡/月",
         "stock": false
       }
@@ -642,7 +642,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://tangguo.app/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -656,7 +656,7 @@ const SITES = [
         "name": "ChatGPT Plus/Pro",
         "pid": "gpt-plus",
         "price": 138,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "人工代充起/月",
         "stock": true
       },
@@ -686,7 +686,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.huiai.shop/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -707,7 +707,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shop.pockyt.io/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -762,7 +762,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://sukai.ai/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -784,7 +784,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://55ai.net/",
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "products": [
       {
         "buy_url": "https://55ai.net/",
@@ -838,7 +838,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.fanatical.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -861,7 +861,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.cdkeys.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -883,7 +883,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://bittopup.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -904,7 +904,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://nf.video",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -927,7 +927,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.z2u.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -949,7 +949,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://groupbuyseo.org",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -971,7 +971,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://aishop.homes/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -992,7 +992,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ka-cn.vip",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -1013,7 +1013,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.cardmvp.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1035,7 +1035,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://cn.goingbus.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1049,7 +1049,7 @@ const SITES = [
         "name": "ChatGPT-Plus官方充值-自助卡密充值-菲区",
         "pid": "gpt-plus",
         "price": 155.4,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "官方充值·自助卡密充值·菲区",
         "stock": false
       },
@@ -1059,7 +1059,7 @@ const SITES = [
         "name": "ChatGPT-Pro 100官方充值-自助卡密充值-智利区",
         "pid": "gpt-pro",
         "price": 882,
-        "pverified": "2026-12-26",
+        "pverified": "2026-12-30",
         "spec": "官方充值·自助卡密充值·智利区",
         "stock": false
       },
@@ -1069,7 +1069,7 @@ const SITES = [
         "name": "ChatGPT-Pro 200官方充值-自助卡密充值-菲区",
         "pid": "gpt-pro",
         "price": 1313,
-        "pverified": "2026-12-22",
+        "pverified": "2026-12-30",
         "spec": "官方充值·自助卡密充值·菲区",
         "stock": false
       },
@@ -1099,7 +1099,7 @@ const SITES = [
         "name": "Muse 成品号（微软邮箱·验证码登录）",
         "pid": "claude",
         "price": 7.8,
-        "pverified": "2026-12-20",
+        "pverified": "2026-12-30",
         "spec": "微软邮箱·验证码登录",
         "stock": false
       }
@@ -1124,7 +1124,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://willam.ka8.ai/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1147,12 +1147,12 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shop.moct.cloud",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
     "desc": "游戏 DMA 作弊卡密小店，主营 OW2/CS2/ARC Raiders 等作弊软件月卡与 PUBG 硬件 ID 重置，自动发卡。",
-    "down_days": 33,
+    "down_days": 34,
     "name": "dma小店",
     "products": [],
     "risks": [
@@ -1160,7 +1160,7 @@ const SITES = [
       "运营主体不明",
       "无客服与退款政策公示",
       "SSL 证书已过期（2026-09-11），访问时浏览器会显示安全警告",
-      "连续33天无法访问（URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ）"
+      "连续34天无法访问（URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ）"
     ],
     "score": 0,
     "signals": [
@@ -1169,7 +1169,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://dmakk.top",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1190,7 +1190,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://feifeivip.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1224,7 +1224,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://getgpt.pro",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1238,7 +1238,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 169,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "账号续费·1个月",
         "stock": true
       },
@@ -1248,7 +1248,7 @@ const SITES = [
         "name": "Claude Pro 充值",
         "pid": "claude",
         "price": 189,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "账号续费·1个月",
         "stock": true
       }
@@ -1270,7 +1270,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://payai.plus",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1305,7 +1305,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://plusgo.pro",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1350,7 +1350,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://goplus.pro",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1364,7 +1364,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 184,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "自有账号充值·官方订阅同等权益",
         "stock": true
       }
@@ -1385,7 +1385,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://payforchat.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1399,7 +1399,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 165,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "165元起·按阶梯时长定价",
         "stock": true
       },
@@ -1409,7 +1409,7 @@ const SITES = [
         "name": "Claude Pro",
         "pid": "claude",
         "price": 299,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "185元起·按阶梯时长定价",
         "stock": true
       }
@@ -1429,7 +1429,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://xingqiaosub.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1450,7 +1450,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://digitalchose.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -1471,7 +1471,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://openshop.com.hk",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -1494,7 +1494,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://tg999.top",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1514,7 +1514,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://xiyanchuhai.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1528,7 +1528,7 @@ const SITES = [
         "name": "ChatGPT Plus 月卡｜菲区官方正规卡充",
         "pid": "gpt-plus",
         "price": 125,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月卡·菲区官方正规卡充",
         "stock": true
       },
@@ -1538,7 +1538,7 @@ const SITES = [
         "name": "ChatGPT Plus 月卡｜iOS 官方正规充值",
         "pid": "gpt-plus",
         "price": 150,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月卡·iOS官方正规充值",
         "stock": true
       },
@@ -1548,7 +1548,7 @@ const SITES = [
         "name": "Claude Pro 月卡｜IOS官方正规充值",
         "pid": "claude",
         "price": 159,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月卡·IOS官方正规充值",
         "stock": false
       }
@@ -1567,7 +1567,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ai-airdrop.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1588,19 +1588,19 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://oldgmailbuy.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
     "desc": "2023 年 12 月成立的 AI 代充杂货铺，主营 ChatGPT/Claude 等代充卡密，7×24 自动发货，带分销返利与分站加盟体系。",
-    "down_days": 1,
+    "down_days": 2,
     "name": "AI杂货铺",
     "products": [],
     "risks": [
       "ICP 备案未见",
       "退款售后政策未明确",
       "第三方口碑待查",
-      "连续1天无法访问（URLError: <urlopen error timed out>）"
+      "连续2天无法访问（URLError: <urlopen error timed out>）"
     ],
     "score": 0,
     "signals": [
@@ -1612,7 +1612,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://store.ai-headshot.net",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1634,7 +1634,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://littlemagic8.github.io/gptplus/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -1656,7 +1656,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.topuplive.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1678,7 +1678,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://tgcz.cc",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1713,7 +1713,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gptibo.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1727,7 +1727,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 133,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月付·135元/月·人工充值",
         "stock": true
       }
@@ -1746,7 +1746,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://12gpt.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -1769,7 +1769,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://cods.io/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -1791,7 +1791,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.hablax.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -1810,7 +1810,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://antnum.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -1832,7 +1832,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gameflip.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1854,7 +1854,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://pateway.ai/?ch=1tsfr51",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -1875,7 +1875,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mmopixel.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -1893,12 +1893,12 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://jour-cards.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
     "desc": "GPT/Claude Max/Gemini Pro/Grok 代充，TG客服对接",
-    "down_days": 24,
+    "down_days": 25,
     "name": "笔墨小铺 BmoPlus",
     "products": [],
     "risks": [
@@ -1907,7 +1907,7 @@ const SITES = [
       "售后政策未明确",
       "支付方式未在首页明示",
       "域名无法访问（DNS 失效 NXDOMAIN，2026-12-06；证书验证失败，2026-12-07 VPS 复核）",
-      "连续24天无法访问（URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ）"
+      "连续25天无法访问（URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ）"
     ],
     "score": 0,
     "signals": [
@@ -1917,7 +1917,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://shop.bmoplus.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -1938,7 +1938,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://aigocode.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -1960,7 +1960,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.instant-gaming.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -1983,7 +1983,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gamivo.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2004,7 +2004,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.dlgamer.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2036,7 +2036,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gvgmall.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2058,7 +2058,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.eldorado.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2078,7 +2078,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buysellvouchers.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2098,7 +2098,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://cnlgaming.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2116,7 +2116,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.startselect.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -2130,7 +2130,7 @@ const SITES = [
         "name": "ChatGPT Plus 独享账号 3个月",
         "pid": "gpt-plus",
         "price": 23.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "独享/自动发货",
         "stock": true
       }
@@ -2147,7 +2147,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://digitallicense.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2165,7 +2165,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ppgame.tw/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2183,7 +2183,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gamecardsdirect.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2201,7 +2201,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://maximuscards.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2214,8 +2214,8 @@ const SITES = [
         "currency": "USD",
         "name": "Windows 11 Pro Retail CD Key",
         "pid": "windows-key",
-        "price": 8.33,
-        "pverified": "2026-12-29",
+        "price": 8.29,
+        "pverified": "2026-12-30",
         "spec": "Retail 25位激活码/邮件即时发货",
         "stock": true
       }
@@ -2235,7 +2235,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://royalcdkeys.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -2255,17 +2255,17 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://k4g.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
     "desc": "三角洲行动租号平台（原悠悠游戏服务网），哈夫币与物资打包出租，扫码/账密上号。",
-    "down_days": 22,
+    "down_days": 23,
     "name": "UU898（悠悠游戏服务网）",
     "risks": [
       "公开页面信息有限，客服/退款/第三方口碑未独立核验",
       "首页连接超时（VPS 超时 + live browser ERR_TIMED_OUT，2026-12-08 复核）",
-      "连续22天无法访问（URLError: <urlopen error timed out>）"
+      "连续23天无法访问（URLError: <urlopen error timed out>）"
     ],
     "score": 0,
     "signals": [
@@ -2274,7 +2274,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://uu898.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2295,7 +2295,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://vcgamers.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2340,7 +2340,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.ldshop.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2362,7 +2362,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://manabuy.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2385,7 +2385,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.lootbar.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2399,7 +2399,7 @@ const SITES = [
         "name": "MLBB 钻石",
         "pid": "mlbb-14-diamond",
         "price": 1.09,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "14钻石 UID+ZoneID直充",
         "stock": true
       },
@@ -2409,7 +2409,7 @@ const SITES = [
         "name": "MLBB 每周钻石通行证",
         "pid": "mlbb-weekly-pass",
         "price": 9.3,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "80钻石即时+每日20钻石×7天",
         "stock": true
       },
@@ -2419,7 +2419,7 @@ const SITES = [
         "name": "MLBB 暮光通行证",
         "pid": "mlbb-twilight-pass",
         "price": 46.7,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "UID直充",
         "stock": true
       }
@@ -2439,7 +2439,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.codashop.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2458,7 +2458,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gamersgate.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2471,8 +2471,8 @@ const SITES = [
         "currency": "USD",
         "name": "Last Epoch 游戏密钥",
         "pid": "last-epoch-key",
-        "price": 5.43,
-        "pverified": "2026-12-29",
+        "price": 5.4,
+        "pverified": "2026-12-30",
         "spec": "Steam 激活（目录页起价）",
         "stock": true
       },
@@ -2482,7 +2482,7 @@ const SITES = [
         "name": "Sea of Thieves 远古金币 150",
         "pid": "sea-of-thieves-coins-150",
         "price": 16,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "PSN 充值码",
         "stock": true
       },
@@ -2510,7 +2510,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ggsel.net",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2524,7 +2524,7 @@ const SITES = [
         "name": "iTunes Gift Card JP",
         "pid": "apple-gift-jp-500",
         "price": 4.24,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "500 JPY 日区",
         "stock": false
       },
@@ -2534,7 +2534,7 @@ const SITES = [
         "name": "iTunes Gift Card JP",
         "pid": "apple-gift-jp-1000",
         "price": 8.48,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1000 JPY 日区",
         "stock": false
       }
@@ -2550,7 +2550,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://2game.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2570,7 +2570,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.humblebundle.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2590,7 +2590,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.mtcgame.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2610,7 +2610,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.oyunfor.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -2624,7 +2624,7 @@ const SITES = [
         "name": "Claude Pro 月充",
         "pid": "claude-pro",
         "price": 189,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Claude Pro 月度套餐充值卡密",
         "stock": true
       }
@@ -2644,7 +2644,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://upclaude.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -2658,7 +2658,7 @@ const SITES = [
         "name": "GlobalGPT 订阅",
         "pid": "globalgpt-subscription",
         "price": 5.75,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "起步价，年付",
         "stock": true
       }
@@ -2675,7 +2675,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.glbgpt.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -2689,7 +2689,7 @@ const SITES = [
         "name": "1min.AI PRO",
         "pid": "1minai-pro",
         "price": 6.5,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "PRO 档，月付",
         "stock": true
       }
@@ -2707,7 +2707,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://1min.ai/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2729,7 +2729,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.kaleoz.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2750,7 +2750,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://keygold.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2772,7 +2772,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://elitedias.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2794,7 +2794,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gpdsgameshop.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2813,7 +2813,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://driffle.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -2827,7 +2827,7 @@ const SITES = [
         "name": "IndieGala 限时游戏捆绑包",
         "pid": "game-bundle",
         "price": 3.49,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "多款游戏Steam Key合集（如17 Key合集），价格随捆绑包浮动",
         "stock": true
       }
@@ -2844,7 +2844,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.indiegala.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -2858,7 +2858,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充",
         "pid": "gpt-plus",
         "price": 175,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "自有账号，按页面指引自助兑换",
         "stock": true
       },
@@ -2878,7 +2878,7 @@ const SITES = [
         "name": "Gemini Pro",
         "pid": "gemini-pro",
         "price": 199,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "家庭组/自有账号多档，会员权益质保一个月",
         "stock": true
       }
@@ -2896,7 +2896,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://chonggrok.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -2917,7 +2917,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://aicz123.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -2937,7 +2937,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://aifory.pro/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -2951,7 +2951,7 @@ const SITES = [
         "name": "AiZolo Pro 全能 AI 订阅",
         "pid": "all-in-one",
         "price": 9.9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "多模型并排对话，300 万 tokens/月",
         "stock": true
       }
@@ -2968,7 +2968,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://aizolo.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -2982,7 +2982,7 @@ const SITES = [
         "name": "Steam 游戏账号",
         "pid": "game-account",
         "price": 1.2,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "新号/单游戏/捆绑包多档，成品号 1.20 美元起",
         "stock": true
       }
@@ -3000,7 +3000,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.u7buy.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -3014,7 +3014,7 @@ const SITES = [
         "name": "Windows 11 Pro 终身密钥（全球版）",
         "pid": "windows-key",
         "price": 6.6,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "OEM, Global, 即时交付",
         "stock": true
       },
@@ -3024,7 +3024,7 @@ const SITES = [
         "name": "Phantom Blade Zero 标准版 Steam 密钥",
         "pid": "steam-key",
         "price": 55.09,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "PC Steam Key, Global",
         "stock": true
       }
@@ -3043,7 +3043,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gamers-outlet.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -3067,7 +3067,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://xiaoyangplus.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -3089,7 +3089,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.midasbuy.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -3103,7 +3103,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 4.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1 个月",
         "stock": true
       }
@@ -3123,7 +3123,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://accountbot.org/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -3137,7 +3137,7 @@ const SITES = [
         "name": "原神 6480+1600 创世结晶",
         "pid": "genshin-6480",
         "price": 85.39,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "UID 直充",
         "stock": true
       },
@@ -3167,7 +3167,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://treabar.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -3201,7 +3201,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.enjoygm.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -3224,7 +3224,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.bitrefill.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -3248,7 +3248,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gameseal.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -3261,8 +3261,8 @@ const SITES = [
         "currency": "USD",
         "name": "中国区 Apple ID 充值（人工直充）",
         "pid": "apple-gift",
-        "price": 9.13,
-        "pverified": "2026-12-29",
+        "price": 9.14,
+        "pverified": "2026-12-30",
         "spec": "50元起，50/100/300/500/1000+元面额",
         "stock": true
       }
@@ -3282,7 +3282,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.158card.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -3305,7 +3305,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gameboost.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -3319,7 +3319,7 @@ const SITES = [
         "name": "HELLDIVERS 2 Steam Key Global（标准版）",
         "pid": "steam-key",
         "price": 680000,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Steam 全球激活码，永久入库",
         "stock": true
       },
@@ -3348,7 +3348,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://kamikey.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -3369,7 +3369,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buffbuff.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -3422,7 +3422,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://claudemax.shop/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -3436,7 +3436,7 @@ const SITES = [
         "name": "ChatGPT Plus 1个月 私人号（印度渠道）",
         "pid": "gpt-plus",
         "price": 3.5,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "25–28天，24小时质保，含 Codex",
         "stock": true
       },
@@ -3446,7 +3446,7 @@ const SITES = [
         "name": "ChatGPT Plus 1个月（ApplePay VCC 渠道）",
         "pid": "gpt-plus",
         "price": 5.2,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "25–28天，10天质保，Gmail/iCloud 邮箱",
         "stock": true
       },
@@ -3456,7 +3456,7 @@ const SITES = [
         "name": "ChatGPT Plus 1个月 私人号（巴西渠道）",
         "pid": "gpt-plus",
         "price": 3.8,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "25–28天，1小时登录质保",
         "stock": false
       }
@@ -3476,7 +3476,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://babay.web.id/chatgpt-global",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -3490,7 +3490,7 @@ const SITES = [
         "name": "ChatGPT Go 个人可续费",
         "pid": "gpt-go",
         "price": 799,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "同一账号每月续费，30天质保",
         "stock": true
       },
@@ -3500,7 +3500,7 @@ const SITES = [
         "name": "ChatGPT Plus 个人可续费",
         "pid": "gpt-plus",
         "price": 2699,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "同一账号每月续费，聊天记录保留",
         "stock": true
       },
@@ -3529,7 +3529,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://infinitydigitalshop.com/product/chatgpt-plus/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -3573,7 +3573,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://yaoyao.chat/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -3625,12 +3625,12 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gamebillet.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
     "desc": "出售共享式 Claude Pro / Max 账号许可密钥的欧洲站，按 30 天计费，付款后在页面自动捕获官方邮箱登录链接。",
-    "down_days": 27,
+    "down_days": 28,
     "name": "CheapClaude",
     "products": [
       {
@@ -3667,7 +3667,7 @@ const SITES = [
     "risks": [
       "域名较新，运营时长未知",
       "第三方口碑样本未见，介于拼团合租模式",
-      "连续27天无法访问（URLError: <urlopen error [Errno -3] Temporary failure in name resoluti）"
+      "连续28天无法访问（URLError: <urlopen error [Errno -3] Temporary failure in name resoluti）"
     ],
     "score": 0,
     "signals": [
@@ -3678,7 +3678,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://cheapclaude.online/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -3697,7 +3697,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://keys-shop.in/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -3717,7 +3717,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://electronicfirst.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -3738,7 +3738,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://arorashop.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -3761,7 +3761,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://joytify.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -3783,7 +3783,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://keysfan.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -3805,7 +3805,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://moogold.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -3819,7 +3819,7 @@ const SITES = [
         "name": "ChatGPT Plus 共享账号",
         "pid": "gpt-plus",
         "price": 3.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "共享账号 / 自动 OTP / 3-7 人分组 / 1-12 个月",
         "stock": true
       }
@@ -3840,7 +3840,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://follownic.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -3860,7 +3860,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gamesplanet.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -3880,7 +3880,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.wingamestore.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -3912,7 +3912,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://hstockplus.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -3944,7 +3944,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gptpro.uk/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -3976,7 +3976,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://nexone.ph",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -4008,7 +4008,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gamesdrop.io",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -4022,7 +4022,7 @@ const SITES = [
         "name": "Elden Ring（Steam Key Global）",
         "pid": "steam-key",
         "price": 25.32,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "标准版/全球区",
         "stock": true
       }
@@ -4041,7 +4041,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.digidang.com/en",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4055,7 +4055,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 198,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月付/自动激活",
         "stock": true
       }
@@ -4075,7 +4075,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://fastgptplus.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4089,7 +4089,7 @@ const SITES = [
         "name": "X账号 2021年注册老号",
         "pid": "x-account",
         "price": 150,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "150-300粉、含邮箱/2FA/Token",
         "stock": true
       },
@@ -4120,7 +4120,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://accszone.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4134,7 +4134,7 @@ const SITES = [
         "name": "X账号 160k粉丝",
         "pid": "x-account",
         "price": 150000,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "160k粉丝、可议价",
         "stock": true
       }
@@ -4154,7 +4154,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://swapd.co/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4177,7 +4177,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://fameswap.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4200,18 +4200,18 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.middleman.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
     "desc": "2019年起自营慢养X账号的卖家，强调真实粉丝与原始邮箱交接，500+已售，交易走PlayerSells等平台托管。",
-    "down_days": 12,
+    "down_days": 13,
     "name": "Mexaccs",
     "products": [],
     "risks": [
       "买卖X账号违反X服务条款，账号有被封禁风险",
       "无固定标价，需按预算询价",
-      "连续12天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
+      "连续13天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
     ],
     "score": 0,
     "signals": [
@@ -4224,7 +4224,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://mexaccs.com/buy-twitter-accounts/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4247,7 +4247,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://accsbulk.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4299,7 +4299,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.accountprovide.com/x-pva-accounts",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4313,7 +4313,7 @@ const SITES = [
         "name": "X老号",
         "pid": "x-account",
         "price": 2,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "50个起购，套餐价$100",
         "stock": false
       }
@@ -4332,7 +4332,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://bulkaccounts.com/product/buy-aged-twitter-accounts",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4354,7 +4354,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buytwitter.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4377,8 +4377,8 @@ const SITES = [
         "currency": "EUR",
         "name": "Claude Max 5x 1个月",
         "pid": "claude",
-        "price": 155.75,
-        "pverified": "2026-12-20",
+        "price": 155.49,
+        "pverified": "2026-12-30",
         "spec": "成品号，多卖家挂单最低价",
         "stock": true
       },
@@ -4387,8 +4387,8 @@ const SITES = [
         "currency": "EUR",
         "name": "Claude Max 20x 1个月",
         "pid": "claude",
-        "price": 307.67,
-        "pverified": "2026-12-29",
+        "price": 308.85,
+        "pverified": "2026-12-30",
         "spec": "成品号，多卖家挂单最低价",
         "stock": true
       }
@@ -4406,7 +4406,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://funpay.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4439,7 +4439,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.rankmarket.org/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4471,7 +4471,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://cdkoffers.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4485,7 +4485,7 @@ const SITES = [
         "name": "Claude Pro 共享号 30天",
         "pid": "claude",
         "price": 11.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "含 Claude Code，全程保修",
         "stock": true
       },
@@ -4495,7 +4495,7 @@ const SITES = [
         "name": "Claude Max 5x 共享号 30天",
         "pid": "claude",
         "price": 39.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "含 Claude Code，全程保修",
         "stock": true
       },
@@ -4505,7 +4505,7 @@ const SITES = [
         "name": "Claude Max 20x 共享号 30天",
         "pid": "claude",
         "price": 109.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "含 Claude Code，全程保修",
         "stock": true
       }
@@ -4523,7 +4523,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://wasdlab.eu/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4545,7 +4545,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://escrozon.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4566,7 +4566,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://nosamai.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4589,7 +4589,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://zarinacc.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4603,7 +4603,7 @@ const SITES = [
         "name": "Gmail 老号（6个月）",
         "pid": "gmail",
         "price": 1,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "6个月老号",
         "stock": true
       },
@@ -4613,7 +4613,7 @@ const SITES = [
         "name": "Gmail 老号（1-2年）",
         "pid": "gmail",
         "price": 2,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1-2年老号",
         "stock": true
       },
@@ -4623,7 +4623,7 @@ const SITES = [
         "name": "Gmail 老号（9-11年）",
         "pid": "gmail",
         "price": 5,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "9-11年老号（最受欢迎）",
         "stock": true
       }
@@ -4642,7 +4642,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://oldgmb.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4656,7 +4656,7 @@ const SITES = [
         "name": "Gmail 老号",
         "pid": "gmail",
         "price": 2,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "老号 PVA",
         "stock": true
       }
@@ -4674,7 +4674,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://getpvatop.com/product/buy-old-gmail-accounts/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4695,7 +4695,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://getusasmm.com/product/buy-old-gmail-accounts/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4715,7 +4715,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://usabuyservice.com/product/buy-old-gmail-accounts/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4736,7 +4736,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buyvccusa.com/product/buy-gmail-accounts/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4757,7 +4757,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://usshopit.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4778,7 +4778,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://xomails.com/product/buy-gmail-accounts",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4798,7 +4798,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://digitalshopusa.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -4820,7 +4820,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://trustsmmbiz.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -4834,7 +4834,7 @@ const SITES = [
         "name": "一次性短信接码",
         "pid": "sms-verify",
         "price": 0.008,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "按次计费",
         "stock": true
       }
@@ -4854,7 +4854,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://5sim.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -4868,7 +4868,7 @@ const SITES = [
         "name": "一次性短信接码",
         "pid": "sms-verify",
         "price": 0.05,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "按次计费，20分钟有效",
         "stock": true
       }
@@ -4887,7 +4887,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://sms-man.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -4901,7 +4901,7 @@ const SITES = [
         "name": "短信验证",
         "pid": "sms-verify",
         "price": 0.1,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "按次计费，美国非VoIP号",
         "stock": true
       },
@@ -4911,7 +4911,7 @@ const SITES = [
         "name": "短期租号",
         "pid": "sms-rent",
         "price": 1.2,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1-14天租期，不限次收码",
         "stock": true
       }
@@ -4931,7 +4931,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.textverified.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -4945,7 +4945,7 @@ const SITES = [
         "name": "按条收码",
         "pid": "sms-verify",
         "price": 0.09,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "按条计费，美国非VoIP号",
         "stock": true
       },
@@ -4955,7 +4955,7 @@ const SITES = [
         "name": "日租号码",
         "pid": "sms-rent-day",
         "price": 1,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "24小时租期，不限次收码",
         "stock": true
       },
@@ -4965,7 +4965,7 @@ const SITES = [
         "name": "周租号码",
         "pid": "sms-rent-week",
         "price": 5,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "7天租期，不限次收码",
         "stock": true
       }
@@ -4984,7 +4984,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://rcvsms.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5036,7 +5036,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://sms-bus.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5050,7 +5050,7 @@ const SITES = [
         "name": "WhatsApp短信接码（美国）",
         "pid": "sms-verify",
         "price": 0.4386,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "按次计费",
         "stock": true
       },
@@ -5060,7 +5060,7 @@ const SITES = [
         "name": "Telegram短信接码（美国）",
         "pid": "sms-verify",
         "price": 0.2472,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "按次计费",
         "stock": true
       },
@@ -5070,7 +5070,7 @@ const SITES = [
         "name": "Google短信接码（美国）",
         "pid": "sms-verify",
         "price": 0.2112,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "按次计费",
         "stock": true
       }
@@ -5090,7 +5090,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://snsvirtual.com/en",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5112,7 +5112,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://longsms.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5134,7 +5134,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://hero-sms.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5155,7 +5155,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://tempsmss.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5177,7 +5177,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://7sim.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5197,7 +5197,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://receive-sms-online.info/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5217,7 +5217,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://yunjiema.top/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5238,7 +5238,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.supercloudsms.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5258,7 +5258,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.yunduanxin.xyz/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5278,7 +5278,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mianfeijiema.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5298,7 +5298,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.uoomsg.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5319,7 +5319,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://eomsg.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -5339,7 +5339,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.qc86.shop/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -5353,7 +5353,7 @@ const SITES = [
         "name": "Age of Empires III: Definitive Edition United States Civilization CD Key",
         "pid": "steam-key",
         "price": 4.49,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Steam CD Key",
         "stock": true
       },
@@ -5363,7 +5363,7 @@ const SITES = [
         "name": "Age of Empires: Definitive Edition CD Key Global",
         "pid": "steam-key",
         "price": 4.38,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Steam CD Key 全球版",
         "stock": true
       },
@@ -5373,7 +5373,7 @@ const SITES = [
         "name": "Age of Empires 4 Standard Edition Steam CD Key Global",
         "pid": "steam-key",
         "price": 42.09,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Steam CD Key 全球版标准版",
         "stock": true
       }
@@ -5389,7 +5389,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.cdkdeals.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5410,7 +5410,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.igv.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5432,7 +5432,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.epicnpc.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5446,7 +5446,7 @@ const SITES = [
         "name": "MapleStory N Neso",
         "pid": "game-currency",
         "price": 5.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "MapleStory N 游戏币",
         "stock": true
       }
@@ -5466,7 +5466,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.mmogah.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5486,7 +5486,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mmoauctions.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5508,7 +5508,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://metammo.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -5522,7 +5522,7 @@ const SITES = [
         "name": "ChatGPT Plus 账号",
         "pid": "gpt-plus",
         "price": 159000,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "价格区间 159000-379000 VND，含正版升级与共享两种形式",
         "stock": true
       }
@@ -5540,7 +5540,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://adshopkeys.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -5592,7 +5592,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mmdgpt.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5636,7 +5636,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.pzds.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5659,7 +5659,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://odealo.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -5673,7 +5673,7 @@ const SITES = [
         "name": "Cyberpunk 2077 PC Key",
         "pid": "steam-key",
         "price": 849,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "PC 密钥，12 个卖家报价，最低价为 Epic Games 账号形式，另有 Steam 礼物/GOG 密钥",
         "stock": true
       }
@@ -5693,7 +5693,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://savekeys.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -5712,7 +5712,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.igxc.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5732,7 +5732,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.goldah.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5752,7 +5752,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.aoeah.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5772,7 +5772,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.nitrobitz.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5792,7 +5792,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gold.razer.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -5812,7 +5812,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://baxity.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5832,7 +5832,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.kavip.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5852,7 +5852,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.fancube.org/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -5871,7 +5871,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://vgtopup.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -5904,7 +5904,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shop.monkeykgai.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -5924,18 +5924,18 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.cdkeysales.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
     "desc": "国内会员权益折扣充值平台，腾讯/爱奇艺/B站/网易云/京东等会员分类现货在售，微信/支付宝与小程序下单。",
-    "down_days": 28,
+    "down_days": 29,
     "name": "会优权益",
     "risks": [
       "“官方接口/官方直充”仅为站方自称，未验证",
       "首页混有 ¥0.21 分享码等超低价灰色商品",
       "第三方口碑证据仅为一篇推广软文",
-      "连续28天无法访问（RemoteDisconnected: Remote end closed connection without response）"
+      "连续29天无法访问（RemoteDisconnected: Remote end closed connection without response）"
     ],
     "score": 0,
     "signals": [
@@ -5946,7 +5946,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://www.huiuvip.cn/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -5988,7 +5988,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.yuplay.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -6002,7 +6002,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充（月起）",
         "pid": "gpt-plus",
         "price": 165,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "自有账号代充/月",
         "stock": true
       },
@@ -6012,7 +6012,7 @@ const SITES = [
         "name": "Claude Pro 代充（月起）",
         "pid": "claude",
         "price": 179,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "自有账号代充/月",
         "stock": true
       }
@@ -6030,20 +6030,20 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://upgpts.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
     "desc": "港币付款的 ChatGPT/Claude 自有账号升级与成品号店，ChatGPT 升级 1–2 分钟邮件交付，30 天服务保障。",
-    "down_days": 3,
+    "down_days": 4,
     "name": "Pricedinmodels",
     "products": [],
     "risks": [
       "首页商品卡为 Product title/$19.99 占位，商品页价格需下单前再核",
       "成品号类商品同样有平台条款封号风险",
-      "连续3天无法访问（URLError: <urlopen error [Errno -5] No address associated with hostnam）"
+      "连续4天无法访问（URLError: <urlopen error [Errno -5] No address associated with hostnam）"
     ],
-    "score": 10,
+    "score": 0,
     "signals": [
       "HTTPS 有效",
       "港币付款、无需海外卡",
@@ -6052,7 +6052,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://pricedinmodels.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -6066,7 +6066,7 @@ const SITES = [
         "name": "ChatGPT Plus 充值",
         "pid": "gpt-plus",
         "price": 148,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "自有账号直充/月",
         "stock": true
       },
@@ -6076,7 +6076,7 @@ const SITES = [
         "name": "ChatGPT Pro 100 充值",
         "pid": "gpt-pro",
         "price": 790,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "自有账号直充/月",
         "stock": true
       },
@@ -6086,7 +6086,7 @@ const SITES = [
         "name": "ChatGPT Pro 200 充值",
         "pid": "gpt-pro",
         "price": 1390,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "自有账号直充/月",
         "stock": true
       }
@@ -6104,7 +6104,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ai-chongzhi.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6125,7 +6125,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://topupdrop.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -6139,7 +6139,7 @@ const SITES = [
         "name": "ChatGPT Plus 30 天代充",
         "pid": "gpt-plus",
         "price": 166,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "30 天",
         "stock": true
       },
@@ -6149,7 +6149,7 @@ const SITES = [
         "name": "ChatGPT Pro100 30 天代充",
         "pid": "gpt-pro100",
         "price": 788,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "30 天",
         "stock": true
       }
@@ -6168,7 +6168,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://kaigpt.ai/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -6210,7 +6210,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gptcat.vip/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6231,7 +6231,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://overgear.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6252,7 +6252,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://accountshark.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6274,7 +6274,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://escrowa.com.tw/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -6297,7 +6297,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.itemsatis.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6318,7 +6318,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.mmoexp.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6338,16 +6338,16 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.playggmarket.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
     "desc": "国内游戏账号交易平台，提供账号选购、担保中介、鉴定估值、极速回收与账号转移服务。",
-    "down_days": 29,
+    "down_days": 30,
     "name": "氪金兽",
     "risks": [
       "账号买卖违反游戏厂商服务条款，存在封号与原号主找回风险",
-      "连续29天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
+      "连续30天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
     ],
     "score": 0,
     "signals": [
@@ -6358,7 +6358,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://www.kejinshou.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -6379,7 +6379,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://coingate.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6398,7 +6398,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.iggm.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6417,7 +6417,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.pxb7.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6440,7 +6440,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://playhub.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -6461,19 +6461,19 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.igamebuy.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
     "desc": "数字礼品卡与游戏内购/UID 充值平台，主营 Google Play、iTunes、Steam、Razer Gold 礼品卡与软件订阅，支持加密货币支付。",
-    "down_days": 38,
+    "down_days": 39,
     "name": "1topup",
     "products": [],
     "risks": [
       "运营时长未核验",
       "无 ICP 备案",
       "加密货币支付售后弱",
-      "连续38天无法访问（HTTPError: HTTP Error 500: HTTP Error 500: Internal Server Error）"
+      "连续39天无法访问（HTTPError: HTTP Error 500: HTTP Error 500: Internal Server Error）"
     ],
     "score": 0,
     "signals": [
@@ -6483,7 +6483,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://1topup.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -6497,7 +6497,7 @@ const SITES = [
         "name": "ChatGPT Plus 充值一个月",
         "pid": "gpt-plus",
         "price": 139,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "卡密自助充值",
         "stock": true
       },
@@ -6527,7 +6527,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.agenai.cc/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -6582,7 +6582,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://payforgpt.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -6605,7 +6605,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.payprm.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -6626,7 +6626,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://juicysms.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -6649,7 +6649,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gamesinstock.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -6659,7 +6659,7 @@ const SITES = [
     "risks": [
       "面向商户的发卡系统而非零售商城，无直接可比价的热门商品",
       "运营时长与第三方口碑未在首页证实，未计加分",
-      "连续36天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
+      "连续37天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
     ],
     "score": 0,
     "signals": [
@@ -6670,8 +6670,8 @@ const SITES = [
     ],
     "url": "https://www.kayifaka.com/",
     "status": "down",
-    "down_days": 36,
-    "verified": "2026-12-29"
+    "down_days": 37,
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6692,7 +6692,7 @@ const SITES = [
     "url": "https://gamermarkt.com/",
     "status": "ok",
     "down_days": 0,
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6713,7 +6713,7 @@ const SITES = [
     "url": "https://www.accountshop.net/",
     "status": "ok",
     "down_days": 0,
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6738,7 +6738,7 @@ const SITES = [
         "price": 9.37,
         "spec": "Standard 1000-1300 Credits，1个月，全程质保，礼品卡",
         "stock": false,
-        "pverified": "2026-12-21"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -6754,7 +6754,7 @@ const SITES = [
     "url": "https://ashop-games.com/",
     "status": "ok",
     "down_days": 0,
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -6775,7 +6775,7 @@ const SITES = [
     "url": "https://tiger-sms.com/",
     "status": "ok",
     "down_days": 0,
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -6791,7 +6791,7 @@ const SITES = [
         "currency": "INR",
         "buy_url": "https://groupaitools.com/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "pid": "claude",
@@ -6801,7 +6801,7 @@ const SITES = [
         "currency": "INR",
         "buy_url": "https://groupaitools.com/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "pid": "gpt-plus",
@@ -6811,7 +6811,7 @@ const SITES = [
         "currency": "INR",
         "buy_url": "https://groupaitools.com/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -6828,7 +6828,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://groupaitools.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -6844,7 +6844,7 @@ const SITES = [
         "currency": "USD",
         "buy_url": "https://i10x.ai/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -6860,7 +6860,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://i10x.ai/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6874,7 +6874,7 @@ const SITES = [
         "name": "Steam 账号（自动生成）",
         "pid": "game-account",
         "price": 0.04,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "起/个",
         "stock": true
       }
@@ -6893,7 +6893,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ezaltz.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6914,7 +6914,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://accountwarehouse.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -6935,7 +6935,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://wmcentre.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6967,7 +6967,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://skycoach.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -6989,7 +6989,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://zeusx.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7005,7 +7005,7 @@ const SITES = [
         "price": 9.79,
         "spec": "Rockstar Launcher GLOBAL",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "buy_url": "https://gamerall.com/",
@@ -7032,7 +7032,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gamerall.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7055,12 +7055,12 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.cardcash.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
     "desc": "加密货币支付购买 ChatGPT/Claude/Gemini 等 AI 订阅新号，无 KYC，30 分钟–3 小时交付，7 种加密货币。",
-    "down_days": 34,
+    "down_days": 35,
     "name": "AI Subscription",
     "products": [
       {
@@ -7088,7 +7088,7 @@ const SITES = [
       "仅收加密货币，无银行卡支付",
       "账号被封不退款不换号",
       "运营时间与第三方口碑未知",
-      "连续34天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
+      "连续35天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
     ],
     "score": 0,
     "signals": [
@@ -7099,7 +7099,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://ai-subscription.io",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7115,7 +7115,7 @@ const SITES = [
         "price": 255,
         "spec": "7人共享，限1台设备",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -7132,7 +7132,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://subscheap.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7148,7 +7148,7 @@ const SITES = [
         "price": 1600,
         "spec": "单设备共享，保修25天",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -7163,7 +7163,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://hub.stakzey.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7184,7 +7184,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://whizi.io",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7215,17 +7215,17 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://bulkpvashop.com/buy-twitter-accounts/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
     "desc": "45 国虚拟号码接码平台，70 个服务，聚合多供应商比价，未收到短信自动退款，无订阅按次付费。",
-    "down_days": 40,
+    "down_days": 41,
     "name": "NumberVirtual",
     "products": [],
     "risks": [
       "运营时间与第三方口碑未知",
-      "连续40天无法访问（HTTPError: HTTP Error 404: HTTP Error 404: Not Found）"
+      "连续41天无法访问（HTTPError: HTTP Error 404: HTTP Error 404: Not Found）"
     ],
     "score": 0,
     "signals": [
@@ -7236,7 +7236,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://www.numbervirtual.com/en",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -7257,7 +7257,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://smsotps.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -7277,7 +7277,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://pikasim.com/receive-sms-online-without-sim",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -7298,7 +7298,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://receive-sms.io",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7314,7 +7314,7 @@ const SITES = [
         "price": 1.99,
         "spec": "EU PC Steam Altergift",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "buy_url": "https://g4keys.com/shop/",
@@ -7324,7 +7324,7 @@ const SITES = [
         "price": 12.67,
         "spec": "EU PC Steam Altergift",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -7339,7 +7339,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://g4keys.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7357,7 +7357,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gamecrate.tech",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7389,7 +7389,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mrkeyshop.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7405,7 +7405,7 @@ const SITES = [
         "price": 9.97,
         "spec": "特价/原价 $199",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -7420,7 +7420,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://stacksocial.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7462,7 +7462,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.vip-cdkdeals.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7493,7 +7493,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://zemith.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -7523,7 +7523,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.wishgm.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7539,7 +7539,7 @@ const SITES = [
         "price": 13,
         "spec": "成品号/含2FA/30天质保",
         "stock": false,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "buy_url": "https://cheng-zi-ai.com/en/products/claude-pro-ios",
@@ -7549,7 +7549,7 @@ const SITES = [
         "price": 24,
         "spec": "iOS直充/免密/30天质保",
         "stock": false,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "buy_url": "https://cheng-zi-ai.com/en/products/gemini-pro-18m",
@@ -7559,7 +7559,7 @@ const SITES = [
         "price": 7,
         "spec": "18个月/老Gmail成品号/质保首登",
         "stock": false,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -7575,7 +7575,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://cheng-zi-ai.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -7595,7 +7595,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.powerpay.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7616,7 +7616,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.recharge.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7640,7 +7640,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.api-dog.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7665,7 +7665,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://key4games.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7679,7 +7679,7 @@ const SITES = [
         "name": "GTA VI Mystery Box（Xbox Series X|S）",
         "pid": "cjs-gta6-mystery-box",
         "price": 5.56,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "",
         "stock": true
       },
@@ -7689,7 +7689,7 @@ const SITES = [
         "name": "Steam Mystery Box（随机Steam游戏）",
         "pid": "cjs-steam-mystery-box",
         "price": 1.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "",
         "stock": true
       }
@@ -7710,7 +7710,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.cjs-cdkeys.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7729,7 +7729,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://pandanio.com/us/en/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7745,7 +7745,7 @@ const SITES = [
         "price": 22.99,
         "spec": "1个月，开到自有账号",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -7762,7 +7762,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://bewild.ai",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7782,7 +7782,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://crab-ai.net",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -7826,7 +7826,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gametrade.jp/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7842,7 +7842,7 @@ const SITES = [
         "price": 22.14,
         "spec": "1个月，激活码自助开通",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "buy_url": "https://www.getplus.ai/en/chatgpt-pro",
@@ -7852,7 +7852,7 @@ const SITES = [
         "price": 119.68,
         "spec": "1个月，开到自有账号",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -7870,7 +7870,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.getplus.ai/en",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7886,7 +7886,7 @@ const SITES = [
         "price": 148,
         "spec": "1个月，支付宝付款",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -7903,7 +7903,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.chong-zhen.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -7956,7 +7956,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.voidu.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -7972,7 +7972,7 @@ const SITES = [
         "price": 148.8,
         "spec": "充本人账号，自动发卡密自助激活",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "buy_url": "https://www.aixiamo.com/",
@@ -8009,7 +8009,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.aixiamo.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8032,7 +8032,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://tgxaccount.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8065,7 +8065,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://zhanghao66.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -8087,7 +8087,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.kamify.store/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -8109,7 +8109,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shopfa.st/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8131,7 +8131,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://pvaproseller.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8145,7 +8145,7 @@ const SITES = [
         "name": "Apple Gift Card 美区 $10",
         "pid": "apple-gift",
         "price": 81.4,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "美区 Apple ID 礼品卡 $10，自动秒发卡密",
         "stock": false
       }
@@ -8163,7 +8163,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.xiaotoukui.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8185,7 +8185,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.youlon.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8208,12 +8208,12 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://armadaboost.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
     "desc": "马来西亚游戏充值与礼品卡平台：Steam Wallet、Razer Gold、Garena Shell、PSN、Apple Gift Card 等，支持 Touch 'n Go、GrabPay 等本地支付",
-    "down_days": 6,
+    "down_days": 0,
     "name": "Blazing Games",
     "products": [
       {
@@ -8221,16 +8221,15 @@ const SITES = [
         "currency": "MYR",
         "name": "Steam Wallet Code (MYR)",
         "pid": "steam-key",
-        "price": 23.5,
-        "pverified": "2026-12-29",
+        "price": 9.87,
+        "pverified": "2026-12-30",
         "spec": "Steam 钱包码（马币），即时发货",
         "stock": true
       }
     ],
     "risks": [
       "第三方口碑未核实（商品页仅 1 条站内评价）",
-      "退款售后政策本轮未核实",
-      "连续6天无法访问（TimeoutError: The read operation timed out）"
+      "退款售后政策本轮未核实"
     ],
     "score": 0,
     "signals": [
@@ -8239,9 +8238,9 @@ const SITES = [
       "Touch 'n Go/GrabPay/FPX 等主流本地支付",
       "客服每日 8:30–2:00"
     ],
-    "status": "down",
+    "status": "ok",
     "url": "https://blazing.games/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8261,7 +8260,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://coosub.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8275,7 +8274,7 @@ const SITES = [
         "name": "Netflix 4K (Private Screen)",
         "pid": "netflix",
         "price": 447,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1 个月，私人屏，月付价（页面另标 $26.00，总价口径未明）",
         "stock": true
       },
@@ -8285,7 +8284,7 @@ const SITES = [
         "name": "Spotify Premium (Individual)",
         "pid": "spotify",
         "price": 297,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1 个月，个人版，月付价（页面另标 $13.00，总价口径未明）",
         "stock": true
       }
@@ -8303,7 +8302,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.subsvault.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8325,7 +8324,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://livetvservice.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8348,7 +8347,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://kardz.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8392,7 +8391,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.getcheaptools.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8414,7 +8413,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.94lives.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8435,7 +8434,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.tangchaoka.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8459,7 +8458,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.rpgstash.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8481,7 +8480,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.kebuting.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8495,7 +8494,7 @@ const SITES = [
         "name": "Netflix Shared 1 个月",
         "pid": "netflix",
         "price": 69,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Netflix 共享账号 1 个月，1 台设备",
         "stock": true
       },
@@ -8505,7 +8504,7 @@ const SITES = [
         "name": "ChatGPT Plus Shared 1 个月",
         "pid": "gpt-plus",
         "price": 199,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "ChatGPT Plus 共享账号 1 个月",
         "stock": true
       },
@@ -8515,7 +8514,7 @@ const SITES = [
         "name": "Spotify Premium 6 个月",
         "pid": "spotify",
         "price": 699,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Spotify Premium 个人账号升级 6 个月",
         "stock": true
       }
@@ -8534,7 +8533,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://phaccountpremium.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8548,7 +8547,7 @@ const SITES = [
         "name": "Spotify Premium Individual 12 个月",
         "pid": "spotify",
         "price": 30,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "个人账号升级 12 个月，非共享",
         "stock": true
       },
@@ -8558,7 +8557,7 @@ const SITES = [
         "name": "Netflix 4K UHD 12 个月",
         "pid": "netflix",
         "price": 50,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Netflix 4K 一个 profile 一年，卖家设置 profile 名与 PIN",
         "stock": true
       }
@@ -8579,7 +8578,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mykingstore.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8593,7 +8592,7 @@ const SITES = [
         "name": "ChatGPT Plus（共享）",
         "pid": "gpt-plus",
         "price": 1199,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "共享账号 1 个月（4 人共享，25 天换号质保）",
         "stock": true
       }
@@ -8613,7 +8612,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.sasifysolutions.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8627,7 +8626,7 @@ const SITES = [
         "name": "ChatGPT Plus 1个月",
         "pid": "gpt-plus",
         "price": 24.93,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "代充到自己账号（Session 方式，不要密码）",
         "stock": true
       },
@@ -8637,7 +8636,7 @@ const SITES = [
         "name": "ChatGPT Go 1个月",
         "pid": "gpt-go",
         "price": 8.9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "代充到自己账号",
         "stock": true
       },
@@ -8647,7 +8646,7 @@ const SITES = [
         "name": "ChatGPT Pro 100 1个月",
         "pid": "gpt-pro100",
         "price": 128.94,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "代充到自己账号",
         "stock": true
       }
@@ -8667,7 +8666,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://pay2gpt.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8690,7 +8689,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ggpay.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8713,7 +8712,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://starsei.ru/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -8735,7 +8734,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://dundle.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8749,7 +8748,7 @@ const SITES = [
         "name": "Steam 礼物卡",
         "pid": "steam-key",
         "price": 0.41,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Steam Gift Card 自动发货，起价",
         "stock": true
       }
@@ -8768,7 +8767,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://topupcheap.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8782,7 +8781,7 @@ const SITES = [
         "name": "ChatGPT Plus 1个月",
         "pid": "gpt-plus",
         "price": 3499,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "私人账号，WhatsApp交付",
         "stock": true
       },
@@ -8792,7 +8791,7 @@ const SITES = [
         "name": "Claude Pro 1个月",
         "pid": "claude",
         "price": 5500,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "私人账号，WhatsApp交付",
         "stock": true
       },
@@ -8822,7 +8821,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://uniquedigitalhub.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8844,7 +8843,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://spliiit.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8858,7 +8857,7 @@ const SITES = [
         "name": "ChatGPT Plus 1个月",
         "pid": "gpt-plus",
         "price": 530000,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月（BHF 全程质保）",
         "stock": true
       }
@@ -8876,7 +8875,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://dark-magic.lionet.vn/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8920,7 +8919,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://maihaoguanjia.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -8934,7 +8933,7 @@ const SITES = [
         "name": "ChatGPT Plus 1个月",
         "pid": "gpt-plus",
         "price": 2.2,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "共享账号1个月（站内最低价，自动交付）",
         "stock": true
       }
@@ -8953,7 +8952,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gudfy.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -8974,7 +8973,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buffhub.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -8995,7 +8994,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://joltkeys.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -9015,7 +9014,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://supercdk.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9061,7 +9060,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://subsroute.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -9084,7 +9083,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.keyskraft.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -9118,7 +9117,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://games.gg/store/?sale=1",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -9142,7 +9141,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://fulla.market/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9197,7 +9196,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://duang.org/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9223,7 +9222,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://icenya.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9237,7 +9236,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 139,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "原账号升级/月",
         "stock": true
       },
@@ -9247,7 +9246,7 @@ const SITES = [
         "name": "ChatGPT Pro 100（原 5x）",
         "pid": "gpt-pro5x",
         "price": 799,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "原账号升级/月",
         "stock": true
       },
@@ -9257,7 +9256,7 @@ const SITES = [
         "name": "ChatGPT Pro 200（原 20x）",
         "pid": "gpt-pro",
         "price": 1379,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "原账号升级/月",
         "stock": true
       }
@@ -9277,7 +9276,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://maxsubs.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -9299,7 +9298,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.16688.com.cn/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -9313,7 +9312,7 @@ const SITES = [
         "name": "咒术回战幻影夜行 140 Paid Cube",
         "pid": "jollymax-jjk-140-cube",
         "price": 1.61,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "",
         "stock": true
       }
@@ -9335,7 +9334,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.jollymax.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -9359,7 +9358,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.cocodp.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -9381,12 +9380,12 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://playersells.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
     "desc": "数字商品自动发卡平台，卖家可开分站自定价、自动发货，买家付款后卡密即时到账，支持支付宝/微信官方直连。",
-    "down_days": 23,
+    "down_days": 24,
     "name": "真发卡",
     "products": [],
     "risks": [
@@ -9395,7 +9394,7 @@ const SITES = [
       "口碑证据仅为自站博客体验文，无独立第三方评价",
       "未见ICP备案信息",
       "Cloudflare 522 源站超时（VPS 超时 + live browser 复核，2026-12-08）",
-      "连续23天无法访问（HTTPError: HTTP Error 521: HTTP Error 521: <none>）"
+      "连续24天无法访问（HTTPError: HTTP Error 521: HTTP Error 521: <none>）"
     ],
     "score": 0,
     "signals": [
@@ -9406,7 +9405,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://www.zenfk.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9461,7 +9460,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.malikdatacentre.store/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9515,7 +9514,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.jkdigital.store/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -9529,7 +9528,7 @@ const SITES = [
         "name": "Mobile Legends 500 Diamonds",
         "pid": "cgt-mlbb-500-diamond",
         "price": 4.74,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "",
         "stock": true
       },
@@ -9539,7 +9538,7 @@ const SITES = [
         "name": "Free Fire 钻石（起价）",
         "pid": "cgt-freefire-diamond",
         "price": 4.75,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "",
         "stock": true
       }
@@ -9558,7 +9557,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://cryptogametopup.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -9580,12 +9579,12 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shop.carry1st.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
     "desc": "专卖 Gmail 账号的 PVA 账号店，新鲜号 1 美元起，老号分 2014–2023 年档，Telegram 下单、4 小时内发货。",
-    "down_days": 12,
+    "down_days": 13,
     "name": "OldPVAHub",
     "products": [
       {
@@ -9604,7 +9603,7 @@ const SITES = [
       "仅 Telegram 下单，无站内下单与公开支付页",
       "与 PVAVRT 文案高度雷同，疑似同一运营方或模板站",
       "站内评价为自述，无独立第三方口碑",
-      "连续12天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
+      "连续13天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
     ],
     "score": 0,
     "signals": [
@@ -9615,12 +9614,12 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://www.oldpvahub.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
     "desc": "批量 PVA 账号商城，Gmail、Google Voice、X、Instagram、Facebook、LinkedIn 等 30 多种账号，Gmail 1 美元起，Telegram 下单。",
-    "down_days": 12,
+    "down_days": 13,
     "name": "PVAVRT",
     "products": [
       {
@@ -9639,7 +9638,7 @@ const SITES = [
       "自家榜单自评第一，存在利益冲突",
       "与 OldPVAHub 文案高度雷同，疑似同一运营方或模板站",
       "站内评价为自述，无独立第三方口碑",
-      "连续12天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
+      "连续13天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
     ],
     "score": 0,
     "signals": [
@@ -9651,7 +9650,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://pvavrt.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -9670,7 +9669,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.8ma.co/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9684,7 +9683,7 @@ const SITES = [
         "name": "ChatGPT账号",
         "pid": "gpt-account",
         "price": 6,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "成品号",
         "stock": true
       },
@@ -9694,7 +9693,7 @@ const SITES = [
         "name": "ChatGPT Plus账号（共享）",
         "pid": "gpt-plus",
         "price": 70,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "共享/1个月",
         "stock": true
       },
@@ -9704,7 +9703,7 @@ const SITES = [
         "name": "Claude Pro订阅续费",
         "pid": "claude",
         "price": 149,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月官方代充",
         "stock": true
       }
@@ -9723,7 +9722,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://henduohaopifa.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9736,8 +9735,8 @@ const SITES = [
         "currency": "CNY",
         "name": "ChatGPT Plus 成品号 1个月",
         "pid": "gpt-plus",
-        "price": 89.9,
-        "pverified": "2026-12-29",
+        "price": 102.9,
+        "pverified": "2026-12-30",
         "spec": "成品号/全保",
         "stock": false
       },
@@ -9747,7 +9746,7 @@ const SITES = [
         "name": "Claude Pro 成品号",
         "pid": "claude",
         "price": 399,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "成品号/人工交付",
         "stock": true
       }
@@ -9766,7 +9765,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shop.fanxiaoqin0852.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9799,7 +9798,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://haoshangbuy.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -9834,18 +9833,17 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.taoshouyou.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
     "desc": "伊朗 AI 订阅商城，卖 ChatGPT/Claude/Gemini 等成品号与订阅，支持里亚尔支付，自称伊朗最大 AI 商店",
-    "down_days": 1,
+    "down_days": 0,
     "name": "GPTYAR",
     "risks": [
       "仅波斯语界面、仅伊朗本地支付，国内用户基本无法购买",
       "运营时长与第三方口碑未查证",
-      "账号类商品违反平台条款，有封号风险",
-      "连续1天无法访问（TimeoutError: The read operation timed out）"
+      "账号类商品违反平台条款，有封号风险"
     ],
     "score": 10,
     "signals": [
@@ -9853,9 +9851,9 @@ const SITES = [
       "首页明确标注客服支持与账号质保",
       "产品覆盖 OpenAI/Anthropic/xAI/OpenRouter 等"
     ],
-    "status": "down",
+    "status": "ok",
     "url": "https://www.gptyar.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -9877,7 +9875,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://playwallet.bot/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9891,7 +9889,7 @@ const SITES = [
         "name": "ChatGPT Plus 1个月（菲律宾卡充·全自动）",
         "pid": "gpt-plus",
         "price": 135,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "菲律宾卡充·全自动",
         "stock": true
       }
@@ -9910,7 +9908,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://nb985.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9943,7 +9941,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://0xzheng.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9957,7 +9955,7 @@ const SITES = [
         "name": "ChatGPT Plus 自助充值（信用卡冲）",
         "pid": "gpt-plus",
         "price": 135,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "信用卡充值",
         "stock": true
       }
@@ -9976,7 +9974,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://bigolab.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -9990,7 +9988,7 @@ const SITES = [
         "name": "Claude Pro 成品号 1个月（未过KYC）",
         "pid": "claude",
         "price": 399,
-        "pverified": "2026-12-26",
+        "pverified": "2026-12-30",
         "spec": "成品号·月付·保订阅",
         "stock": true
       }
@@ -10010,7 +10008,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://claude360.pro/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -10031,7 +10029,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://difmark.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "name": "Primingo",
@@ -10050,7 +10048,7 @@ const SITES = [
       "第三方口碑未见",
       "退款政策首页未明示"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": [
@@ -10062,7 +10060,7 @@ const SITES = [
         "currency": "USD",
         "buy_url": "https://primingo.com/accounts/chatgpt/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "pid": "claude",
@@ -10082,7 +10080,7 @@ const SITES = [
         "currency": "USD",
         "buy_url": "https://primingo.com/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ]
   },
@@ -10102,7 +10100,7 @@ const SITES = [
       "退款政策未明示",
       "主营 SEO/CPA 工具，账号销售为副业"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": [
@@ -10134,11 +10132,11 @@ const SITES = [
       "仅收加密货币，无主流卡支付",
       "首页起价按 3 个月计，单月价需进商品页确认",
       "运营时间未公开",
-      "连续4天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
+      "连续5天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "down",
-    "down_days": 4,
+    "down_days": 5,
     "products": [
       {
         "pid": "gpt-plus",
@@ -10179,7 +10177,7 @@ const SITES = [
       "与 AIwithBitcoin 高度同源（同一订单示例、同一版式），疑似同一运营方",
       "首页起价按 3 个月计"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": [
@@ -10191,7 +10189,7 @@ const SITES = [
         "currency": "USD",
         "buy_url": "https://payaiwithcrypto.com/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "pid": "claude",
@@ -10201,7 +10199,7 @@ const SITES = [
         "currency": "USD",
         "buy_url": "https://payaiwithcrypto.com/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ]
   },
@@ -10221,7 +10219,7 @@ const SITES = [
       "商城为 JS 单页，browser.open 文本抓取未显示商品明细，价格以 V2EX 官宣帖为准",
       "在线支付对接第三方支付平台，手续费另计"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0
   },
@@ -10240,7 +10238,7 @@ const SITES = [
       "买卖 Telegram/Apple/GPT 账号违反平台条款，有封号风险",
       "运营时间与客服/退款政策未明示"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": [
@@ -10252,7 +10250,7 @@ const SITES = [
         "currency": "CNY",
         "buy_url": "https://maifj.com/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ]
   },
@@ -10274,7 +10272,7 @@ const SITES = [
       "充值需人工审核、到账慢（支付宝约 1 小时，微信个别订单半天以上）",
       "虚拟卡存在平台拒付风险"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0
   },
@@ -10295,7 +10293,7 @@ const SITES = [
       "运营时间不明，客服渠道未明示",
       "Cloudflare 522 源站超时（VPS 超时 + live browser 复核，2026-12-08）"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0
   },
@@ -10315,7 +10313,7 @@ const SITES = [
       "新站，运营时间不明",
       "单码起价 $2.10 偏高"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0
   },
@@ -10336,7 +10334,7 @@ const SITES = [
       "免费共享号成功率低",
       "运营时间不明"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0
   },
@@ -10356,7 +10354,7 @@ const SITES = [
       "运营年限未公开",
       "退款政策未明示"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0
   },
@@ -10376,7 +10374,7 @@ const SITES = [
       "虚拟产品成功后不退换",
       "部分商品人工发货、到账较慢"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": [
@@ -10398,7 +10396,7 @@ const SITES = [
         "currency": "USD",
         "buy_url": "https://speed4card.com/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "pid": "spotify",
@@ -10408,7 +10406,7 @@ const SITES = [
         "currency": "USD",
         "buy_url": "https://speed4card.com/",
         "stock": false,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ]
   },
@@ -10428,7 +10426,7 @@ const SITES = [
       "退款政策未明示",
       "以点卡/直播充值为 主，热销商品无热门比价类目"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0
   },
@@ -10464,7 +10462,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.unipin.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -10499,7 +10497,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.smile.one/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -10513,7 +10511,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充",
         "pid": "gpt-plus",
         "price": 18.18,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月（起售价）",
         "stock": true
       }
@@ -10532,7 +10530,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://cfcshop.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -10554,7 +10552,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://youtogame.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -10568,7 +10566,7 @@ const SITES = [
         "name": "ChatGPT Plus 卡密充值（菲律宾区）",
         "pid": "gpt-plus",
         "price": 148,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月卡，30天质保",
         "stock": true
       },
@@ -10578,7 +10576,7 @@ const SITES = [
         "name": "ChatGPT Pro 100 卡密充值（智利区）",
         "pid": "gpt-pro",
         "price": 841,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月卡，10x 额度",
         "stock": false
       },
@@ -10588,7 +10586,7 @@ const SITES = [
         "name": "Claude Pro 礼品卡（代充）",
         "pid": "claude",
         "price": 168,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月卡，首登质保",
         "stock": false
       },
@@ -10600,7 +10598,7 @@ const SITES = [
         "price": 145,
         "spec": "月卡",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "buy_url": "https://imgprd.com/product/gmail-%e8%b0%b7%e6%ad%8c%e9%82%ae%e7%ae%b1%e7%be%8e%e5%8c%ba%e6%88%90%e5%93%81%e5%8f%b7/",
@@ -10610,7 +10608,7 @@ const SITES = [
         "price": 20,
         "spec": "美区成品号",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "buy_url": "https://imgprd.com/product/midjourney-%e6%a0%87%e5%87%86%e7%89%88%e6%9c%88%e5%8d%a1%e4%bb%a3%e5%85%85%ef%bc%88%e4%ba%ba%e5%b7%a5%c2%b730%e5%88%86%e9%92%9f%e5%88%b0%e8%b4%a6%c2%b730%e5%a4%a9%e8%b4%a8%e4%bf%9d%ef%bc%89/",
@@ -10620,7 +10618,7 @@ const SITES = [
         "price": 248,
         "spec": "人工代充/月，30天质保",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ],
     "risks": [
@@ -10639,7 +10637,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://imgprd.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -10701,7 +10699,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://xiaoxiao-ai.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -10726,7 +10724,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.packsify.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -10750,7 +10748,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://skine.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -10772,7 +10770,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.ddfaka.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -10786,7 +10784,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充",
         "pid": "gpt-plus",
         "price": 25,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月卡，24小时内到账",
         "stock": true
       },
@@ -10796,7 +10794,7 @@ const SITES = [
         "name": "GPT Pro 5X 会员卡",
         "pid": "gpt-pro",
         "price": 98,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月卡，自助兑换",
         "stock": true
       },
@@ -10806,7 +10804,7 @@ const SITES = [
         "name": "Claude Pro 代充",
         "pid": "claude",
         "price": 22,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月卡，24小时内到账",
         "stock": true
       }
@@ -10826,7 +10824,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.aibears.ai/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -10848,7 +10846,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.u4n.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -10901,7 +10899,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.accsmarket.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -10923,7 +10921,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://grizzlysms.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -10957,7 +10955,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.smspool.net",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -10971,7 +10969,7 @@ const SITES = [
         "name": "一次性短信接码",
         "pid": "sms-verify",
         "price": 0.05,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "按次计费，起价 $0.05/次",
         "stock": true
       }
@@ -10991,7 +10989,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://smspva.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -11014,7 +11012,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://serva-s.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11028,7 +11026,7 @@ const SITES = [
         "name": "ChatGPT Plus 1 个月",
         "pid": "gpt-plus",
         "price": 7.69,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "成品号，30 天全程保修（掉 Plus 换号）",
         "stock": true
       },
@@ -11038,7 +11036,7 @@ const SITES = [
         "name": "Netflix Premium 1 个月",
         "pid": "netflix",
         "price": 40000,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "共享号单人 profile（PIN 锁定），1 台设备，4K HDR",
         "stock": true
       }
@@ -11057,7 +11055,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://crizonshop.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -11079,7 +11077,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://faka7.22gvb.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11093,7 +11091,7 @@ const SITES = [
         "name": "ChatGPT Plus 月卡充值｜菲区",
         "pid": "gpt-plus",
         "price": 128,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "自动交付·菲区/月",
         "stock": true
       },
@@ -11103,7 +11101,7 @@ const SITES = [
         "name": "Claude Pro 免KYC独享成品号",
         "pid": "claude",
         "price": 349,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "独享成品号/月",
         "stock": true
       },
@@ -11113,7 +11111,7 @@ const SITES = [
         "name": "Google AI Pro（Gemini Pro）月卡充值｜iOS",
         "pid": "gemini-pro",
         "price": 128,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "iOS/月卡",
         "stock": true
       }
@@ -11133,7 +11131,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gpt-duo.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11147,7 +11145,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 66,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "官方订阅通道/月（落地页标价，实际以卡密商城为准）",
         "stock": true
       },
@@ -11157,7 +11155,7 @@ const SITES = [
         "name": "Claude Pro",
         "pid": "claude",
         "price": 143,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "官方订阅通道/月（落地页标价，实际以卡密商城为准）",
         "stock": true
       },
@@ -11167,7 +11165,7 @@ const SITES = [
         "name": "Gemini Advanced",
         "pid": "gemini-pro",
         "price": 8.8,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "官方订阅通道/月（落地页标价，实际以卡密商城为准）",
         "stock": true
       }
@@ -11187,7 +11185,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.tlsfox.com/en/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -11222,7 +11220,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.jiaoyiyou.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11236,7 +11234,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 130,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月付·卡密自动发货",
         "stock": true
       },
@@ -11246,7 +11244,7 @@ const SITES = [
         "name": "ChatGPT Pro 5X",
         "pid": "gpt-pro5x",
         "price": 730,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月付·卡密兑换",
         "stock": true
       },
@@ -11275,7 +11273,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.hazesub.com/en",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -11297,7 +11295,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.play-asia.com/zh/codes",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -11320,7 +11318,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://reseller.fazercards.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11364,7 +11362,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://premiumhub.digital/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11378,7 +11376,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充（卡充·全程质保）",
         "pid": "gpt-plus",
         "price": 117,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       },
@@ -11388,7 +11386,7 @@ const SITES = [
         "name": "Claude Pro 成品号（美区·免KYC）",
         "pid": "claude",
         "price": 299,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       },
@@ -11398,9 +11396,9 @@ const SITES = [
         "name": "Claude Max 成品号（原Max 5x·免KYC）",
         "pid": "claude",
         "price": 1399,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
-        "stock": false
+        "stock": true
       }
     ],
     "risks": [
@@ -11415,7 +11413,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://hypeai.cc/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11429,7 +11427,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 24,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       },
@@ -11439,7 +11437,7 @@ const SITES = [
         "name": "Claude Pro",
         "pid": "claude",
         "price": 25,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": false
       },
@@ -11449,7 +11447,7 @@ const SITES = [
         "name": "Gemini Pro（iOS 自助 CDK）",
         "pid": "gemini-pro",
         "price": 23,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       }
@@ -11469,7 +11467,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://aiplussub.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11503,7 +11501,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.monetizeready.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -11524,7 +11522,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://cashvers.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -11538,7 +11536,7 @@ const SITES = [
         "name": "日本区苹果 App Store 充值卡 10000日元",
         "pid": "apple-gift",
         "price": 76.51,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "10000日元",
         "stock": true
       }
@@ -11556,7 +11554,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.duogamecard.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -11577,7 +11575,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.youdianka.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -11591,7 +11589,7 @@ const SITES = [
         "name": "App Store 充值 100元",
         "pid": "apple-gift",
         "price": 15.81,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "100元",
         "stock": true
       }
@@ -11609,7 +11607,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://7-ka.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11633,7 +11631,7 @@ const SITES = [
         "name": "Netflix Premium 4K Account, 30 Days",
         "pid": "netflix",
         "price": 9.49,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "30 天，28 天质保",
         "stock": true
       }
@@ -11654,7 +11652,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://pvaaccountsshop.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11668,7 +11666,7 @@ const SITES = [
         "name": "Spotify Premium",
         "pid": "spotify",
         "price": 2.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "3 个月，本人邮箱升级",
         "stock": true
       },
@@ -11678,7 +11676,7 @@ const SITES = [
         "name": "Netflix Premium",
         "pid": "netflix",
         "price": 11.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "12 个月，私有账号",
         "stock": true
       }
@@ -11698,7 +11696,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shopkeypri.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11719,7 +11717,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://uquid.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -11742,7 +11740,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://followturk.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -11756,7 +11754,7 @@ const SITES = [
         "name": "Steam 礼品卡 $10",
         "pid": "steam-key",
         "price": 10,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "$10 面额",
         "stock": true
       }
@@ -11772,7 +11770,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.reloadhero.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11786,7 +11784,7 @@ const SITES = [
         "name": "ChatGPT Plus 1个月官方充值",
         "pid": "gpt-plus",
         "price": 19.41,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "官方 CDK，个人账号充值，21 件库存",
         "stock": true
       },
@@ -11816,7 +11814,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://digitalstoredks.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11863,7 +11861,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.ihezu.cn/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -11885,7 +11883,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gog.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -11923,7 +11921,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://eloboost24.eu/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11937,7 +11935,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充（菲律宾区）",
         "pid": "gpt-plus",
         "price": 149,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月/充到自有账号/无需密码",
         "stock": true
       },
@@ -11947,7 +11945,7 @@ const SITES = [
         "name": "ChatGPT Go 代充",
         "pid": "gpt-go",
         "price": 69,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月/官方直充",
         "stock": true
       },
@@ -11957,7 +11955,7 @@ const SITES = [
         "name": "ChatGPT Pro 100 代充（菲律宾区）",
         "pid": "gpt-pro100",
         "price": 779,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月/充到自有账号",
         "stock": true
       }
@@ -11979,7 +11977,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://topupcat.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -11993,7 +11991,7 @@ const SITES = [
         "name": "ChatGPT Plus（官方直充）",
         "pid": "gpt-plus",
         "price": 23.9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月/充到自有账号/30天质保",
         "stock": true
       },
@@ -12003,7 +12001,7 @@ const SITES = [
         "name": "Claude Pro（官方直充）",
         "pid": "claude",
         "price": 24.9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Pro/Max 5x/20x/充到自有账号",
         "stock": true
       },
@@ -12013,7 +12011,7 @@ const SITES = [
         "name": "Google Gemini Pro",
         "pid": "gemini-pro",
         "price": 23.9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月官充",
         "stock": true
       }
@@ -12035,7 +12033,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://subnio.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -12058,7 +12056,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://sellup.io/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -12082,7 +12080,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://virtualsms.io/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12096,7 +12094,7 @@ const SITES = [
         "name": "Claude Pro 代充",
         "pid": "claude",
         "price": 160,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月/兑换码自助核销/参考价以商品页为准",
         "stock": false
       }
@@ -12115,7 +12113,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://claudechongzhi.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -12138,7 +12136,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://teleport.ltd/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -12152,7 +12150,7 @@ const SITES = [
         "name": "Valorant Prime Vandal 皮肤账号",
         "pid": "game-account",
         "price": 13.18,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "起价/在售171个",
         "stock": true
       }
@@ -12172,7 +12170,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buyaccount.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -12195,7 +12193,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://megarefill.com/gift-cards-page",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -12215,7 +12213,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://carddepot.com/brands/discount-your-gift-choice-gift-cards",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -12236,7 +12234,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://prmotion.me/en/store",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12250,7 +12248,7 @@ const SITES = [
         "name": "ChatGPT Plus 成品号",
         "pid": "gpt-plus",
         "price": 30,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月/含订阅与封号保障",
         "stock": true
       },
@@ -12260,7 +12258,7 @@ const SITES = [
         "name": "Claude Pro 官方代充",
         "pid": "claude",
         "price": 37.92,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月/30天订阅保障",
         "stock": true
       },
@@ -12270,7 +12268,7 @@ const SITES = [
         "name": "高信誉 Gmail 账号",
         "pid": "gmail",
         "price": 5.56,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "成品号",
         "stock": true
       }
@@ -12287,7 +12285,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://320.si/products",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12300,8 +12298,8 @@ const SITES = [
         "currency": "USD",
         "name": "ChatGPT Plus（Gmail账号）",
         "pid": "gpt-plus",
-        "price": 6.75,
-        "pverified": "2026-12-29",
+        "price": 8.05,
+        "pverified": "2026-12-30",
         "spec": "1个月/无质保",
         "stock": true
       }
@@ -12319,7 +12317,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://thetokenjar.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -12339,7 +12337,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.aiophg.top/page/about",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -12360,7 +12358,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.1001sms.com/cn/virtual-numbers",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -12383,7 +12381,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://new.telnum.net/zh/services/sms-numbers/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -12404,7 +12402,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://verifysms.app/zh-Hans/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -12424,7 +12422,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.smsduo.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -12447,7 +12445,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.5120.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12461,7 +12459,7 @@ const SITES = [
         "name": "ChatGPT Plus 30 Day Warranty",
         "pid": "gpt-plus",
         "price": 16,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "30天质保",
         "stock": true
       },
@@ -12471,7 +12469,7 @@ const SITES = [
         "name": "Netflix Private Account 4K",
         "pid": "netflix",
         "price": 14,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "4K 私人账号",
         "stock": true
       },
@@ -12481,7 +12479,7 @@ const SITES = [
         "name": "Eldorado Fresh Verified Account",
         "pid": "game-account",
         "price": 10,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "全新验证账号",
         "stock": true
       }
@@ -12499,12 +12497,12 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://trenddorado.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
     "desc": "独立 AI 订阅代充商城，卖 ChatGPT Plus/Pro、Claude 等官方订阅直充与 CDK，加密支付，Telegram 客服。",
-    "down_days": 10,
+    "down_days": 11,
     "name": "CDKStore",
     "products": [
       {
@@ -12523,7 +12521,7 @@ const SITES = [
       "退款/售后条款未在页面明示",
       "无独立第三方口碑核实",
       "2026-12-12 VPS 复核首页 HTTP 200",
-      "连续10天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
+      "连续11天无法访问（URLError: <urlopen error [Errno -2] Name or service not known>）"
     ],
     "score": 0,
     "signals": [
@@ -12534,7 +12532,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://cdkstore.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -12557,7 +12555,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.kangehao.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12578,7 +12576,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://saysai.ai/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -12598,7 +12596,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.wholesalecdk.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12618,7 +12616,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://licensego-digital.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12640,7 +12638,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shop.ccmax.dev/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12662,7 +12660,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.ainovahub.store/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12683,19 +12681,19 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ai2youhub.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
     "desc": "软件与游戏密钥商城：Windows/Office/杀毒软件及 Xbox、Steam 游戏 key，批量采购低价，邮件分钟级交付。",
-    "down_days": 16,
+    "down_days": 17,
     "name": "License Tom",
     "products": [],
     "risks": [
       "Microsoft Partner 宣称的授权范围未经微软页面证实，低价 key 来源为批量采购",
       "部分订单需人工审核，交付最长 24 小时",
       "有用户反映 key 失效与兼容性说明不清",
-      "连续16天无法访问（RemoteDisconnected: Remote end closed connection without response）"
+      "连续17天无法访问（RemoteDisconnected: Remote end closed connection without response）"
     ],
     "score": 0,
     "signals": [
@@ -12707,7 +12705,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://licensetom.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -12729,7 +12727,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.payloadz.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -12751,7 +12749,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.getly.store/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -12765,7 +12763,7 @@ const SITES = [
         "name": "Steam 账号（中国区，含 2FA）",
         "pid": "game-account",
         "price": 0.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1+ 个月号龄",
         "stock": true
       }
@@ -12783,7 +12781,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://agedaccountsstore.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -12797,7 +12795,7 @@ const SITES = [
         "name": "一次性短信接码（美国线路起价）",
         "pid": "sms-verify",
         "price": 0.02,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "按次计费",
         "stock": true
       }
@@ -12816,7 +12814,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://getvirtualnum.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -12830,7 +12828,7 @@ const SITES = [
         "name": "Prison Architect Steam Key",
         "pid": "steam-key",
         "price": 2.68,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "GLOBAL 区服，邮件交付",
         "stock": true
       }
@@ -12848,7 +12846,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://onespot.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -12862,7 +12860,7 @@ const SITES = [
         "name": "Netflix 私有账号",
         "pid": "netflix",
         "price": 4.45,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "新私有账号，月付起价",
         "stock": true
       },
@@ -12872,7 +12870,7 @@ const SITES = [
         "name": "Spotify Premium",
         "pid": "spotify",
         "price": 3.1,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "开通到自有账号，月付起价",
         "stock": true
       },
@@ -12882,7 +12880,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充",
         "pid": "gpt-plus",
         "price": 5.4,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "开通到自有账号，月付起价",
         "stock": true
       }
@@ -12900,7 +12898,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buyottplus.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12942,7 +12940,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://admallai.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -12956,7 +12954,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充",
         "pid": "gpt-plus",
         "price": 169,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "原账号代充，月付，质保30天",
         "stock": true
       },
@@ -12965,8 +12963,8 @@ const SITES = [
         "currency": "CNY",
         "name": "Claude Pro 代充",
         "pid": "claude",
-        "price": 199,
-        "pverified": "2026-12-29",
+        "price": 249,
+        "pverified": "2026-12-30",
         "spec": "原账号代充，月付，质保30天",
         "stock": true
       },
@@ -12976,7 +12974,7 @@ const SITES = [
         "name": "Google AI Pro 代充",
         "pid": "gemini-pro",
         "price": 168,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "Gemini 会员月卡，充自有账号",
         "stock": true
       }
@@ -12994,7 +12992,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://plusdodo.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13015,7 +13013,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.aisubone.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13029,7 +13027,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充",
         "pid": "gpt-plus",
         "price": 149,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "原账号月付，有质保版",
         "stock": true
       },
@@ -13039,7 +13037,7 @@ const SITES = [
         "name": "ChatGPT Pro 10x 代充",
         "pid": "gpt-pro",
         "price": 780,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "原账号月付，有质保",
         "stock": true
       }
@@ -13056,7 +13054,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://zhiyuancz.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -13069,8 +13067,8 @@ const SITES = [
         "currency": "HKD",
         "name": "原神代充（国际服·港澳台）",
         "pid": "game-account",
-        "price": 125,
-        "pverified": "2026-12-29",
+        "price": 130,
+        "pverified": "2026-12-30",
         "spec": "最高档点数，登录制代充",
         "stock": true
       },
@@ -13079,8 +13077,8 @@ const SITES = [
         "currency": "HKD",
         "name": "崩坏：星穹铁道代充（国际服·港澳台）",
         "pid": "game-account",
-        "price": 628,
-        "pverified": "2026-12-29",
+        "price": 580,
+        "pverified": "2026-12-30",
         "spec": "最高档点数，登录制代充",
         "stock": true
       }
@@ -13098,7 +13096,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://kunrutopup.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -13119,7 +13117,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://bl4nkmarket.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -13141,7 +13139,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.qukapu.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -13163,7 +13161,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://giftkoin.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -13185,7 +13183,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.cardbix.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13199,7 +13197,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充",
         "pid": "gpt-plus",
         "price": 119,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月·CDK激活",
         "stock": true
       },
@@ -13209,7 +13207,7 @@ const SITES = [
         "name": "Gemini Pro CDK",
         "pid": "gemini-pro",
         "price": 11,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "3个月",
         "stock": false
       },
@@ -13219,7 +13217,7 @@ const SITES = [
         "name": "ChatGPT Pro 10X 代充",
         "pid": "gpt-pro",
         "price": 675,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月·CDK激活",
         "stock": true
       }
@@ -13238,7 +13236,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://suzhe.ai/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13252,7 +13250,7 @@ const SITES = [
         "name": "Netflix 合租席位",
         "pid": "netflix",
         "price": 8.58,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月付",
         "stock": true
       },
@@ -13262,7 +13260,7 @@ const SITES = [
         "name": "Spotify 合租席位",
         "pid": "spotify",
         "price": 6.42,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月付",
         "stock": true
       }
@@ -13281,7 +13279,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.sharesub.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -13304,7 +13302,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://rechargegame.games/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -13328,7 +13326,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://whatsgaming.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -13342,7 +13340,7 @@ const SITES = [
         "name": "Windows 11 Pro 密钥",
         "pid": "windows-key",
         "price": 17.94,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1 PC",
         "stock": true
       },
@@ -13352,7 +13350,7 @@ const SITES = [
         "name": "Windows 10 Home 密钥",
         "pid": "windows-key",
         "price": 9.49,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1 PC",
         "stock": true
       }
@@ -13371,7 +13369,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.keysoff.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13385,7 +13383,7 @@ const SITES = [
         "name": "Gmail 老号（约12个月）",
         "pid": "gmail",
         "price": 60,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "约12个月 PVA 10个装",
         "stock": true
       },
@@ -13395,7 +13393,7 @@ const SITES = [
         "name": "Gmail 老号（约3个月）",
         "pid": "gmail",
         "price": 10,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "约3个月 PVA 2个装",
         "stock": true
       }
@@ -13415,7 +13413,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://thesmmexpert.co/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -13429,7 +13427,7 @@ const SITES = [
         "name": "Beem 接码号",
         "pid": "sms-number",
         "price": 0.18,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "美国 一次性 20分钟",
         "stock": true
       }
@@ -13448,7 +13446,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://smspin.io/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -13462,7 +13460,7 @@ const SITES = [
         "name": "X/Twitter 接码号",
         "pid": "sms-number",
         "price": 0.47,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "美国 一次性",
         "stock": true
       }
@@ -13481,7 +13479,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://smsrec.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13495,7 +13493,7 @@ const SITES = [
         "name": "Gmail PVA 账号",
         "pid": "gmail",
         "price": 24.9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "10个装",
         "stock": true
       }
@@ -13514,7 +13512,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "http://accountpva.com/buy-gmail-accounts",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13528,7 +13526,7 @@ const SITES = [
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
         "price": 55,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "25-30天长质保款起价",
         "stock": true
       },
@@ -13537,8 +13535,8 @@ const SITES = [
         "currency": "CNY",
         "name": "Claude Pro/Max",
         "pid": "claude",
-        "price": 155,
-        "pverified": "2026-12-29",
+        "price": 154.98,
+        "pverified": "2026-12-30",
         "spec": "25-30天长质保款起价",
         "stock": true
       },
@@ -13548,7 +13546,7 @@ const SITES = [
         "name": "海外独立邮箱",
         "pid": "gmail",
         "price": 0.13,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "长质保款起价",
         "stock": true
       }
@@ -13567,7 +13565,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mengzeshop.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13610,7 +13608,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ernestai.top/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -13633,18 +13631,18 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://directdeals.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
     "desc": "Windows/Office/Server软件许可证key零售，邮件交付",
-    "down_days": 5,
+    "down_days": 6,
     "name": "Official Keys Hub",
     "products": [],
     "risks": [
       "运营时长与支付方式首页未公开",
       "低价软件key多为灰色授权渠道，有失效风险",
-      "连续5天无法访问（HTTPError: HTTP Error 402: HTTP Error 402: Payment Required）"
+      "连续6天无法访问（HTTPError: HTTP Error 402: HTTP Error 402: Payment Required）"
     ],
     "score": 0,
     "signals": [
@@ -13655,7 +13653,7 @@ const SITES = [
     ],
     "status": "down",
     "url": "https://www.officialkeyshub.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -13677,7 +13675,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.lotkeys.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -13691,7 +13689,7 @@ const SITES = [
         "name": "一次性接码号码",
         "pid": "sms",
         "price": 0.2,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "单次验证码·起价",
         "stock": true
       }
@@ -13710,7 +13708,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://smsdex.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13731,7 +13729,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.365buygpt.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13745,7 +13743,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充",
         "pid": "gpt-plus",
         "price": 149,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "月付·有质保（30天）",
         "stock": true
       }
@@ -13763,7 +13761,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.chatgqt.pro/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -13784,7 +13782,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gift-cards-heaven.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -13805,7 +13803,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gamesporium.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -13826,7 +13824,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://rrstore.pro/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -13840,7 +13838,7 @@ const SITES = [
         "name": "PUBG Mobile UC 直充",
         "pid": "game-currency",
         "price": 7.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "660 UC",
         "stock": true
       },
@@ -13850,7 +13848,7 @@ const SITES = [
         "name": "Mobile Legends Diamonds 直充",
         "pid": "mlbb-diamonds",
         "price": 15.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1160 Diamonds",
         "stock": true
       }
@@ -13867,7 +13865,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buygamecredits.cc/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -13881,7 +13879,7 @@ const SITES = [
         "name": "SMS 接码号码",
         "pid": "sms-verify",
         "price": 4.01,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "单次激活起价（收到码才扣费）",
         "stock": true
       }
@@ -13899,7 +13897,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://freesmsotp.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -13913,7 +13911,7 @@ const SITES = [
         "name": "OpenAI 接码号码",
         "pid": "sms-verify",
         "price": 0.0231,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "76个国家起价",
         "stock": true
       }
@@ -13929,7 +13927,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://snssim.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13942,8 +13940,8 @@ const SITES = [
         "currency": "EUR",
         "name": "ChatGPT Plus",
         "pid": "gpt-plus",
-        "price": 29.99,
-        "pverified": "2026-12-29",
+        "price": 14.99,
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": false
       },
@@ -13953,7 +13951,7 @@ const SITES = [
         "name": "Claude Pro",
         "pid": "claude",
         "price": 29.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       },
@@ -13963,7 +13961,7 @@ const SITES = [
         "name": "Spotify Premium",
         "pid": "spotify",
         "price": 4.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       }
@@ -13981,7 +13979,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://digilax.shop/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -13995,7 +13993,7 @@ const SITES = [
         "name": "ChatGPT Plus代充",
         "pid": "gpt-plus",
         "price": 128,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       },
@@ -14005,9 +14003,9 @@ const SITES = [
         "name": "Claude Pro成品号",
         "pid": "claude",
         "price": 309,
-        "pverified": "2026-12-28",
+        "pverified": "2026-12-30",
         "spec": "1个月",
-        "stock": true
+        "stock": false
       },
       {
         "buy_url": "https://shop.brioi.com/",
@@ -14033,7 +14031,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shop.brioi.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -14047,7 +14045,7 @@ const SITES = [
         "name": "Netflix Premium",
         "pid": "netflix",
         "price": 4.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月起",
         "stock": true
       },
@@ -14057,7 +14055,7 @@ const SITES = [
         "name": "Spotify Premium",
         "pid": "spotify",
         "price": 2.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月起",
         "stock": true
       }
@@ -14073,7 +14071,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ascenrasubs.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -14087,7 +14085,7 @@ const SITES = [
         "name": "Netflix Premium 4K账号",
         "pid": "netflix",
         "price": 7.9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "30天/28天质保",
         "stock": true
       },
@@ -14097,7 +14095,7 @@ const SITES = [
         "name": "Spotify Premium激活链接",
         "pid": "spotify",
         "price": 4.9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "3个月",
         "stock": true
       }
@@ -14114,7 +14112,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buyverifiedaccounts.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -14135,7 +14133,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://skyziro.shop/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -14154,7 +14152,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://atlasloot.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -14176,7 +14174,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://rage.market/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -14197,7 +14195,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.textlix.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -14211,7 +14209,7 @@ const SITES = [
         "name": "ChatGPT Pro 10x 代充",
         "pid": "gpt-pro",
         "price": 800,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       }
@@ -14230,7 +14228,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://prodclub.ai/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -14244,7 +14242,7 @@ const SITES = [
         "name": "Claude Pro 充值",
         "pid": "claude",
         "price": 188,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       }
@@ -14262,7 +14260,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.czgptai.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -14283,7 +14281,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://tokenspark.app/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -14305,7 +14303,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mariosms.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -14326,7 +14324,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://5totp.com/en",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -14340,7 +14338,7 @@ const SITES = [
         "name": "Batman Arkham Knight Premium Edition Steam Key",
         "pid": "steam-key",
         "price": 4.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "全球版 Premium Edition",
         "stock": true
       }
@@ -14358,7 +14356,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://jtggaming.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -14372,7 +14370,7 @@ const SITES = [
         "name": "League of Legends Unranked BE Account",
         "pid": "game-account",
         "price": 16,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "RU区 30000+蓝色精粹起价",
         "stock": true
       }
@@ -14392,7 +14390,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://agatasmurf.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -14413,7 +14411,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gamerarea.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -14434,7 +14432,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://duniagames.co.id/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -14455,7 +14453,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://sanlewang.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -14478,7 +14476,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.coinsbee.com/en/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -14491,8 +14489,8 @@ const SITES = [
         "currency": "TRY",
         "name": "Apple iTunes Gift Card 100 TL（土耳其区）",
         "pid": "apple-gift",
-        "price": 100.04,
-        "pverified": "2026-12-29",
+        "price": 100.1,
+        "pverified": "2026-12-30",
         "spec": "100 TL / 土耳其区Apple账号",
         "stock": true
       }
@@ -14512,7 +14510,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.turgame.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -14536,7 +14534,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.mygiftcardsupply.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -14550,7 +14548,7 @@ const SITES = [
         "name": "Japan iTunes Gift Card 1,000 Yen Code",
         "pid": "apple-gift",
         "price": 8,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1000日元 / 日区Apple账号",
         "stock": false
       }
@@ -14570,7 +14568,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.apartment507.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -14593,7 +14591,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://igitems.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -14615,7 +14613,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.tocler.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -14629,7 +14627,7 @@ const SITES = [
         "name": "ChatGPT Plus 菲区代充",
         "pid": "gpt-plus",
         "price": 125.8,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月·自助卡密兑换",
         "stock": true
       },
@@ -14639,7 +14637,7 @@ const SITES = [
         "name": "ChatGPT Pro 100 菲区代充",
         "pid": "gpt-pro",
         "price": 688,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月·10X档·自助卡密兑换",
         "stock": true
       }
@@ -14659,7 +14657,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://aiytw.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -14682,7 +14680,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://laotie.app/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -14704,7 +14702,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://chuhao.shop/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -14727,7 +14725,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://r2a.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -14749,7 +14747,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://nexsms.net/en/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -14759,7 +14757,7 @@ const SITES = [
     "score": 30,
     "status": "ok",
     "down_days": 0,
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "signals": [
       "HTTPS",
       "链动小铺已认证店铺、保证金300元（2026-12-21核验）",
@@ -14802,7 +14800,7 @@ const SITES = [
     "score": 30,
     "status": "ok",
     "down_days": 0,
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "signals": [
       "HTTPS",
       "16688平台担保交易（2026-12-21核验）",
@@ -14835,7 +14833,7 @@ const SITES = [
     "score": 40,
     "status": "ok",
     "down_days": 0,
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "signals": [
       "HTTPS",
       "商品明码标价、可开发票（2026-12-21核验）",
@@ -14855,7 +14853,7 @@ const SITES = [
         "currency": "CNY",
         "buy_url": "https://www.aizc.club/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "pid": "claude-pro",
@@ -14865,7 +14863,7 @@ const SITES = [
         "currency": "CNY",
         "buy_url": "https://www.aizc.club/",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ]
   },
@@ -14891,7 +14889,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gcx.app/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -14914,7 +14912,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.giftcards.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -14937,7 +14935,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.egifter.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -14959,7 +14957,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://topycards.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -14973,7 +14971,7 @@ const SITES = [
         "name": "ChatGPT Plus 本人账号直充",
         "pid": "gpt-plus",
         "price": 148,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       },
@@ -14983,7 +14981,7 @@ const SITES = [
         "name": "Claude Pro Team独立席位",
         "pid": "claude",
         "price": 195,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       },
@@ -14993,7 +14991,7 @@ const SITES = [
         "name": "美区 Apple 官方礼品卡",
         "pid": "apple-gift",
         "price": 198,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "$20面额起",
         "stock": true
       }
@@ -15012,7 +15010,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.buyaionline.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -15036,7 +15034,7 @@ const SITES = [
         "name": "Claude Pro 代充/成品号",
         "pid": "claude",
         "price": 179,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月起",
         "stock": true
       }
@@ -15056,7 +15054,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.gpt-buy.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -15070,7 +15068,7 @@ const SITES = [
         "name": "ChatGPT Plus 原账号月付代充",
         "pid": "gpt-plus",
         "price": 149,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月含30天质保",
         "stock": true
       },
@@ -15080,7 +15078,7 @@ const SITES = [
         "name": "Gemini Pro 月付",
         "pid": "gemini-pro",
         "price": 218,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月含30天质保（补贴价）",
         "stock": true
       }
@@ -15100,7 +15098,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.chatgqt.plus/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -15120,7 +15118,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://nxpgame.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -15134,7 +15132,7 @@ const SITES = [
         "name": "非VoIP一次性短信验证码",
         "pid": "sms-verify",
         "price": 0.15,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "单次起价",
         "stock": true
       },
@@ -15144,7 +15142,7 @@ const SITES = [
         "name": "非VoIP号码周租",
         "pid": "sms-rent-week",
         "price": 2.1,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "7天起价",
         "stock": true
       }
@@ -15163,7 +15161,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://voidmob.com/sms",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -15177,7 +15175,7 @@ const SITES = [
         "name": "非VoIP短信验证码",
         "pid": "sms-verify",
         "price": 0.25,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "单次起价（美/英）",
         "stock": true
       }
@@ -15196,7 +15194,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://nonvoipzone.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -15210,7 +15208,7 @@ const SITES = [
         "name": "美区 Apple 礼品卡",
         "pid": "apple-gift",
         "price": 208,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "15 USD",
         "stock": true
       },
@@ -15220,7 +15218,7 @@ const SITES = [
         "name": "美区 Steam 充值卡",
         "pid": "steam-key",
         "price": 229,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "20 USD",
         "stock": true
       },
@@ -15230,7 +15228,7 @@ const SITES = [
         "name": "美区 Netflix 礼品卡",
         "pid": "netflix",
         "price": 297,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "30 USD",
         "stock": true
       }
@@ -15251,7 +15249,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://roamtone.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -15274,7 +15272,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.cryptorefills.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -15298,7 +15296,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://fluz.app/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -15312,7 +15310,7 @@ const SITES = [
         "name": "GPT Plus 代充",
         "pid": "gpt-plus",
         "price": 108.3,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "卡充·全程质保·1个月",
         "stock": true
       },
@@ -15322,7 +15320,7 @@ const SITES = [
         "name": "Claude Pro 成品号（配全套 IP 环境）",
         "pid": "claude",
         "price": 260,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "免KYC·1个月",
         "stock": true
       },
@@ -15332,7 +15330,7 @@ const SITES = [
         "name": "谷歌老邮箱",
         "pid": "gmail",
         "price": 15,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "随机国家老邮箱",
         "stock": true
       }
@@ -15351,7 +15349,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://chongzhiku.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -15372,7 +15370,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.epicswp.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -15394,7 +15392,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://tesoro.gg/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -15416,7 +15414,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.swcbg.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -15438,7 +15436,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://xptopup.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -15458,7 +15456,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://sellkeys.cc/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -15478,7 +15476,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.vendlio.io/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -15492,7 +15490,7 @@ const SITES = [
         "name": "Gemini Pro 代充",
         "pid": "gemini-pro",
         "price": 175,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月，充到本人Google账号，质保30天",
         "stock": true
       }
@@ -15511,7 +15509,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://xiaoxiao.pro/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -15525,7 +15523,7 @@ const SITES = [
         "name": "Claude Pro 代充",
         "pid": "claude",
         "price": 149,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月，充到本人账号，30天质保",
         "stock": true
       }
@@ -15544,7 +15542,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://xb.sharkgank.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -15565,7 +15563,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buymacapp.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -15587,7 +15585,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://msckey.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -15609,7 +15607,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://brawl.games/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -15623,7 +15621,7 @@ const SITES = [
         "name": "Robux 代充",
         "pid": "game-account",
         "price": 9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1000 Robux Instant，只需用户名",
         "stock": true
       }
@@ -15642,7 +15640,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buyrblx.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -15661,7 +15659,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://simlessnumber.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -15684,7 +15682,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://quackr.io/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -15706,7 +15704,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://payhip.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -15729,7 +15727,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://sellfy.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -15748,7 +15746,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://prolaud.com/solutions/digital-products",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -15761,8 +15759,8 @@ const SITES = [
         "currency": "USD",
         "name": "Steam礼品卡（钱包充值码）",
         "pid": "steam-key",
-        "price": 0.39,
-        "pverified": "2026-12-29",
+        "price": 0.38,
+        "pverified": "2026-12-30",
         "spec": "26国可选，页面起价，面额下单时另选",
         "stock": true
       }
@@ -15780,7 +15778,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://digistrela.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -15794,7 +15792,7 @@ const SITES = [
         "name": "Apple礼品卡（美区）",
         "pid": "apple-gift",
         "price": 5.79,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "美区卡页面起价，面额下单时另选",
         "stock": true
       }
@@ -15812,7 +15810,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://global.subspk.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -15834,7 +15832,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://coincards.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -15877,7 +15875,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.woaimaihao.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -15891,7 +15889,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充",
         "pid": "gpt-plus",
         "price": 178,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       }
@@ -15910,7 +15908,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ai66.org/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -15924,7 +15922,7 @@ const SITES = [
         "name": "ChatGPT Plus & Pro 订阅",
         "pid": "gpt-plus",
         "price": 4200,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "首页起价 From Rs.4,200 PKR",
         "stock": true
       }
@@ -15943,7 +15941,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://toolsarsenal.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -15964,7 +15962,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://topupbaron.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -15985,7 +15983,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://keupoki.com/category/game-top-up",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -16005,7 +16003,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://zapotp.com/virtual-numbers",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -16019,7 +16017,7 @@ const SITES = [
         "name": "非 VoIP 接码（开发者档起价）",
         "pid": "sms-verify",
         "price": 0.1,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "单次 OTP 起价",
         "stock": true
       }
@@ -16036,7 +16034,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://otpgrove.com/api/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -16057,7 +16055,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://wzyp.cn/shop/SB9T68JP",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -16077,7 +16075,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://dzxp.me/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -16100,7 +16098,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gumroad.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16122,7 +16120,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.whokeys.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -16143,7 +16141,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shopl.io/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16165,7 +16163,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://keycense.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16186,7 +16184,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://softlicensedeals.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16208,7 +16206,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.shopto.net",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -16227,7 +16225,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://payments.vouched.to/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "name": "CardTopUp",
@@ -16246,7 +16244,7 @@ const SITES = [
       "买卖/代充账号违反 OpenAI、Anthropic、Google 平台条款，有封号风险，平台封禁不在质保内",
       "新站，无第三方口碑验证，先小额测试"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": [
@@ -16258,7 +16256,7 @@ const SITES = [
         "currency": "USD",
         "buy_url": "https://cardtopup.cc/product/chatgpt-plus-subscription",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "pid": "claude",
@@ -16268,7 +16266,7 @@ const SITES = [
         "currency": "USD",
         "buy_url": "https://cardtopup.cc/product/claude-pro-30-days",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       },
       {
         "pid": "gmail",
@@ -16278,7 +16276,7 @@ const SITES = [
         "currency": "USD",
         "buy_url": "https://cardtopup.cc/product/gmail-aged-account",
         "stock": true,
-        "pverified": "2026-12-29"
+        "pverified": "2026-12-30"
       }
     ]
   },
@@ -16298,7 +16296,7 @@ const SITES = [
       "买卖共享账号违反 OpenAI、Anthropic、Netflix 等平台条款，有封号/被踢下线风险",
       "多为共享号，改密码/多设备会被锁；终身质保为站方单方宣称"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": []
@@ -16320,7 +16318,7 @@ const SITES = [
       "买卖游戏账号违反多数游戏厂商条款，有封号/找回风险",
       "P2P 卖家质量参差，挂单量为站方自报数据"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": []
@@ -16341,7 +16339,7 @@ const SITES = [
       "新平台（2025年），零售购买路径偏分销商/企业账户，个人下单前先确认",
       "游戏代充有地区限制，充错区服难退款"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": []
@@ -16362,7 +16360,7 @@ const SITES = [
       "每单最低 $40，余额不可提现，退款只回站内余额",
       "填错玩家ID充到他人账号无法追回；代充违反部分游戏厂商条款有封号风险"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": []
@@ -16383,7 +16381,7 @@ const SITES = [
       "接码注册违反部分平台条款，有封号风险；号码一次性不可长期保留",
       "以奈拉计价充值，国内用户付款门槛高"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": []
@@ -16404,7 +16402,7 @@ const SITES = [
       "接码注册违反部分平台条款，有封号风险；临时号不适合长期账号找回",
       "号码成功率因平台/国家而异，需换池重试"
     ],
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "status": "ok",
     "down_days": 0,
     "products": []
@@ -16428,7 +16426,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://g2u.store/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16450,7 +16448,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://lcsup.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16472,7 +16470,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ar-pay.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16492,7 +16490,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.mobiletopup.co.uk/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -16512,7 +16510,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.dhru.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -16534,7 +16532,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.awoyun.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16555,7 +16553,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://xegora.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -16576,7 +16574,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buygmailaccounts.org/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -16598,7 +16596,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mixacc.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -16620,7 +16618,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.tokogame.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -16641,7 +16639,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://codysms.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -16663,7 +16661,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://redxgame.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -16684,7 +16682,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://speedyninja.co/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -16704,7 +16702,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://sell.app/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -16724,7 +16722,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://foxreload.com/en",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16747,7 +16745,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.recharge2cash.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16760,8 +16758,8 @@ const SITES = [
         "currency": "USD",
         "name": "Apple 礼品卡（美区）",
         "pid": "apple-gift",
-        "price": 19.23,
-        "pverified": "2026-12-29",
+        "price": 19.26,
+        "pverified": "2026-12-30",
         "spec": "10 USD",
         "stock": true
       }
@@ -16779,7 +16777,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.xiaogouka.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16793,7 +16791,7 @@ const SITES = [
         "name": "Steam 钱包充值卡（美区）",
         "pid": "steam-key",
         "price": 20,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "20 USD",
         "stock": true
       }
@@ -16810,7 +16808,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://cardfly.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16830,7 +16828,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://solidgiftcards.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16849,7 +16847,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://giftcardi.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -16862,8 +16860,8 @@ const SITES = [
         "currency": "USD",
         "name": "Steam 钱包充值卡（美元）",
         "pid": "steam-key",
-        "price": 22.83,
-        "pverified": "2026-12-29",
+        "price": 23.06,
+        "pverified": "2026-12-30",
         "spec": "20 USD",
         "stock": true
       }
@@ -16880,7 +16878,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://zikcards.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -16902,7 +16900,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://osim.live/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -16923,7 +16921,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://bitpax.io/trade-hub/accounts",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -16937,7 +16935,7 @@ const SITES = [
         "name": "Steam Gift Card USA",
         "pid": "steam-key",
         "price": 25.18,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "$25 美区钱包卡",
         "stock": true
       },
@@ -16966,7 +16964,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://gamingty.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -16988,7 +16986,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://turonay.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -17002,7 +17000,7 @@ const SITES = [
         "name": "Fresh Gmail Account",
         "pid": "gmail",
         "price": 0.9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "新注册 Gmail 单个",
         "stock": true
       }
@@ -17021,7 +17019,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://accstora.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -17043,7 +17041,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://aicdks.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -17063,7 +17061,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.smsbulk.net/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -17082,7 +17080,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.nextfaka.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -17104,7 +17102,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.sendowl.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -17126,7 +17124,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://ko-fi.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -17148,7 +17146,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://www.podia.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -17169,7 +17167,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://fourthwall.com",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "faka",
@@ -17191,7 +17189,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://stan.store",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "kami",
@@ -17212,7 +17210,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://itch.io",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -17232,7 +17230,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://buyaiaccounts.net/en",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -17246,7 +17244,7 @@ const SITES = [
         "name": "ChatGPT Plus 私人账号",
         "pid": "gpt-plus",
         "price": 13.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       },
@@ -17256,7 +17254,7 @@ const SITES = [
         "name": "Claude Pro 共享账号",
         "pid": "claude",
         "price": 15.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       },
@@ -17266,7 +17264,7 @@ const SITES = [
         "name": "Netflix Premium 私人档案",
         "pid": "netflix",
         "price": 4.99,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       }
@@ -17284,7 +17282,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://smmstride.net/premium-subscriptions",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -17298,7 +17296,7 @@ const SITES = [
         "name": "ChatGPT Plus 代充",
         "pid": "gpt-plus",
         "price": 129,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       },
@@ -17308,7 +17306,7 @@ const SITES = [
         "name": "Claude Pro 代充",
         "pid": "claude",
         "price": 159,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月",
         "stock": true
       }
@@ -17326,7 +17324,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://getai.trade/guide/ai-huiyuan-yizhan.html",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -17348,7 +17346,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://mis.zone/buy-game-accounts-online",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "game-topup",
@@ -17369,7 +17367,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://directchinabuy.com/china-digital-products/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "jiemao",
@@ -17383,7 +17381,7 @@ const SITES = [
         "name": "Gmail 邮箱成品号",
         "pid": "gmail",
         "price": 15.9,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "仅保障收件",
         "stock": true
       }
@@ -17401,7 +17399,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://chongzhi.website/sms-email",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -17415,7 +17413,7 @@ const SITES = [
         "name": "ChatGPT Plus 直充本人账号",
         "pid": "gpt-plus",
         "price": 128,
-        "pverified": "2026-12-29",
+        "pverified": "2026-12-30",
         "spec": "1个月/质保30天（封号不保）",
         "stock": true
       }
@@ -17434,7 +17432,7 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://shukaplanet.com/",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "category": "ai-account",
@@ -17467,6 +17465,433 @@ const SITES = [
     ],
     "status": "ok",
     "url": "https://wzyp.cn/shop/QQQQ",
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "faka",
+    "desc": "国内数字商品寄售/发卡平台，卖家开店上架卡密与软件授权，买家免注册付款后自动发货，持牌机构清结算次日到账。",
+    "down_days": 0,
+    "name": "小豆集市",
+    "products": [],
+    "risks": [
+      "运营年限与ICP备案未核实到公开证据，第三方口碑样本少",
+      "个人卖家寄售模式，商品质量与发货靠单个卖家，须认准店铺信誉",
+      "仅限中国大陆卖家入驻，实物仅支持同城面交"
+    ],
+    "score": 40,
+    "signals": [
+      "HTTPS +10",
+      "主流支付（支付宝/微信支付，持牌机构清结算）+10",
+      "客服（官方QQ群与售后协商/平台介入机制）+10",
+      "退款售后（虚拟卡密48小时售后期，平台可介入裁决退款）+10"
+    ],
+    "status": "ok",
+    "url": "https://www.xdjishi.cn/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "faka",
+    "desc": "海外数字商品自助开店平台，卖家自有店铺自动交付游戏/礼品码、软件密钥与账号，款项直达卖家自己的支付网关。",
+    "down_days": 0,
+    "name": "Sellize",
+    "products": [],
+    "risks": [
+      "新平台（条款2026-11更新），无第三方口碑积累",
+      "平台不经手资金，买家纠纷主要靠卖家与支付网关解决",
+      "部分支付网关禁止转售游戏密钥/软件授权，开店前须核对网关规则"
+    ],
+    "score": 40,
+    "signals": [
+      "HTTPS +10",
+      "主流支付（Stripe/PayPal/Square等27个网关可选）+10",
+      "客服（平台联系入口与店铺客服工单系统）+10",
+      "退款售后（后台统一处理网关退款与密钥替换）+10"
+    ],
+    "status": "ok",
+    "url": "https://sellize.io/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "kami",
+    "desc": "微软软件密钥专卖店，Windows/Office/Windows Server授权码付款后邮件即时交付，官网下载激活。",
+    "down_days": 0,
+    "name": "HypestKey",
+    "products": [
+      {
+        "buy_url": "https://hypestkey.com/windows-11-pro-key/",
+        "currency": "USD",
+        "name": "Windows 11 Pro 零售版密钥",
+        "pid": "windows-key",
+        "price": 38.99,
+        "pverified": "2026-12-30",
+        "spec": "Retail/1台PC/终身",
+        "stock": true
+      }
+    ],
+    "risks": [
+      "第三方独立口碑样本有限，官网自述销量未经审计",
+      "低价授权码属灰色渠道，授权类型（Retail/OEM）须看清商品页",
+      "仅售微软系软件，品类单一"
+    ],
+    "score": 60,
+    "signals": [
+      "HTTPS +10",
+      "运营>3年（官网称2018年起售卖，已交付3万+授权）+20",
+      "主流支付（Stripe银行卡/Apple Pay/Google Pay）+10",
+      "客服（在线聊天与support邮箱）+10",
+      "退款售后（密钥无法激活可换新，无时间限制）+10"
+    ],
+    "status": "ok",
+    "url": "https://hypestkey.com/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "kami",
+    "desc": "软件授权码商城，Windows/Office/Server密钥邮件自动交付，主打终身保修与24/7支持。",
+    "down_days": 0,
+    "name": "SoftwareSupply",
+    "products": [
+      {
+        "buy_url": "https://softwaresupply.net/product/microsoft-windows-11-professional-license/",
+        "currency": "GBP",
+        "name": "Windows 11 Pro 授权密钥",
+        "pid": "windows-key",
+        "price": 9.99,
+        "pverified": "2026-12-30",
+        "spec": "1台PC/多语言/终身",
+        "stock": true
+      }
+    ],
+    "risks": [
+      "有评价投诉Office 365实为账号密码交付、授权数月后失效，买前须分清密钥与账号类商品",
+      "总部地址为香港、电话为英国号码，主体信息不完全透明",
+      "低价授权码来源为批发转售，长期有效性靠商家保修兜底"
+    ],
+    "score": 65,
+    "signals": [
+      "HTTPS +10",
+      "运营>1年（第三方评价记录可追溯至2023年）+10",
+      "主流支付（Stripe：Visa/Mastercard/Amex/Apple Pay/Google Pay）+10",
+      "客服（24/7在线聊天、邮箱与电话）+10",
+      "第三方口碑（Trustpilot 4.8/5，3211条评价）+15",
+      "退款售后（无法激活换新或退款，终身保修承诺）+10"
+    ],
+    "status": "ok",
+    "url": "https://softwaresupply.net/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "kami",
+    "desc": "Windows/Office/Autodesk等软件授权码低价商城，付款后1-2分钟邮件发码，自称微软合作伙伴。",
+    "down_days": 0,
+    "name": "WinCDKey",
+    "products": [
+      {
+        "buy_url": "https://wincdkey.com/product/microsoft-windows-11-pro-license/",
+        "currency": "EUR",
+        "name": "Windows 11 Pro Retail密钥",
+        "pid": "windows-key",
+        "price": 4.15,
+        "pverified": "2026-12-30",
+        "spec": "Retail/1台PC/全球版",
+        "stock": true
+      }
+    ],
+    "risks": [
+      "价格远低于官方零售价，第三方评测质疑密钥来源（Acciyo信任分1.5/5），灰色授权风险高",
+      "Office 365类商品为预授权账号密码交付而非密钥，账号可能被回收",
+      "官网自述Trustpilot好评与订单量未经独立核实"
+    ],
+    "score": 50,
+    "signals": [
+      "HTTPS +10",
+      "运营>1年（域名注册于2020年，英国注册公司Wincdkey Ltd）+10",
+      "主流支付（银行卡安全结账，退款原路退回）+10",
+      "客服（24/7在线聊天与帮助中心）+10",
+      "退款售后（未下载30天可退，激活问题免费换新/终身支持）+10"
+    ],
+    "status": "ok",
+    "url": "https://wincdkey.com/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "kami",
+    "desc": "加密支付礼品卡与游戏直充站，售Apple/Google Play/Steam/Razer Gold多区礼品卡，支持USDT与Binance Pay免注册购买。",
+    "down_days": 0,
+    "name": "Mahata Plus",
+    "products": [
+      {
+        "buy_url": "https://mahataplus.com/en/store/p/12",
+        "currency": "USD",
+        "name": "Apple礼品卡（美区）",
+        "pid": "apple-gift",
+        "price": 16.48,
+        "pverified": "2026-12-30",
+        "spec": "$10面值/美区账号",
+        "stock": true
+      }
+    ],
+    "risks": [
+      "仅支持加密货币/Binance Pay，无银行卡支付，付款不可逆",
+      "礼品卡溢价明显（美区Apple $10卡售$16.48），须比价后小额测试",
+      "新站无第三方口碑，评价均为站内订单评价；礼品卡锁区，买错区不退款"
+    ],
+    "score": 30,
+    "signals": [
+      "HTTPS +10",
+      "客服（订单页联系支持，游客留邮箱/WhatsApp/Telegram）+10",
+      "退款售后（无法交付或供应商过错可退款，游客退USDT）+10"
+    ],
+    "status": "ok",
+    "url": "https://mahataplus.com/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "ai-account",
+    "desc": "ChatGPT Plus成品号与自有号代充，USDT/支付宝付款，自动发货",
+    "down_days": 0,
+    "name": "AI VIP (aivipzhan)",
+    "products": [
+      {
+        "buy_url": "https://aivipzhan.com/en/chatgpt-account/",
+        "currency": "CNY",
+        "name": "ChatGPT Plus成品号",
+        "pid": "gpt-plus",
+        "price": 91,
+        "pverified": "2026-12-30",
+        "spec": "1个月（实际28-30天）",
+        "stock": true
+      },
+      {
+        "buy_url": "https://aivipzhan.com/en/chatgpt-account/",
+        "currency": "CNY",
+        "name": "ChatGPT Plus自有号代充",
+        "pid": "gpt-plus",
+        "price": 137.8,
+        "pverified": "2026-12-30",
+        "spec": "1个月",
+        "stock": true
+      }
+    ],
+    "risks": [
+      "成品号为他人注册后转交，违反OpenAI账号条款，有封号风险",
+      "封号退款扣20元手续费且不补号",
+      "单笔付款上限1000元，支付宝需关代理"
+    ],
+    "score": 40,
+    "signals": [
+      "HTTPS +10",
+      "主流支付（支付宝/USDT）+10",
+      "客服/售后联系渠道 +10",
+      "退款售后（首次登录失败24小时换号、封号按剩余天数退款）+10"
+    ],
+    "status": "ok",
+    "url": "https://aivipzhan.com/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "game-topup",
+    "desc": "手游与直播平台直充平台，PUBG Mobile/王者荣耀/MLBB/Free Fire等折扣充值",
+    "down_days": 0,
+    "name": "Topuplist",
+    "products": [],
+    "risks": [
+      "第三方折扣直充，价格与到账以站内为准",
+      "未见ICP备案与退款政策明示，下单前核对支付方式与售后条款"
+    ],
+    "score": 20,
+    "signals": [
+      "HTTPS +10",
+      "24/7客服 +10"
+    ],
+    "status": "ok",
+    "url": "https://topuplist.com/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "game-topup",
+    "desc": "加密货币支付的游戏充值站，MLBB/王者荣耀等ID直充，PUBG UC/Free Fire钻石/Robux卡密",
+    "down_days": 0,
+    "name": "KryptoMate",
+    "products": [],
+    "risks": [
+      "仅支持加密货币等支付，无主流法币支付保障",
+      "充错Player ID不可逆，卡密有地区限制"
+    ],
+    "score": 30,
+    "signals": [
+      "HTTPS +10",
+      "客服支持（订单号联系support）+10",
+      "退款售后（无效卡密48小时内按退款政策处理）+10"
+    ],
+    "status": "ok",
+    "url": "https://kryptomate.com/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "jiemao",
+    "desc": "海外虚拟号码接码平台，140+国家/地区按次计费，支持API，未收码自动退回",
+    "down_days": 0,
+    "name": "SMSAny",
+    "products": [
+      {
+        "buy_url": "https://www.smsany.com/zh/services/signal/",
+        "currency": "USD",
+        "name": "Signal接码（美国）",
+        "pid": "sms-verify",
+        "price": 0.81,
+        "pverified": "2026-12-30",
+        "spec": "一次性虚拟号，起价",
+        "stock": true
+      }
+    ],
+    "risks": [
+      "虚拟号接码可能违反目标平台条款，有封号/拒收风险",
+      "一次性号码过期回收，不宜作重要账号找回方式"
+    ],
+    "score": 20,
+    "signals": [
+      "HTTPS +10",
+      "退款售后（未收码取消/超时100%退回余额）+10"
+    ],
+    "status": "ok",
+    "url": "https://www.smsany.com/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "jiemao",
+    "desc": "多上游聚合接码平台，REST API与SMS-Activate兼容接口，美元余额计费",
+    "down_days": 0,
+    "name": "sms.tc",
+    "products": [],
+    "risks": [
+      "虚拟号接码可能违反目标平台条款，有封号/拒收风险",
+      "聚合上游号码质量参差，需先小额测试"
+    ],
+    "score": 20,
+    "signals": [
+      "HTTPS +10",
+      "退款售后（未收到短信取消/超时自动退款）+10"
+    ],
+    "status": "ok",
+    "url": "https://sms.tc/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "jiemao",
+    "desc": "老牌虚拟号码接码与租号平台，110+国家、1000+服务，非VoIP实卡号，支持API",
+    "down_days": 0,
+    "name": "OnlineSIM",
+    "products": [
+      {
+        "buy_url": "https://onlinesim.io/verification-code/whatnot",
+        "currency": "USD",
+        "name": "一次性接码号码",
+        "pid": "sms-verify",
+        "price": 0.4,
+        "pverified": "2026-12-30",
+        "spec": "15分钟，起价（Whatnot页）",
+        "stock": true
+      },
+      {
+        "buy_url": "https://onlinesim.io/verification-code/whatnot",
+        "currency": "USD",
+        "name": "号码租赁",
+        "pid": "sms-verify",
+        "price": 1.73,
+        "pverified": "2026-12-30",
+        "spec": "按天，起价",
+        "stock": true
+      }
+    ],
+    "risks": [
+      "虚拟号接码可能违反目标平台条款，有封号/拒收风险",
+      "一次性号码15分钟有效，长期账号建议租号"
+    ],
+    "score": 50,
+    "signals": [
+      "HTTPS +10",
+      "运营13年（>3年）+20",
+      "24/7客服 +10",
+      "退款售后（只为收到短信付费）+10"
+    ],
+    "status": "ok",
+    "url": "https://onlinesim.io/",
+    "verified": "2026-12-30"
+  },
+  {
+    "category": "jiemao",
+    "desc": "虚拟号码接码平台，190+国家、500+服务，激活与长租两种模式，支持API",
+    "down_days": 0,
+    "name": "SMSFAST",
+    "products": [
+      {
+        "buy_url": "https://smsfast.com/",
+        "currency": "USD",
+        "name": "Facebook接码（美国虚拟号）",
+        "pid": "sms-verify",
+        "price": 0.3,
+        "pverified": "2026-12-30",
+        "spec": "一次性激活",
+        "stock": true
+      },
+      {
+        "buy_url": "https://smsfast.com/",
+        "currency": "USD",
+        "name": "Telegram接码（美国虚拟号）",
+        "pid": "sms-verify",
+        "price": 0.8,
+        "pverified": "2026-12-30",
+        "spec": "一次性激活",
+        "stock": true
+      }
+    ],
+    "risks": [
+      "虚拟号接码可能违反目标平台条款，有封号/拒收风险",
+      "免费公开号码短信全网可见，不可用于银行等敏感账号"
+    ],
+    "score": 50,
+    "signals": [
+      "HTTPS +10",
+      "运营>1年（2024年上线）+10",
+      "主流支付（Visa/Mastercard/支付宝）+10",
+      "客服支持渠道 +10",
+      "退款售后（未收到验证码取消即退回余额）+10"
+    ],
+    "status": "ok",
+    "url": "https://smsfast.com/",
+    "verified": "2026-12-30"
+  },
+  {
+    "name": "灰太狼AI订阅",
+    "url": "https://wzyp.cn/shop/1ZW7YM8B",
+    "category": "ai-account",
+    "desc": "链动小铺AI订阅店铺，主营ChatGPT Plus/Pro、Claude、Gemini等AI会员代充与成品号，自动发卡",
+    "score": 30,
+    "signals": [
+      "HTTPS +10",
+      "主流支付（支付宝/微信） +10",
+      "平台已认证店铺 +10"
+    ],
+    "risks": [
+      "个人卖家、无第三方口碑",
+      "海量重复listing疑多货源聚合，供货方不透明",
+      "成品号/代充违反平台条款有封号风险"
+    ],
+    "verified": "2026-12-30",
+    "status": "ok",
+    "down_days": 0,
+    "products": [
+      {
+        "pid": "gpt-plus",
+        "name": "ChatGPT Plus正价代充（质保30天）",
+        "spec": "月付直充",
+        "price": 124.3,
+        "currency": "CNY",
+        "buy_url": "https://wzyp.cn/shop/1ZW7YM8B",
+        "stock": true,
+        "pverified": "2026-12-30"
+      }
+    ]
   }
 ];
